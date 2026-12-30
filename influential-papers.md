@@ -45,7 +45,7 @@ Each entry says whether the summary rests on the full text, the abstract, or sec
 
 ## The list at a glance
 
-Google Scholar counts were looked up by hand, and both sets of counts date from 30 December 2026. Google Scholar usually gives higher counts because it also covers theses, books, and reports. The Google Scholar figure for Steemann Nielsen (1952) is far below the Crossref one, probably because it belongs to a duplicate record, so the Crossref count is the better guide there. A dash means that no Google Scholar count has been looked up. Crossref undercounts older papers, and papers marked “no record” have no reliable Crossref record.
+Google Scholar counts were looked up by hand, and both sets of counts date from 30 December 2026. Google Scholar usually gives higher counts because it also covers theses, books, and reports. The Google Scholar figure for Steemann Nielsen (1952) is far below the Crossref one, probably because it belongs to a duplicate record, so the Crossref count is the better guide there. Crossref undercounts older papers, and papers marked “no record” have no reliable Crossref record.
 
 | No. | Paper | Topic | Google Scholar | Crossref |
 |-----:|:----------------------------|:------------------------------|--------------:|------------:|
@@ -71,7 +71,7 @@ Google Scholar counts were looked up by hand, and both sets of counts date from 
 | [20](#entry-20) | [Estes and Palmisano 1974](#entry-20) | Food webs and top-down control | 1,855 | 886 |
 | [21](#entry-21) | [Jassby and Platt 1976](#entry-21) | Phytoplankton physiology | 2,704 | 1,645 |
 | [22](#entry-22) | [Hobbie et al. 1977](#entry-22) | Methods in microbial oceanography | 5,954 | 3,223 |
-| [23](#entry-23) | [Morel and Prieur 1977](#entry-23) | Production and remote sensing | – | 2,033 |
+| [23](#entry-23) | [Morel and Prieur 1977](#entry-23) | Production and remote sensing | 3,731 | 2,033 |
 | [24](#entry-24) | [Margalef 1978](#entry-24) | Community ecology | 2,851 | no record |
 | [25](#entry-25) | [Sieburth et al. 1978](#entry-25) | Size structure | 1,727 | 1,060 |
 | [26](#entry-26) | [Corliss et al. 1979](#entry-26) | Deep-sea and benthic ecology | 2,487 | 1,571 |
@@ -79,7 +79,7 @@ Google Scholar counts were looked up by hand, and both sets of counts date from 
 | [28](#entry-28) | [Waterbury et al. 1979](#entry-28) | Picocyanobacteria | 1,224 | 704 |
 | [29](#entry-29) | [Shuter 1979](#entry-29) | Phytoplankton physiology | 354 | 210 |
 | [30](#entry-30) | [Armstrong and McGehee 1980](#entry-30) | Community ecology | 1,664 | 964 |
-| [31](#entry-31) | [Hovis et al. 1980](#entry-31) | Production and remote sensing | – | 318 |
+| [31](#entry-31) | [Hovis et al. 1980](#entry-31) | Production and remote sensing | 575 | 318 |
 | [32](#entry-32) | [Cavanaugh et al. 1981](#entry-32) | Deep-sea and benthic ecology | 904 | 559 |
 | [33](#entry-33) | [Steele and Henderson 1981](#entry-33) | Ecosystem modelling | 344 | 186 |
 | [34](#entry-34) | [Fuhrman and Azam 1982](#entry-34) | Methods in microbial oceanography | 1,831 | 964 |
@@ -144,16 +144,16 @@ Google Scholar counts were looked up by hand, and both sets of counts date from 
 | [93](#entry-93) | [Behrenfeld 2010](#entry-93) | Phytoplankton blooms | 812 | 557 |
 | [94](#entry-94) | [Jiao et al. 2010](#entry-94) | Dissolved organic matter | 2,252 | 1,690 |
 | [95](#entry-95) | [Picheral et al. 2010](#entry-95) | Plankton imaging | 464 | 342 |
-| [96](#entry-96) | [Boyce et al. 2010](#entry-96) | Climate and plankton change | – | 1,211 |
-| [97](#entry-97) | [Henson et al. 2010](#entry-97) | Climate and plankton change | – | 409 |
+| [96](#entry-96) | [Boyce et al. 2010](#entry-96) | Climate and plankton change | 1,844 | 1,211 |
+| [97](#entry-97) | [Henson et al. 2010](#entry-97) | Climate and plankton change | 559 | 409 |
 | [98](#entry-98) | [Roemmich et al. 2012](#entry-98) | Ocean observing | 199 | 115 |
-| [99](#entry-99) | [Lohbeck et al. 2012](#entry-99) | Phytoplankton evolution | – | 460 |
+| [99](#entry-99) | [Lohbeck et al. 2012](#entry-99) | Phytoplankton evolution | 665 | 460 |
 | [100](#entry-100) | [Moore et al. 2013](#entry-100) | Stoichiometry and nutrient cycles | 2,671 | 2,183 |
 | [101](#entry-101) | [Di Lorenzo and Ohman 2013](#entry-101) | Long-term ecological research | 182 | 135 |
 | [102](#entry-102) | [Sunagawa et al. 2015](#entry-102) | Marine metagenomics | 3,394 | 2,829 |
-| [103](#entry-103) | [Irwin et al. 2015](#entry-103) | Phytoplankton evolution | – | 146 |
-| [104](#entry-104) | [Sathyendranath et al. 2019](#entry-104) | Production and remote sensing | – | 527 |
-| [105](#entry-105) | [Werdell et al. 2019](#entry-105) | Production and remote sensing | – | 362 |
+| [103](#entry-103) | [Irwin et al. 2015](#entry-103) | Phytoplankton evolution | 192 | 146 |
+| [104](#entry-104) | [Sathyendranath et al. 2019](#entry-104) | Production and remote sensing | 661 | 527 |
+| [105](#entry-105) | [Werdell et al. 2019](#entry-105) | Production and remote sensing | 483 | 362 |
 | [106](#entry-106) | [Kwiatkowski et al. 2020](#entry-106) | Climate and plankton change | 1,036 | 746 |
 | [107](#entry-107) | [Claustre et al. 2020](#entry-107) | Ocean observing | 467 | 312 |
 | [108](#entry-108) | [Paoli et al. 2022](#entry-108) | Marine metagenomics | 513 | 418 |

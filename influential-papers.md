@@ -1,5 +1,7 @@
 # Influential papers in biological oceanography, 1876–2025
 
+Andrew Irwin and Claude Opus 5.6
+
 30 December 2026
 
 

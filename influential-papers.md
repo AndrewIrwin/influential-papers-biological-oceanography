@@ -8,7 +8,7 @@ Andrew Irwin: Department of Mathematics and Statistics, Dalhousie University
 
 ## Abstract
 
-Biological oceanography has changed in little more than a lifetime from describing a food web of diatoms, copepods, and fish to tracing how microbes, nutrients, and people shape a changing ocean. This document follows that change through 115 influential papers published between 1876 and 2025. They were chosen by judgement, informed by citation counts but not ranked by them. The papers run in order of publication, each with a summary of about 300 words on what it showed, the work it built on, and what it led to. The introduction groups them into six overlapping stories: production, microbes, nutrients, sinking carbon and life at depth, human effects, and models and observing systems. Three patterns recur. New instruments tend to come before new ideas, simple ideas last even when they prove incomplete, and connecting the scale of a cell to the scale of an ocean basin remains the hardest problem. The conclusion considers where the field may go next, including continuous observation by floats and satellites, the roles of newly found genes and nitrogen fixers, whether a warmer ocean will be less productive, and whether adding iron to remove carbon dioxide is justified. Most summaries rest on abstracts or secondary sources and not on the full paper, and each entry states its basis. A table lists the papers with their topics and citation counts, and a bibliography gives all works cited.
+Biological oceanography has changed in little more than a lifetime from describing a food web of diatoms, copepods, and fish to tracing how microbes, nutrients, and people shape a changing ocean. This document follows that change through 115 influential papers published between 1876 and 2025. They were chosen by judgement, informed by citation counts but not ranked by them. The papers run in order of publication, each with a summary of 300 to 450 words on what it showed, the work it built on, and what it led to. The introduction groups them into six overlapping stories: production, microbes, nutrients, sinking carbon and life at depth, human effects, and models and observing systems. Three patterns recur. New instruments tend to come before new ideas, simple ideas last even when they prove incomplete, and connecting the scale of a cell to the scale of an ocean basin remains the hardest problem. The conclusion considers where the field may go next, including continuous observation by floats and satellites, the roles of newly found genes and nitrogen fixers, whether a warmer ocean will be less productive, and whether adding iron to remove carbon dioxide is justified. Of the summaries, 62 were written from the full paper, 37 from an automatic summary of it, and 16 from abstracts or secondary sources, and each entry states its basis. A table lists the papers with their topics and citation counts, and a bibliography gives all works cited.
 
 ## Introduction
 
@@ -48,7 +48,7 @@ The selection is a judgement, informed by citation counts but not ranked by them
 
 The papers date from 1876 to 2025, and all but five were published in 1957 or later. Influence takes time to show, so the papers from the 2020s are forecasts more than judgements. Manabe and Wetherald (1967) is a paper on the atmosphere, included because so much later work on the ocean depends on it.
 
-Each entry says whether the summary rests on the full text, an automatic summary of it, the abstract, or secondary sources. Abstracts were retrieved from PubMed and other open bibliographic records. Except for Hedgpeth (1946), Steemann Nielsen (1952), Sverdrup (1953), Shuter (1979), Fuhrman (1999), and Zayed et al. (2022), which were read directly, full texts were read as an automatic summary of the paper, not the text itself, so check exact numbers against the paper before reusing them. Other cited papers, earlier and later, were not read in full. Sentences on later developments that carry no citation are general knowledge of the field and should be checked before they are cited.
+Each entry says whether the summary rests on the full text, an automatic summary of it, the abstract, or secondary sources. Abstracts were retrieved from PubMed and other open bibliographic records. The entries marked “full text” were written from the paper itself. Those marked “automatic summary” were written from a machine-made summary of the full text, so check exact numbers against the paper before reusing them. Other cited papers, earlier and later, were not read in full. Sentences on later developments that carry no citation are general knowledge of the field and should be checked before they are cited.
 
 ## The list at a glance
 
@@ -174,23 +174,19 @@ Google Scholar counts were looked up by hand, and both sets of counts date from 
 
 ## Before 1957
 
-<a id="entry-1"></a>
-
-### 1. Murray 1876: deep-sea and benthic ecology
+### 1. Murray 1876: deep-sea and benthic ecology {#entry-1}
 
 Murray J (1876). Preliminary reports to Professor Wyville Thomson, F.R.S., director of the civilian scientific staff, on work done on board the ‘Challenger’. *Proceedings of the Royal Society of London* 24, 471–544. [doi:10.1098/rspl.1875.0067](https://doi.org/10.1098/rspl.1875.0067)
 
-Murray sent these reports home from HMS *Challenger*, which sailed around the world from 1872 to 1876. The part on the sea floor gave the first general description of what covers it. He recognized several kinds of deposit and showed that they are arranged by depth and region. Ooze made of *Globigerina* shells was present wherever the open ocean was shallower than about 3,300 m. Red and grey clays covered greater depths. Ooze rich in radiolarians lay beneath parts of the Pacific, and diatom ooze in a belt of the Southern Ocean. He concluded that carbonate is removed in deep water, and that the clays accumulate extremely slowly. He also reported that *Bathybius*, supposed to be a primitive living slime, was a chemical precipitate caused by adding alcohol to seawater.
+Murray sent these reports home from HMS *Challenger*, which sailed around the world from 1872 to 1876. He wrote them in three weeks from daily notes, and warned that they were very incomplete. The part on the sea floor gave one of the first general descriptions of what covers it. He sorted the soundings into shore deposits, three kinds of ooze, and red and grey clays, the most abundant of all. Ooze made of *Globigerina* shells was always present where the open ocean was shallower than about 3,300 m. Below that it was patchy, for reasons he could not explain. Clays lay deeper than about 3,700 m. Radiolarian ooze was found in parts of the Pacific, including the deepest sounding, about 8,200 m, and diatom ooze in a belt of the Southern Ocean. Clay with a hundred sharks' teeth in its top few centimetres must, he reasoned, accumulate extremely slowly. He also reported that *Bathybius*, supposed to be a primitive living slime, was a precipitate formed when alcohol was added to seawater, as the ship's chemist Buchanan had found.
 
-**Built on:** An earlier account from the same voyage, [Thomson (1875)](https://doi.org/10.1098/rspl.1874.0006), had described the deposits found by the first soundings in the Southern Ocean. The expedition also set out to learn whether animals live at all depths, which had been in dispute.
+**Built on:** An earlier account from the same voyage, [Thomson (1875)](https://doi.org/10.1098/rspl.1874.0006), had described deposits found by the first soundings in the Southern Ocean. Whether foraminifera live on the sea floor or fall to it had been in dispute. Murray towed nets through the surface water, found each species living above the places where its shells lay, and never caught one alive that had certainly come from the bottom. He accepted Thomson's view that carbonic acid was the most likely agent dissolving the shells in deep water.
 
-**Led to:** The map of sediments is a map of surface life seen from below, because the oozes are built by plankton. That connection between the surface and the sea floor runs through later work on sinking particles, including [Smetacek (1985)](https://doi.org/10.1007/bf00392493), [Alldredge and Silver (1988)](https://doi.org/10.1016/0079-6611%2888%2990053-5), and [Martin et al. (1987)](https://doi.org/10.1016/0198-0149%2887%2990086-0). The expedition's dredging showed that animals live in the deep sea, and [Sanders (1968)](https://doi.org/10.1086/282541) later showed how many kinds there are. [Charnock (1973)](https://doi.org/10.1017/s0373463300022839) cautioned that marine science had grown gradually over centuries, and did not begin with one ship. The collections are still in use. [Fox et al. (2020)](https://doi.org/10.1038/s41598-020-58501-w) compared foraminifera from *Challenger* plankton tows with recent specimens from the equatorial Pacific, and found that the modern shells were up to 76 percent thinner. The report is included as a starting point for the science that followed.
+**Led to:** The map of sediments is in part a map of surface life seen from below, because the oozes are built by plankton. That connection between the surface and the sea floor runs through later work on sinking particles, including [Smetacek (1985)](https://doi.org/10.1007/bf00392493), [Alldredge and Silver (1988)](https://doi.org/10.1016/0079-6611%2888%2990053-5), and [Martin et al. (1987)](https://doi.org/10.1016/0198-0149%2887%2990086-0). The expedition's dredging showed that animals live in the deep sea, and [Sanders (1968)](https://doi.org/10.1086/282541) later showed how many kinds there are. [Charnock (1973)](https://doi.org/10.1017/s0373463300022839) cautioned that marine science had grown gradually over centuries, and did not begin with one ship. The collections are still in use. [Fox et al. (2020)](https://doi.org/10.1038/s41598-020-58501-w) compared foraminifera from *Challenger* plankton tows with recent specimens from the equatorial Pacific, and found that the modern shells were up to 76 percent thinner. The report is included as a starting point for the science that followed.
 
-*Summary based on: a reprint of the part on sea-floor deposits (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-2"></a>
-
-### 2. Riley 1946: ecosystem modelling
+### 2. Riley 1946: ecosystem modelling {#entry-2}
 
 Riley GA (1946). Factors controlling phytoplankton populations on Georges Bank. *Journal of Marine Research* 6, 54–73. [Open copy](https://elischolar.library.yale.edu/journal_of_marine_research/624)
 
@@ -202,9 +198,7 @@ Riley asked whether the seasonal rise and fall of phytoplankton on Georges Bank 
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-3"></a>
-
-### 3. Hedgpeth 1946: history of oceanography
+### 3. Hedgpeth 1946: history of oceanography {#entry-3}
 
 Hedgpeth JW (1946). The voyage of the *Challenger*. *The Scientific Monthly* 63, 194–202. [JSTOR](https://www.jstor.org/stable/18883)
 
@@ -216,9 +210,7 @@ Hedgpeth marked the seventieth anniversary of the *Challenger*'s return with a s
 
 *Summary based on: full text*
 
-<a id="entry-4"></a>
-
-### 4. Steemann Nielsen 1952: production and remote sensing
+### 4. Steemann Nielsen 1952: production and remote sensing {#entry-4}
 
 Steemann Nielsen E (1952). The Use of Radio-active Carbon (C14) for Measuring Organic Production in the Sea. *ICES Journal of Marine Science* 18, 117–140. [doi:10.1093/icesjms/18.2.117](https://doi.org/10.1093/icesjms/18.2.117)
 
@@ -230,9 +222,7 @@ Steemann Nielsen gave oceanography a way to measure photosynthesis in water wher
 
 *Summary based on: full text*
 
-<a id="entry-5"></a>
-
-### 5. Sverdrup 1953: phytoplankton blooms
+### 5. Sverdrup 1953: phytoplankton blooms {#entry-5}
 
 Sverdrup HU (1953). On Conditions for the Vernal Blooming of Phytoplankton. *ICES Journal of Marine Science* 18, 287–295. [doi:10.1093/icesjms/18.3.287](https://doi.org/10.1093/icesjms/18.3.287)
 
@@ -246,23 +236,19 @@ Sverdrup asked what has to be true before the spring bloom can begin. He assumed
 
 ## 1957 to 1969
 
-<a id="entry-6"></a>
-
-### 6. Ryther and Yentsch 1957: production and remote sensing
+### 6. Ryther and Yentsch 1957: production and remote sensing {#entry-6}
 
 Ryther JH, Yentsch CS (1957). The Estimation of Phytoplankton Production in the Ocean from Chlorophyll and Light Data. *Limnology and Oceanography* 2, 281–286. [doi:10.1002/lno.1957.2.3.0281](https://doi.org/10.1002/lno.1957.2.3.0281)
 
-Ryther and Yentsch asked whether ocean production could be calculated instead of incubated. They compared light-saturated photosynthesis with chlorophyll content in natural phytoplankton and in cultures, added values from the literature, and arrived at an average of 3.7 g of carbon fixed per gram of chlorophyll per hour. With that assimilation number they needed only three inputs to estimate production beneath a square metre of sea surface: chlorophyll in the water column, daily solar radiation, and the extinction coefficient of visible light. They then checked the calculated values against production measured in place.
+Ryther and Yentsch asked whether ocean production could be calculated instead of incubated. They compared light-saturated photosynthesis with chlorophyll content in coastal plankton from Woods Hole and in cultures of nine algae, added published values from Georges Bank and from lakes in Wisconsin and Bavaria, and arrived at an average of 3.7 g of carbon fixed per gram of chlorophyll per hour. With that number, only three inputs were needed to estimate daily production beneath a square metre of sea: chlorophyll, daily solar radiation, and the extinction coefficient of visible light. The calculated values were in close overall agreement with production measured in place, over a range of about ten times. The authors named the weakest point themselves. The ratio need not be constant, and probably changes with temperature, season, time of day, and species, but they thought a correct value would seldom differ from theirs by more than a factor of two, which is less than the natural range of light or chlorophyll.
 
-**Built on:** The paper depended on the radiocarbon method of [Steemann Nielsen (1952)](https://doi.org/10.1093/icesjms/18.2.117), which had made production measurable at sea but only bottle by bottle. It also drew on the older habit of treating chlorophyll as a proxy for biomass. What was new was the claim that one physiological constant, combined with light, could turn a standing stock into a rate.
+**Built on:** The curve that converts daily radiation to photosynthesis came from an earlier paper by Ryther. Chlorophyll had been compared with photosynthesis before, by Riley on Georges Bank ([Riley 1941](https://elischolar.library.yale.edu/bulletin_yale_bingham_oceanographic_collection/44)) among others. The authors measured photosynthesis by oxygen, and doubted that the radiocarbon method of [Steemann Nielsen (1952)](https://doi.org/10.1093/icesjms/18.2.117) could be read as total photosynthesis without a separate measurement of respiration. Part of the attraction was practical. Filters for chlorophyll could be stored and analysed ashore, so that production could be estimated during routine surveys.
 
-**Led to:** Almost every later production model has the same skeleton: biomass, multiplied by light, multiplied by a physiological term. Research since 1957 has mostly been an argument about that third term. [Eppley (1972)](https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/1972/704/eppley.pdf) related the assimilation number to temperature and to the carbon-to-chlorophyll ratio. [Jassby and Platt (1976)](https://doi.org/10.4319/lo.1976.21.4.0540) replaced the single constant with a fitted curve. [Behrenfeld and Falkowski (1997)](https://doi.org/10.4319/lo.1997.42.1.0001) showed that, once the depth pattern is described well, most of the remaining uncertainty sits in the maximum assimilation rate. [Longhurst et al. (1995)](https://doi.org/10.1093/plankt/17.6.1245) handled the same problem by assigning parameters to regions. When ocean colour satellites began to deliver chlorophyll maps, the approach became global, and [Field et al. (1998)](https://doi.org/10.1126/science.281.5374.237) used a descendant of it to compare land and sea. Newer models such as [Silsbe et al. (2016)](https://doi.org/10.1002/2016gb005521) start from absorbed energy instead of chlorophyll, a response to evidence that pigment per cell changes with light and nutrients. The assumption that chlorophyll can stand for biomass, which this paper made practical, is therefore the one that current work is still trying to escape.
+**Led to:** Many later production models have the same skeleton: biomass, multiplied by light, multiplied by a physiological term. Much of the research since 1957 has been about that third term. [Eppley (1972)](https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/1972/704/eppley.pdf) related the assimilation number to temperature and to the carbon-to-chlorophyll ratio. [Jassby and Platt (1976)](https://doi.org/10.4319/lo.1976.21.4.0540) replaced the single constant with a fitted curve. [Behrenfeld and Falkowski (1997)](https://doi.org/10.4319/lo.1997.42.1.0001) showed that, once the depth pattern is described well, most of the remaining uncertainty sits in the maximum assimilation rate. [Longhurst et al. (1995)](https://doi.org/10.1093/plankt/17.6.1245) handled the same problem by assigning parameters to regions. When ocean colour satellites began to deliver chlorophyll maps, the approach became global, and [Field et al. (1998)](https://doi.org/10.1126/science.281.5374.237) used a descendant of it to compare land and sea. Some newer models, such as [Silsbe et al. (2016)](https://doi.org/10.1002/2016gb005521), start from absorbed energy instead of chlorophyll, a response to evidence that pigment per cell changes with light and nutrients.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-7"></a>
-
-### 7. Redfield 1958: stoichiometry and nutrient cycles
+### 7. Redfield 1958: stoichiometry and nutrient cycles {#entry-7}
 
 Redfield AC (1958). The biological control of chemical factors in the environment. *American Scientist* 46, 205–221. [Open copy](https://ftp.soest.hawaii.edu/dkarl/misc/Oxford/article%20PDFs/I%20-%20Microbial%20ecology%20at%20sea/1958AmerSci46-205-221-Redfield.pdf)
 
@@ -274,9 +260,7 @@ Redfield argued that organisms set the chemistry of the ocean and do not merely 
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-8"></a>
-
-### 8. Hutchinson 1961: community ecology
+### 8. Hutchinson 1961: community ecology {#entry-8}
 
 Hutchinson GE (1961). The Paradox of the Plankton. *The American Naturalist* 95, 137–145. [doi:10.1086/282171](https://doi.org/10.1086/282171)
 
@@ -288,23 +272,19 @@ Hutchinson posed a question that ecologists still use as a test case. Competitiv
 
 *Summary based on: bibliographic record and secondary sources (not read in full)*
 
-<a id="entry-9"></a>
-
-### 9. Dugdale and Goering 1967: new production and export
+### 9. Dugdale and Goering 1967: new production and export {#entry-9}
 
 Dugdale RC, Goering JJ (1967). Uptake of new and regenerated forms of nitrogen in primary productivity. *Limnology and Oceanography* 12, 196–206. [doi:10.4319/lo.1967.12.2.0196](https://doi.org/10.4319/lo.1967.12.2.0196)
 
-Dugdale and Goering divided primary production according to where its nitrogen came from. Nitrate mixed up from deep water, along with fixed nitrogen gas, supports "new" production. Ammonium released by grazers and microbes within the sunlit layer supports "regenerated" production. With nitrogen-15 tracers they measured the uptake of each form separately. Nitrate accounted on average for between 8.3 and 39.5 percent of the combined nitrate and ammonium uptake. Low values were typical of subtropical waters and high values of northern temperate, coastal, and inland waters. In some cases nitrogen fixation matched or exceeded nitrate uptake. They also estimated that zooplankton in the upper 100 m of the Sargasso Sea supplied only about 10 percent of the ammonium that phytoplankton took up each day.
+Dugdale and Goering divided primary production according to where its nitrogen came from. Nitrate mixed up from deep water, along with fixed nitrogen gas, supports "new" production. Ammonium released by grazers and microbes within the sunlit layer supports "regenerated" production. With nitrogen-15 tracers they measured the uptake of each form separately. Nitrate accounted on average for between 8.3 percent of the combined uptake, at a station near Bermuda from September to January, and 39.5 percent, in two samples from the Gulf of Maine. A line of stations south through the Sargasso Sea showed that waters with low radiocarbon production also tended to have a smaller share of new production, so "rich seas are richer and poor seas are poorer" than carbon fixation suggests. Nitrogen fixation by *Trichodesmium* could match nitrate uptake. A calculation for the upper 100 m near Bermuda credited zooplankton with only about 10 percent of the ammonium that was taken up. The authors reasoned that export of organic nitrogen cannot exceed the supply of new nitrogen if the phytoplankton are to maintain themselves.
 
 **Built on:** The radiocarbon method had given oceanographers a total production rate, but the total says nothing about how much material can leave the surface. [Redfield's (1958)](https://ftp.soest.hawaii.edu/dkarl/misc/Oxford/article%20PDFs/I%20-%20Microbial%20ecology%20at%20sea/1958AmerSci46-205-221-Redfield.pdf) fixed proportions allowed nitrogen to be used as the accounting unit for that problem.
 
-**Led to:** The distinction became the basis of export research. [Eppley and Peterson (1979)](https://doi.org/10.1038/282677a0) argued that at steady state new production must equal the sinking flux, which tied nitrogen uptake to carbon storage, and they made the new-to-total ratio a routine measurement. The finding that zooplankton could not supply enough ammonium pointed to an unknown regenerating agent, which the microbial work of the next two decades identified ([Pomeroy 1974](https://doi.org/10.2307/1296885); [Azam et al. 1983](https://doi.org/10.3354/meps010257)). The remark about nitrogen fixation anticipated later work by thirty years ([Capone et al. 1997](https://doi.org/10.1126/science.276.5316.1221); [Karl et al. 1997](https://doi.org/10.1038/41474)). The framework has also been corrected. [Yool et al. (2007)](https://doi.org/10.1038/nature05885) estimated that nitrification near the surface generates about half of the nitrate consumed by growing phytoplankton worldwide, so nitrate uptake can overstate new production. The archaea found to oxidize ammonia ([Könneke et al. 2005](https://doi.org/10.1038/nature03911)) help explain why. The division remains, but nitrate can no longer be assumed to be new simply because it is nitrate.
+**Led to:** The distinction became the basis of export research. [Eppley and Peterson (1979)](https://doi.org/10.1038/282677a0) took up the steady-state argument, which tied nitrogen uptake to carbon storage, and they made the new-to-total ratio a routine measurement. The finding that zooplankton could not supply enough ammonium pointed to an unknown regenerating agent, which the microbial work of the next two decades identified ([Pomeroy 1974](https://doi.org/10.2307/1296885); [Azam et al. 1983](https://doi.org/10.3354/meps010257)). The remark about nitrogen fixation anticipated later work by thirty years ([Capone et al. 1997](https://doi.org/10.1126/science.276.5316.1221); [Karl et al. 1997](https://doi.org/10.1038/41474)). The authors assumed that nitrification in the sunlit layer was slow, and said that the scheme would need changing if it was not. [Yool et al. (2007)](https://doi.org/10.1038/nature05885) estimated that nitrification near the surface generates about half of the nitrate consumed by growing phytoplankton worldwide, so nitrate uptake can overstate new production. The archaea found to oxidize ammonia ([Könneke et al. 2005](https://doi.org/10.1038/nature03911)) help explain why. The division remains, but nitrate can no longer be assumed to be new simply because it is nitrate.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-10"></a>
-
-### 10. Manabe and Wetherald 1967: climate modelling
+### 10. Manabe and Wetherald 1967: climate modelling {#entry-10}
 
 Manabe S, Wetherald RT (1967). Thermal Equilibrium of the Atmosphere with a Given Distribution of Relative Humidity. *Journal of the Atmospheric Sciences* 24, 241–259. [doi:10.1175/1520-0469(1967)024<0241:teotaw>2.0.co;2](https://doi.org/10.1175/1520-0469%281967%29024%3C0241:teotaw%3E2.0.co%3B2)
 
@@ -316,9 +296,7 @@ Manabe and Wetherald calculated how the temperature of the atmosphere responds t
 
 *Summary based on: bibliographic record and secondary sources (not read in full)*
 
-<a id="entry-11"></a>
-
-### 11. Droop 1968: phytoplankton physiology
+### 11. Droop 1968: phytoplankton physiology {#entry-11}
 
 Droop MR (1968). Vitamin B12 and Marine Ecology. IV. The Kinetics of Uptake, Growth and Inhibition in Monochrysis Lutheri. *Journal of the Marine Biological Association of the United Kingdom* 48, 689–733. [doi:10.1017/s0025315400019238](https://doi.org/10.1017/s0025315400019238)
 
@@ -330,9 +308,7 @@ Droop studied how vitamin B12 limits the growth of the flagellate *Monochrysis l
 
 *Summary based on: abstract (not read in full)*
 
-<a id="entry-12"></a>
-
-### 12. Sanders 1968: deep-sea and benthic ecology
+### 12. Sanders 1968: deep-sea and benthic ecology {#entry-12}
 
 Sanders HL (1968). Marine Benthic Diversity: A Comparative Study. *The American Naturalist* 102, 243–282. [doi:10.1086/282541](https://doi.org/10.1086/282541)
 
@@ -344,9 +320,7 @@ Sanders compared the bivalves and polychaetes living in soft sediments across a 
 
 *Summary based on: abstract (not read in full)*
 
-<a id="entry-13"></a>
-
-### 13. Ryther 1969: fisheries and food webs
+### 13. Ryther 1969: fisheries and food webs {#entry-13}
 
 Ryther JH (1969). Photosynthesis and Fish Production in the Sea. *Science* 166, 72–76. [doi:10.1126/science.166.3901.72](https://doi.org/10.1126/science.166.3901.72)
 
@@ -358,25 +332,21 @@ Ryther estimated how many fish the ocean can produce by dividing it into three p
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-14"></a>
-
-### 14. Eppley et al. 1969: phytoplankton physiology
+### 14. Eppley et al. 1969: phytoplankton physiology {#entry-14}
 
 Eppley RW, Rogers JN, McCarthy JJ (1969). Half-saturation constants for uptake of nitrate and ammonium by marine phytoplankton. *Limnology and Oceanography* 14, 912–920. [doi:10.4319/lo.1969.14.6.0912](https://doi.org/10.4319/lo.1969.14.6.0912)
 
-Eppley, Rogers, and McCarthy measured how quickly 16 species of marine phytoplankton took up nitrate and ammonium across a range of concentrations. For each they estimated the half-saturation constant, the concentration at which uptake reaches half its maximum. The constant rose with cell size and fell with growth rate. Small oceanic species such as *Gephyrocapsa huxleyi* (then called *Coccolithus huxleyi*, and later *Emiliania huxleyi*) had values at or below 0.5 µmol L⁻¹, while the large dinoflagellate *Gonyaulax polyedra* exceeded 5 µmol L⁻¹. The authors combined these constants with responses to light, temperature, and day length to predict who would outcompete whom. *Gonyaulax*, a poor competitor for dilute nitrogen, appeared to succeed by swimming down at night into nitrate-rich water at 10 to 15 m.
+Eppley, Rogers, and McCarthy measured how quickly 16 species of marine phytoplankton took up nitrate and ammonium across a range of concentrations. For each they estimated the half-saturation constant, the concentration at which uptake reaches half its maximum. The cultures were first starved of nitrogen, and the measurements lasted 15 to 120 minutes at 18 °C. The constant tended to rise with cell size and to be lower in faster-growing species, although replicate estimates sometimes disagreed widely. Small oceanic species such as *Gephyrocapsa huxleyi* (then called *Coccolithus huxleyi*, and later *Emiliania huxleyi*) had values at or below 0.5 µmol L⁻¹, while the large dinoflagellate *Gonyaulax polyedra* exceeded 5 µmol L⁻¹. For four species the authors combined these constants with published responses of growth to light to predict who would outcompete whom. *Gephyrocapsa* should win when nitrogen and light are low, and the coastal diatom *Skeletonema* when both are high, which matched the appearance of diatoms off California during upwelling. *Gonyaulax*, a poor competitor for dilute nitrogen, appeared to succeed by swimming down at night into nitrate-rich water at 10 to 15 m.
 
 **Built on:** The approach borrowed enzyme kinetics and applied them to whole cells, following the argument of [Dugdale (1967)](https://doi.org/10.4319/lo.1967.12.4.0685) that uptake should saturate. It gave a measurable meaning to the vague idea that oceanic species are adapted to poor waters.
 
-**Led to:** This was one of the first papers to explain where species live by using measured traits. The size relationship became a foundation for the argument that small cells dominate the oligotrophic ocean, later confirmed when tiny cyanobacteria were discovered there ([Waterbury et al. 1979](https://doi.org/10.1038/277293a0); [Chisholm et al. 1988](https://doi.org/10.1038/334340a0)). Uptake constants went directly into ecosystem models, including that of [Fasham et al. (1990)](https://doi.org/10.1357/002224090784984678). The strategy of comparing species by their parameters grew into trait-based ecology, set out by [Litchman et al. (2007)](https://doi.org/10.1111/j.1461-0248.2007.01117.x), and into the randomized trait assignments of [Follows et al. (2007)](https://doi.org/10.1126/science.1138544). Critics later pointed out that a half-saturation constant alone is an incomplete measure of competitive ability, because the maximum uptake rate also matters, so affinity is often preferred. [Droop's (1968)](https://doi.org/10.1017/s0025315400019238) cell quota showed too that uptake is not the same as growth. The same style of analysis has since been applied to microbes. [Martens-Habbena et al. (2009)](https://doi.org/10.1038/nature08465) used ammonium kinetics to explain why archaea, and not bacteria, dominate nitrification in dilute seawater.
+**Led to:** This was one of the first papers to explain where species live by using measured traits. The size relationship became a foundation for the argument that small cells dominate the oligotrophic ocean, later confirmed when tiny cyanobacteria were discovered there ([Waterbury et al. 1979](https://doi.org/10.1038/277293a0); [Chisholm et al. 1988](https://doi.org/10.1038/334340a0)). Uptake constants went directly into ecosystem models, including that of [Fasham et al. (1990)](https://doi.org/10.1357/002224090784984678). The strategy of comparing species by their parameters grew into trait-based ecology, set out by [Litchman et al. (2007)](https://doi.org/10.1111/j.1461-0248.2007.01117.x), and into the randomized trait assignments of [Follows et al. (2007)](https://doi.org/10.1126/science.1138544). Critics later pointed out that a half-saturation constant alone is an incomplete measure of competitive ability, because the maximum uptake rate also matters, so affinity is often preferred. [Droop's (1968)](https://doi.org/10.1017/s0025315400019238) work had already shown that uptake is not the same as growth, a caution that the authors repeated. The same style of analysis has since been applied to microbes. [Martens-Habbena et al. (2009)](https://doi.org/10.1038/nature08465) used ammonium kinetics to explain why archaea, and not bacteria, dominate nitrification in dilute seawater.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
 ## 1970s
 
-<a id="entry-15"></a>
-
-### 15. Ryther and Dunstan 1971: eutrophication and oxygen
+### 15. Ryther and Dunstan 1971: eutrophication and oxygen {#entry-15}
 
 Ryther JH, Dunstan WM (1971). Nitrogen, Phosphorus, and Eutrophication in the Coastal Marine Environment. *Science* 171, 1008–1013. [doi:10.1126/science.171.3975.1008](https://doi.org/10.1126/science.171.3975.1008)
 
@@ -388,9 +358,7 @@ Ryther and Dunstan asked which nutrient controls algal growth in polluted coasta
 
 *Summary based on: abstract (not read in full)*
 
-<a id="entry-16"></a>
-
-### 16. Eppley 1972: phytoplankton physiology
+### 16. Eppley 1972: phytoplankton physiology {#entry-16}
 
 Eppley RW (1972). Temperature and phytoplankton growth in the sea. *Fishery Bulletin* 70, 1063–1085. [Open copy](https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/1972/704/eppley.pdf)
 
@@ -402,37 +370,31 @@ Eppley gathered roughly 200 laboratory growth rates, covering about 130 species 
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-17"></a>
-
-### 17. Sheldon et al. 1972: size structure
+### 17. Sheldon et al. 1972: size structure {#entry-17}
 
 Sheldon RW, Prakash A, Sutcliffe WH (1972). The size distribution of particles in the ocean. *Limnology and Oceanography* 17, 327–340. [doi:10.4319/lo.1972.17.3.0327](https://doi.org/10.4319/lo.1972.17.3.0327)
 
-Sheldon, Prakash, and Sutcliffe used electronic particle counters to measure how much material the ocean holds in each size class from about 1 to 100 µm. They sampled surface and deep water in the Atlantic and Pacific. The shape of the spectra changed predictably with location and depth, but total volume in equal logarithmic size intervals was surprisingly even. From this they proposed a bold generalization: to a first approximation, roughly equal amounts of material occur in every logarithmic size class across the whole range from bacteria to whales.
+Sheldon, Prakash, and Sutcliffe used electronic particle counters to measure how much material the ocean holds in each size class from about 1 to 100 µm. They sampled the Atlantic, Pacific, and Southern Oceans. Subtropical water held little material, spread evenly over equal logarithmic size intervals. Temperate and polar water held more, with peaks from phytoplankton blooms. Below the surface the spectra were flat and dilute everywhere. The counters could not tell living cells from detritus. From this the authors proposed a bold generalization: to a first approximation, roughly equal amounts of material occur in every logarithmic size class from bacteria to whales. The extension beyond about 4 mm rested on a few published estimates for krill, tuna, and whales, and they allowed that stocks might fall by a factor of two to four between phytoplankton and whales. They also saw what the pattern required. If large animals eat small ones and biomass is even, production must fall steadily with size, and published growth rates showed that it does.
 
 **Built on:** Particle counters had been developed for blood cells and were adapted to seawater during the 1960s, as in the continuous size spectrum of [Sheldon and Parsons (1967)](https://doi.org/10.1139/f67-081). Biological oceanographers had previously sorted life by species or by the net that caught it. Sizing everything on one axis removed taxonomy and allowed very different ecosystems to be compared.
 
 **Led to:** The size spectrum became a major branch of theory, reviewed by [Blanchard et al. (2017)](https://doi.org/10.1016/j.tree.2016.12.003). Later workers derived the flat slope from metabolic scaling, transfer efficiency, and the ratio between predator and prey size, and the slope became an indicator of how ecosystems are fished. [Sieburth et al. (1978)](https://doi.org/10.4319/lo.1978.23.6.1256) gave the size classes their names. [Azam et al. (1983)](https://doi.org/10.3354/meps010257) drew on Sheldon's distribution when they set out the microbial loop, which rests on small predators eating slightly smaller prey. The hypothesis itself waited almost fifty years for a full test. [Hatton et al. (2021)](https://doi.org/10.1126/sciadv.abh3732) assembled global data and found that biomass is indeed close to constant, near 1 Pg wet weight in most order-of-magnitude size classes. Bacteria lie above the line and large mammals below it. They also concluded that human activity has truncated the upper third of the spectrum, a result consistent with the historical losses described by [Jackson et al. (2001)](https://doi.org/10.1126/science.1059199). The conjecture was simple, and in outline it has held. Size-based models now support both fisheries advice and projections of animal biomass in a warmer ocean.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-18"></a>
-
-### 18. Frost 1972: zooplankton and grazing
+### 18. Frost 1972: zooplankton and grazing {#entry-18}
 
 Frost BW (1972). Effects of size and concentration of food particles on the feeding behavior of the marine planktonic copepod Calanus pacificus. *Limnology and Oceanography* 17, 805–815. [doi:10.4319/lo.1972.17.6.0805](https://doi.org/10.4319/lo.1972.17.6.0805)
 
-Frost fed adult females of the copepod *Calanus pacificus* on single-species cultures of centric diatoms and measured how much they ate. Ingestion rose in proportion to cell concentration until it reached a maximum. Expressed as carbon, that maximum was the same for diatoms from 11 to 87 µm in diameter. Size mattered in another way: the larger the cells, the lower the carbon concentration needed to reach the maximum. A copepod could therefore meet its daily requirement in fairly dilute water, provided the cells were large.
+Frost fed adult females of the copepod *Calanus pacificus* on single-species cultures of centric diatoms and measured how much they ate. Ingestion rose in proportion to cell concentration until it reached a maximum, about 39 percent of the animal's own carbon per day at 12.5 °C. Expressed as carbon, that maximum was the same for four diatoms from 11 to 87 µm in diameter. Cells of 4 µm were too small to be eaten at a measurable rate. Size mattered in another way: the larger the cells, the lower the carbon concentration needed to reach the maximum. A copepod could therefore meet its daily requirement in fairly dilute water, provided the cells were large.
 
-**Built on:** The experiments brought to the plankton the functional response known from terrestrial predation studies such as [Holling (1959)](https://doi.org/10.4039/ent91293-5). Earlier feeding studies had given scattered and conflicting results, partly because concentration was not controlled carefully and partly because cell number, volume, and carbon were used interchangeably. Frost's choice of carbon as the common unit brought order to them.
+**Built on:** The experiments brought to the plankton the functional response known from terrestrial predation studies such as [Holling (1959)](https://doi.org/10.4039/ent91293-5). In earlier feeding studies the effect of size had been confused with differences in the shape and chemistry of the algae, and starved animals had been measured in their first hours of abnormally fast feeding. Frost used diatoms of one shape, ran experiments for days, and compared them in units of carbon.
 
-**Led to:** The saturating curve became the usual way to represent grazing in plankton models, from Steele's early work to [Fasham et al. (1990)](https://doi.org/10.1357/002224090784984678). The dependence on size gave a mechanistic reason why the classical food chain, from large diatoms to copepods to fish, works best where cells are large. It fits Ryther's picture of short, efficient chains in upwelling regions ([Ryther 1969](https://doi.org/10.1126/science.166.3901.72)). It also marked the limits of copepods. If they feed poorly on tiny cells, something else must consume the small phytoplankton that dominate the open ocean. [Landry and Hassett (1982)](https://doi.org/10.1007/bf00397668) devised the method that measured those smaller grazers, and [Calbet and Landry (2004)](https://doi.org/10.4319/lo.2004.49.1.0051) concluded that they are the main consumers of primary production. Later research, helped by high-speed filming, showed that copepods do not simply sieve water but detect, select, and reject individual particles. The shape of the response at low food remains important, since a feeding threshold can stabilize modelled ecosystems that would otherwise crash.
+**Led to:** A saturating response, which Frost drew as two straight lines, became the usual way to represent grazing in plankton models, from Steele's early work to [Fasham et al. (1990)](https://doi.org/10.1357/002224090784984678). The dependence on size gave a mechanistic reason why the classical food chain, from large diatoms to copepods to fish, works best where cells are large. It fits Ryther's picture of short, efficient chains in upwelling regions ([Ryther 1969](https://doi.org/10.1126/science.166.3901.72)). It also marked the limits of copepods. If they feed poorly on tiny cells, something else must consume the small phytoplankton that dominate the open ocean. [Landry and Hassett (1982)](https://doi.org/10.1007/bf00397668) devised the method that measured those smaller grazers, and [Calbet and Landry (2004)](https://doi.org/10.4319/lo.2004.49.1.0051) concluded that they are the main consumers of primary production. Later research, helped by high-speed filming, showed that copepods do not simply sieve water but detect, select, and reject individual particles. The shape of the response at low food remains important, since a feeding threshold can stabilize modelled ecosystems that would otherwise crash.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-19"></a>
-
-### 19. Pomeroy 1974: microbial food web
+### 19. Pomeroy 1974: microbial food web {#entry-19}
 
 Pomeroy LR (1974). The Ocean's Food Web, A Changing Paradigm. *BioScience* 24, 499–504. [doi:10.2307/1296885](https://doi.org/10.2307/1296885)
 
@@ -444,9 +406,7 @@ Pomeroy argued that the textbook picture of the ocean, in which diatoms feed cop
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-20"></a>
-
-### 20. Estes and Palmisano 1974: food webs and top-down control
+### 20. Estes and Palmisano 1974: food webs and top-down control {#entry-20}
 
 Estes JA, Palmisano JF (1974). Sea Otters: Their Role in Structuring Nearshore Communities. *Science* 185, 1058–1060. [doi:10.1126/science.185.4156.1058](https://doi.org/10.1126/science.185.4156.1058)
 
@@ -458,37 +418,31 @@ Estes and Palmisano compared western Aleutian islands that had sea otters with i
 
 *Summary based on: abstract (not read in full)*
 
-<a id="entry-21"></a>
-
-### 21. Jassby and Platt 1976: phytoplankton physiology
+### 21. Jassby and Platt 1976: phytoplankton physiology {#entry-21}
 
 Jassby AD, Platt T (1976). Mathematical formulation of the relationship between photosynthesis and light for phytoplankton. *Limnology and Oceanography* 21, 540–547. [doi:10.4319/lo.1976.21.4.0540](https://doi.org/10.4319/lo.1976.21.4.0540)
 
-Jassby and Platt set out to find the best equation for the relationship between photosynthesis and light. Eight different formulas were already in use, each with its own parameters, so results from different laboratories could not be compared. The authors rewrote all eight in terms of the same two quantities, both normalized to chlorophyll: the initial slope at low light, and the maximum rate at saturation. They then fitted each version to 188 light-saturation experiments carried out on natural phytoplankton at three coastal sites in Nova Scotia over two years. The hyperbolic tangent was the most consistently useful description up to light saturation.
+Jassby and Platt set out to find the best equation for the relationship between photosynthesis and light. They took eight formulas, rewrote them all in terms of the same two quantities, both normalized to chlorophyll, and so made them directly comparable. The quantities are the initial slope at low light and the maximum rate at saturation. Each formula was then fitted to 188 light-saturation experiments on natural phytoplankton from three coastal sites in Nova Scotia, made over two years. The hyperbolic tangent, which they believed had not been used for photosynthesis before, was the most consistently useful. It gave the best fit in 38 percent of the experiments, twice as often as its nearest rival. Two of the most widely used equations, including the rectangular hyperbola borrowed from enzyme kinetics, described the data worst. The comparison stopped at light saturation. The authors left out photoinhibition, because it would need another parameter and would depend on how long cells had been exposed.
 
-**Built on:** The candidate equations had accumulated since the early twentieth century from work on leaves, algae, and enzymes. [Ryther and Yentsch (1957)](https://doi.org/10.1002/lno.1957.2.3.0281) had used a single saturated rate for all phytoplankton. Jassby and Platt retained that quantity but added the slope, which governs photosynthesis in the dim lower part of the photic zone, where much of the ocean's chlorophyll is found.
+**Built on:** The candidate equations had accumulated since Blackman's two straight lines of 1905. [Ryther and Yentsch (1957)](https://doi.org/10.1002/lno.1957.2.3.0281) had used a single saturated rate for all phytoplankton. Jassby and Platt retained that quantity but added the slope, which governs photosynthesis in the dim lower part of the photic zone. They did not claim that the winning function explains photosynthesis. It was chosen for its ability to describe data with two parameters that have a physical meaning.
 
-**Led to:** The lasting achievement was the common notation more than the winning function. The slope and the maximum rate are still reported in this form, which allows data from many cruises to be pooled. [Platt et al. (1980)](https://elischolar.library.yale.edu/journal_of_marine_research/1525) added photoinhibition, extending the curve into the bright surface layer. The two parameters then became the physiological core of regional and global production estimates. [Longhurst et al. (1995)](https://doi.org/10.1093/plankt/17.6.1245) assigned them to 57 provinces, and [Behrenfeld and Falkowski (1997)](https://doi.org/10.4319/lo.1997.42.1.0001) modelled a related maximum as a function of temperature. A lingering difficulty is that the parameters are not constants. They vary with temperature, nutrients, light history, and species, and dedicated models such as [Geider et al. (1998)](https://doi.org/10.4319/lo.1998.43.4.0679) try to predict how. Active fluorescence instruments can now estimate photosynthetic parameters far faster than bottle incubations, but those estimates are still usually judged against curves of the kind that this paper standardized.
+**Led to:** The common notation may have mattered more than the winning function. The slope and the maximum rate are still reported in this form, which allows data from many cruises to be pooled. [Platt et al. (1980)](https://elischolar.library.yale.edu/journal_of_marine_research/1525) added photoinhibition, extending the curve into the bright surface layer. The two parameters then became the physiological core of many regional and global production estimates. [Longhurst et al. (1995)](https://doi.org/10.1093/plankt/17.6.1245) assigned them to 57 provinces, and [Behrenfeld and Falkowski (1997)](https://doi.org/10.4319/lo.1997.42.1.0001) modelled a related maximum as a function of temperature. A lingering difficulty is that the parameters are not constants. They vary with temperature, nutrients, light history, and species, and dedicated models such as [Geider et al. (1998)](https://doi.org/10.4319/lo.1998.43.4.0679) try to predict how. Active fluorescence instruments can now estimate photosynthetic parameters far faster than bottle incubations, but those estimates are still often judged against curves of the kind that this paper standardized.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-22"></a>
-
-### 22. Hobbie et al. 1977: methods in microbial oceanography
+### 22. Hobbie et al. 1977: methods in microbial oceanography {#entry-22}
 
 Hobbie JE, Daley RJ, Jasper S (1977). Use of nuclepore filters for counting bacteria by fluorescence microscopy. *Applied and Environmental Microbiology* 33, 1225–1228. [doi:10.1128/aem.33.5.1225-1228.1977](https://doi.org/10.1128/aem.33.5.1225-1228.1977)
 
-Hobbie, Daley, and Jasper published a four-page methods paper that changed the known abundance of life in the sea. Bacteria were already being stained with a fluorescent dye and counted on filters under the microscope, but cellulose filters let many cells sink into the matrix, out of sight. Polycarbonate Nuclepore filters have a flat surface and uniform pores, so all of the cells stay on top. The filters had to be dyed with irgalan black first to suppress their own fluorescence. In lake and ocean samples, counts were twice as high as on cellulose.
+Hobbie, Daley, and Jasper published a four-page methods paper that changed the known abundance of life in the sea. Bacteria were already being stained with a fluorescent dye and counted on filters under the microscope, but cellulose filters let many cells sink into the matrix, out of sight. Polycarbonate Nuclepore filters have a flat surface and uniform pores, so all of the cells stay on top. The filters had to be dyed with irgalan black first to suppress their own fluorescence. In lakes, a reservoir, and an estuary, cellulose filters showed only a third to just over a half of the bacteria seen on Nuclepore. Fewer than 1 percent of cells passed through the cellulose, so the rest were trapped inside it. Most cells were under 0.7 µm across, and a 0.4 µm filter caught only 56 percent of those in one lake. The authors also reported unpublished ocean counts off Africa, from 6.3 × 10⁶ per mL in rich coastal water to 3.4 × 10⁴ at 4,200 m.
 
-**Built on:** Marine microbiology had relied on growing colonies on plates, which recovers only a tiny fraction of living cells. Direct counting by epifluorescence, as in [Daley and Hobbie (1975)](https://doi.org/10.4319/lo.1975.20.5.0875), had begun to expose the discrepancy. The contribution of Hobbie and colleagues was to make the count reliable and easy enough to become routine.
+**Built on:** Marine microbiology had relied on growing colonies on plates, which recovers only a tiny fraction of living cells. Direct counting by epifluorescence, as in [Daley and Hobbie (1975)](https://doi.org/10.4319/lo.1975.20.5.0875), had begun to expose the discrepancy. The contribution of Hobbie and colleagues was to make the count reliable and easy enough to become routine, and they supported it with comparisons against electron microscopy and a chemical assay.
 
 **Led to:** The method established that surface seawater typically holds something like 10⁶ bacteria per mL, and it did so consistently enough for laboratories to compare results. That abundance was an essential input to the microbial loop ([Azam et al. 1983](https://doi.org/10.3354/meps010257)), whose authors cite this count directly, and to the production estimates of [Fuhrman and Azam (1982)](https://doi.org/10.1007/bf00397184). With minor changes of stain and pore size the same approach revealed orange-fluorescing *Synechococcus* ([Waterbury et al. 1979](https://doi.org/10.1038/277293a0)), and eventually viruses, whose abundance was first measured by electron microscopy ([Bergh et al. 1989](https://doi.org/10.1038/340467a0)). Flow cytometry has taken over much routine counting and led to the discovery of *Prochlorococcus* ([Chisholm et al. 1988](https://doi.org/10.1038/334340a0)), but filter counts still provide the reference. The gap between the microscope and the culture plate also posed the question that molecular methods later answered: what are all these cells? [Giovannoni et al. (1990)](https://doi.org/10.1038/345060a0) opened their paper on Sargasso Sea diversity with exactly that discrepancy. It is a useful reminder that a better filter can matter as much as a new theory.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-23"></a>
-
-### 23. Morel and Prieur 1977: production and remote sensing
+### 23. Morel and Prieur 1977: production and remote sensing {#entry-23}
 
 Morel A, Prieur L (1977). Analysis of variations in ocean color. *Limnology and Oceanography* 22, 709–722. [doi:10.4319/lo.1977.22.4.0709](https://doi.org/10.4319/lo.1977.22.4.0709)
 
@@ -500,9 +454,7 @@ Morel and Prieur explained why the sea has the colour it has. They measured the 
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-24"></a>
-
-### 24. Margalef 1978: community ecology
+### 24. Margalef 1978: community ecology {#entry-24}
 
 Margalef R (1978). Life-forms of phytoplankton as survival alternatives in an unstable environment. *Oceanologica Acta* 1, 493–509. [Open copy](https://archimer.ifremer.fr/doc/00123/23403/)
 
@@ -514,23 +466,19 @@ Margalef proposed that the shapes and habits of phytoplankton are survival strat
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-25"></a>
-
-### 25. Sieburth et al. 1978: size structure
+### 25. Sieburth et al. 1978: size structure {#entry-25}
 
 Sieburth JM, Smetacek V, Lenz J (1978). Pelagic ecosystem structure: Heterotrophic compartments of the plankton and their relationship to plankton size fractions. *Limnology and Oceanography* 23, 1256–1263. [doi:10.4319/lo.1978.23.6.1256](https://doi.org/10.4319/lo.1978.23.6.1256)
 
-Sieburth, Smetacek, and Lenz proposed a vocabulary that is now so familiar that its source is often forgotten. They divided the plankton into size fractions named with metric prefixes and added new terms, picoplankton and femtoplankton, at the small end of the scale. They then matched the fractions to trophic roles. In current usage picoplankton covers cells from 0.2 to 2 µm, nanoplankton from 2 to 20, and microplankton from 20 to 200. The point was that heterotrophic compartments, from bacteria to protozoa to larger animals, could be separated in practice by filtration, because in the sea size is closely tied to what an organism eats.
+Sieburth, Smetacek, and Lenz proposed a vocabulary that is now so familiar that its source is often forgotten. In an eight-page comment they divided the plankton into size fractions, each spanning a factor of ten: microplankton from 20 to 200 µm, nanoplankton from 2 to 20, and two new terms, picoplankton from 0.2 to 2 µm and femtoplankton from 0.02 to 0.2. The prefixes were chosen because they roughly match the weight of a single organism, from micrograms down to femtograms. The authors also sorted organisms by how they feed. Anything with chlorophyll counted as phytoplankton. Colourless flagellates, ciliates, and amoebae became the protozooplankton, a group that grows as fast as the algae it eats and releases nutrients without making heavy, sinking pellets. For heterotrophs the two schemes nearly coincide, so filtration could separate bacteria, protozoa, and animals. A place was reserved for viruses, which the first author had seen in ocean samples.
 
-**Built on:** Earlier divisions were based on nets and lumped everything that passed through them as nannoplankton. [Sheldon et al. (1972)](https://doi.org/10.4319/lo.1972.17.3.0327) had shown that particles could be described continuously by size. [Pomeroy (1974)](https://doi.org/10.2307/1296885) had argued that the smallest organisms carry much of the energy flow. A shared scale was needed before the two ideas could be combined.
+**Built on:** Size names had been in use since the 1890s, but the smallest class, ultrananoplankton, left no place for bacteria. [Sheldon et al. (1972)](https://doi.org/10.4319/lo.1972.17.3.0327) had shown that particles could be described continuously by size. The filters and stain of [Hobbie et al. (1977)](https://doi.org/10.1128/aem.33.5.1225-1228.1977) made the smallest cells countable. [Pomeroy (1974)](https://doi.org/10.2307/1296885), though not cited, had argued that such cells carry much of the energy flow.
 
-**Led to:** The terms structured the research that followed. Within a year *Synechococcus* was reported as a widespread member of what would be called the picoplankton ([Waterbury et al. 1979](https://doi.org/10.1038/277293a0)), and within a decade *Prochlorococcus* joined it ([Chisholm et al. 1988](https://doi.org/10.1038/334340a0)). The microbial loop of [Azam et al. (1983)](https://doi.org/10.3354/meps010257) is essentially a food web drawn across these fractions, and its authors cite Sieburth's work on flagellates. Size-fractionated chlorophyll and production became routine measurements, and the difference between waters dominated by small and by large cells became a main predictor of export. Global surveys still sample by filter size. The Tara Oceans expedition collected organisms in fractions from viruses to small animals ([Sunagawa et al. 2015](https://doi.org/10.1126/science.1261359)), and [de Vargas et al. (2015)](https://doi.org/10.1126/science.1261605) used the design to survey eukaryotes from 0.8 µm to a few millimetres. The scheme does not separate autotrophs from heterotrophs, or show that many protists are both. That limitation has become more important as mixotrophy has been recognized as common.
+**Led to:** The terms structured the research that followed. Within a year *Synechococcus* was reported as a widespread member of what would be called the picoplankton ([Waterbury et al. 1979](https://doi.org/10.1038/277293a0)), and within a decade *Prochlorococcus* joined it ([Chisholm et al. 1988](https://doi.org/10.1038/334340a0)). The microbial loop of [Azam et al. (1983)](https://doi.org/10.3354/meps010257) is essentially a food web drawn across these fractions, and its authors cite Sieburth's work on flagellates. Size-fractionated chlorophyll and production became routine measurements, and the difference between waters dominated by small and by large cells became a main predictor of export. Global surveys still sample by filter size. The Tara Oceans expedition collected organisms in fractions from viruses to small animals ([Sunagawa et al. 2015](https://doi.org/10.1126/science.1261359)), and [de Vargas et al. (2015)](https://doi.org/10.1126/science.1261605) used the design to survey eukaryotes from 0.8 µm to a few millimetres. Using chlorophyll to separate producers from consumers does not show that many protists are both. The authors placed mixotrophs with the phytoplankton, a choice that has become less comfortable as mixotrophy has been recognized as common.
 
-*Summary based on: bibliographic record and secondary sources (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-26"></a>
-
-### 26. Corliss et al. 1979: deep-sea and benthic ecology
+### 26. Corliss et al. 1979: deep-sea and benthic ecology {#entry-26}
 
 Corliss JB, Dymond J, Gordon LI, Edmond JM, von Herzen RP, Ballard RD, Green K, Williams D, Bainbridge A, Crane K, et al. (1979). Submarine Thermal Springs on the Galápagos Rift. *Science* 203, 1073–1083. [doi:10.1126/science.203.4385.1073](https://doi.org/10.1126/science.203.4385.1073)
 
@@ -542,9 +490,7 @@ Corliss and colleagues used the submersible Alvin to explore the Galápagos Rift
 
 *Summary based on: abstract (not read in full)*
 
-<a id="entry-27"></a>
-
-### 27. Eppley and Peterson 1979: new production and export
+### 27. Eppley and Peterson 1979: new production and export {#entry-27}
 
 Eppley RW, Peterson BJ (1979). Particulate organic matter flux and planktonic new production in the deep ocean. *Nature* 282, 677–680. [doi:10.1038/282677a0](https://doi.org/10.1038/282677a0)
 
@@ -556,9 +502,7 @@ Eppley and Peterson connected the nitrogen cycle at the surface to the carbon fl
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-28"></a>
-
-### 28. Waterbury et al. 1979: picocyanobacteria
+### 28. Waterbury et al. 1979: picocyanobacteria {#entry-28}
 
 Waterbury JB, Watson SW, Guillard RRL, Brand LE (1979). Widespread occurrence of a unicellular, marine, planktonic, cyanobacterium. *Nature* 277, 293–294. [doi:10.1038/277293a0](https://doi.org/10.1038/277293a0)
 
@@ -570,9 +514,7 @@ Waterbury, Watson, Guillard, and Brand reported that a tiny cyanobacterium is sp
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-29"></a>
-
-### 29. Shuter 1979: phytoplankton physiology
+### 29. Shuter 1979: phytoplankton physiology {#entry-29}
 
 Shuter B (1979). A model of physiological adaptation in unicellular algae. *Journal of Theoretical Biology* 78, 519–552. [doi:10.1016/0022-5193(79)90189-9](https://doi.org/10.1016/0022-5193%2879%2990189-9)
 
@@ -586,9 +528,7 @@ Shuter asked why an algal cell changes its composition when its surroundings cha
 
 ## 1980s
 
-<a id="entry-30"></a>
-
-### 30. Armstrong and McGehee 1980: community ecology
+### 30. Armstrong and McGehee 1980: community ecology {#entry-30}
 
 Armstrong RA, McGehee R (1980). Competitive Exclusion. *The American Naturalist* 115, 151–170. [doi:10.1086/283553](https://doi.org/10.1086/283553)
 
@@ -600,9 +540,7 @@ Armstrong and McGehee examined the rule that two species cannot live indefinitel
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-31"></a>
-
-### 31. Hovis et al. 1980: production and remote sensing
+### 31. Hovis et al. 1980: production and remote sensing {#entry-31}
 
 Hovis WA, Clark DK, Anderson F, Austin RW, Wilson WH, Baker ET, Ball D, Gordon HR, Mueller JL, El-Sayed SZ, et al. (1980). Nimbus-7 Coastal Zone Color Scanner: System Description and Initial Imagery. *Science* 210, 60–63. [doi:10.1126/science.210.4465.60](https://doi.org/10.1126/science.210.4465.60)
 
@@ -614,9 +552,7 @@ Hovis and colleagues introduced the first satellite instrument built to observe 
 
 *Summary based on: abstract (not read in full)*
 
-<a id="entry-32"></a>
-
-### 32. Cavanaugh et al. 1981: deep-sea and benthic ecology
+### 32. Cavanaugh et al. 1981: deep-sea and benthic ecology {#entry-32}
 
 Cavanaugh CM, Gardiner SL, Jones ML, Jannasch HW, Waterbury JB (1981). Prokaryotic Cells in the Hydrothermal Vent Tube Worm Riftia pachyptila Jones: Possible Chemoautotrophic Symbionts. *Science* 213, 340–342. [doi:10.1126/science.213.4505.340](https://doi.org/10.1126/science.213.4505.340)
 
@@ -628,9 +564,7 @@ The giant tube worm *Riftia pachyptila*, found in dense thickets at Pacific hydr
 
 *Summary based on: abstract (not read in full)*
 
-<a id="entry-33"></a>
-
-### 33. Steele and Henderson 1981: ecosystem modelling
+### 33. Steele and Henderson 1981: ecosystem modelling {#entry-33}
 
 Steele JH, Henderson EW (1981). A Simple Plankton Model. *The American Naturalist* 117, 676–691. [doi:10.1086/283752](https://doi.org/10.1086/283752)
 
@@ -642,37 +576,31 @@ Steele and Henderson used a small model to explain a puzzle from experiments wit
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-34"></a>
-
-### 34. Fuhrman and Azam 1982: methods in microbial oceanography
+### 34. Fuhrman and Azam 1982: methods in microbial oceanography {#entry-34}
 
 Fuhrman JA, Azam F (1982). Thymidine incorporation as a measure of heterotrophic bacterioplankton production in marine surface waters: Evaluation and field results. *Marine Biology* 66, 109–120. [doi:10.1007/bf00397184](https://doi.org/10.1007/bf00397184)
 
-Fuhrman and Azam developed a practical way to measure how fast bacteria grow in the sea. They added radioactive thymidine, which cells build into DNA, and followed its incorporation. Autoradiography showed that the label went mainly into bacteria that do not photosynthesize, and that a third or more of countable bacteria were active. From the DNA content of marine bacteria and the dilution of the label they derived a factor to convert uptake into cells produced. In the Southern California Bight bacterial populations doubled in a few days on average. Offshore bacterial production was about 5 to 25 percent of primary production. Assuming 50 percent growth efficiency, bacteria would consume 10 to 50 percent of the carbon fixed.
+Fuhrman and Azam developed a practical way to measure how fast bacteria grow in the sea. They added radioactive thymidine, which cells build into DNA, and followed its incorporation. Autoradiography showed that the label went mainly into bacteria that do not photosynthesize, and that a third or more of countable bacteria were active. Parallel experiments with labelled phosphate showed that cells diluted the thymidine with their own, so that uptake alone understated DNA synthesis three- to sevenfold. With that correction and a measured 2.6 fg of DNA per cell, they derived a factor to convert uptake into cells produced. A second factor, taken directly from the increase of cells in filtered seawater, agreed within about 25%. In the Southern California Bight nearshore bacteria doubled every 1 to 4 days, and offshore bacteria sometimes took a week or more. Offshore bacterial production was about 5 to 25% of primary production. Assuming 50% growth efficiency, bacteria would consume 10 to 50% of the carbon fixed. The authors warned that the factors might not apply in other waters.
 
 **Built on:** The authors had already estimated bacterial production in coastal waters ([Fuhrman and Azam 1980](https://doi.org/10.1128/aem.39.6.1085-1095.1980)). Reliable counts, made possible by [Hobbie et al. (1977)](https://doi.org/10.1128/aem.33.5.1225-1228.1977), provided abundance, but a large standing stock might have been dormant. [Pomeroy (1974)](https://doi.org/10.2307/1296885) had argued that microbial activity was high, using respiration and scattered uptake data.
 
 **Led to:** The estimate of 10 to 50 percent was quoted the following year in the abstract of the microbial loop paper ([Azam et al. 1983](https://doi.org/10.3354/meps010257)), where it became the central quantitative claim. The method spread quickly because it was fast and could be used at sea. [Kirchman et al. (1985)](https://doi.org/10.1128/aem.49.3.599-607.1985) introduced a companion technique based on leucine and protein synthesis, which is now often preferred for its sensitivity. [Cole et al. (1988)](https://doi.org/10.3354/meps043001) compared many fresh and saltwater ecosystems and found that bacterial and primary production vary together. The main uncertainty moved to growth efficiency, which is frequently well below the 50 percent assumed here. Lower efficiency means that bacteria process more carbon for the same production, and return more of it as carbon dioxide. That adjustment has large consequences for whether parts of the open ocean are net sources or sinks of carbon, a dispute that still depends on bacterial measurements.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-35"></a>
-
-### 35. Landry and Hassett 1982: zooplankton and grazing
+### 35. Landry and Hassett 1982: zooplankton and grazing {#entry-35}
 
 Landry MR, Hassett RP (1982). Estimating the grazing impact of marine micro-zooplankton. *Marine Biology* 67, 283–288. [doi:10.1007/bf00397668](https://doi.org/10.1007/bf00397668)
 
-Grazers smaller than about 200 µm are hard to study because they cannot be separated from the phytoplankton they eat. Landry and Hassett solved the problem by dilution. If seawater is mixed with filtered seawater in different proportions, phytoplankton continue to grow at the same rate, but predators and prey meet less often, so grazing falls. A plot of apparent growth against dilution then gives growth as the intercept and grazing as the slope. Off the coast of Washington in October 1980, microzooplankton removed 6 to 24 percent of phytoplankton standing stock per day, equal to 17 to 52 percent of daily production. Copepod nauplii and tintinnids appeared to do most of the grazing, while naked ciliates were numerous but seemed to matter less.
+Grazers smaller than about 200 µm are hard to study because they cannot be separated from the phytoplankton they eat. Landry and Hassett solved the problem by dilution. If seawater is mixed with filtered seawater in different proportions, phytoplankton continue to grow at the same rate, but predators and prey meet less often, so grazing falls. A plot of apparent growth against dilution then gives growth as the intercept and grazing as the slope. Three experiments off the coast of Washington in October 1980 showed microzooplankton removing 6 to 24% of phytoplankton standing stock per day, equal to 17 to 52% of daily production. In one of the three, grazing could not be told apart from zero. Copepod nauplii and tintinnids appeared to do most of the grazing, while naked ciliates were numerous but seemed to matter less. Nutrients had to be added to the bottles. Without them the crowded, undiluted bottles ran out of nitrate, and grazing seemed much higher than it was.
 
-**Built on:** Zooplankton research had centred on copepods, whose feeding could be measured one animal at a time, as in the work of [Frost (1972)](https://doi.org/10.4319/lo.1972.17.6.0805). [Dugdale and Goering (1967)](https://doi.org/10.4319/lo.1967.12.2.0196) and [Pomeroy (1974)](https://doi.org/10.2307/1296885) had given reasons to suspect that smaller consumers were important, but there was no routine way to measure them in a natural community.
+**Built on:** Zooplankton research had centred on copepods, whose feeding could be measured one animal at a time, as in the work of [Frost (1972)](https://doi.org/10.4319/lo.1972.17.6.0805). [Dugdale and Goering (1967)](https://doi.org/10.4319/lo.1967.12.2.0196) and [Pomeroy (1974)](https://doi.org/10.2307/1296885) had given reasons to suspect that smaller consumers were important, but earlier estimates had come from production budgets, from energy needs, or from animals concentrated on a screen that let the ciliates through.
 
-**Led to:** The dilution experiment became the standard method and has been repeated across the world ocean. [Calbet and Landry (2004)](https://doi.org/10.4319/lo.2004.49.1.0051) synthesized the results and concluded that microzooplankton are the principal consumers of marine primary production, well ahead of copepods. That finding turned the microbial food web ([Azam et al. 1983](https://doi.org/10.3354/meps010257)) from a diagram into a budget. The logic of the method also inspired theory. [Behrenfeld (2010)](https://doi.org/10.1890/09-1207.1) described the deepening winter mixed layer as a giant natural dilution experiment, in which fewer encounters between grazers and prey allow a bloom to begin. The assumptions have been examined carefully, particularly whether growth stays constant and grazers respond linearly, and modified versions now add viral lysis as a second loss. The technique remains the principal source of data for the grazing terms in global models.
+**Led to:** The dilution experiment became the standard method and has been repeated across the world ocean. [Calbet and Landry (2004)](https://doi.org/10.4319/lo.2004.49.1.0051) synthesized the results and concluded that microzooplankton are the principal consumers of marine primary production, well ahead of copepods. That finding turned the microbial food web ([Azam et al. 1983](https://doi.org/10.3354/meps010257)) from a diagram into a budget. The logic of the method also inspired theory. [Behrenfeld (2010)](https://doi.org/10.1890/09-1207.1) described the deepening winter mixed layer as a giant natural dilution experiment, in which fewer encounters between grazers and prey allow a bloom to begin. The assumptions, which the authors set out themselves, have been examined carefully, particularly whether growth stays constant and grazers respond linearly, and modified versions now add viral lysis as a second loss. The technique remains the principal source of data for the grazing terms in global models.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-36"></a>
-
-### 36. Azam et al. 1983: microbial food web
+### 36. Azam et al. 1983: microbial food web {#entry-36}
 
 Azam F, Fenchel T, Field JG, Gray JS, Meyer-Reil LA, Thingstad F (1983). The Ecological Role of Water-Column Microbes in the Sea. *Marine Ecology Progress Series* 10, 257–263. [doi:10.3354/meps010257](https://doi.org/10.3354/meps010257)
 
@@ -684,23 +612,19 @@ Azam and colleagues gave the microbial food web its name and its logic. Phytopla
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-37"></a>
-
-### 37. Smetacek 1985: new production and export
+### 37. Smetacek 1985: new production and export {#entry-37}
 
 Smetacek VS (1985). Role of sinking in diatom life-history cycles: ecological, evolutionary and geological significance. *Marine Biology* 84, 239–251. [doi:10.1007/bf00392493](https://doi.org/10.1007/bf00392493)
 
-Smetacek proposed that sinking is part of the life strategy of bloom-forming diatoms, not simply their fate. When nutrients run out, buoyancy control weakens and heavy silica shells act as ballast. Cells secrete mucus, tangle by their spines and chains, and form flocs that collect other particles and fall at 100 m per day or more. He interpreted this mass sinking as a transition from a growing stage to a resting stage. Cells that reach cold, dark water can survive there and seed a later bloom, whereas those left in warm, depleted surface water would die. He also challenged the view that copepod faecal pellets account for rapid sedimentation, and suggested that copepods slow the flux by recycling material near the surface.
+Smetacek proposed that sinking is part of the life strategy of bloom-forming diatoms, not simply their fate. When nutrients run out, buoyancy control weakens and heavy silica shells act as ballast. Cells secrete mucus, tangle by their spines and chains, and form flocs that collect other particles and fall at 100 m per day or more. He interpreted this mass sinking as a transition from a growing stage to a resting stage. Cells that reach cold, dark water can survive for months and seed a later bloom, whereas those left in warm, depleted surface water would die. Most sinking cells are lost, which he compared to the pollen of conifers and the seeds of orchids. He also challenged the view that copepod faecal pellets account for rapid sedimentation, and suggested that copepods slow the flux by recycling material near the surface. The paper reports no new data. Smetacek wrote that he meant to provoke discussion, and admitted the bias in his argument.
 
-**Built on:** The paper drew on observations of spring blooms in the Baltic and elsewhere, on sediment trap data, and on the known biology of diatom spores. [Billett et al. (1983)](https://doi.org/10.1038/302520a0) had just shown that plant material from the spring bloom reaches the deep-sea floor in a rapid seasonal pulse. The paper gave biological content to the export term defined from nutrient budgets by [Eppley and Peterson (1979)](https://doi.org/10.1038/282677a0).
+**Built on:** The paper drew on observations of spring blooms in the Baltic and elsewhere, on sediment trap data, and on the known biology of diatom spores, whose role as seeds in coastal water had been proposed in 1887 by Victor Hensen, a founder of quantitative plankton research. [Billett et al. (1983)](https://doi.org/10.1038/302520a0) had just shown that plant material from the spring bloom reaches the deep-sea floor in a rapid seasonal pulse. The paper gave biological content to the export term defined from nutrient budgets by [Eppley and Peterson (1979)](https://doi.org/10.1038/282677a0).
 
 **Led to:** Blooms ending in aggregation and mass sinking were soon observed directly, and [Alldredge and Silver (1988)](https://doi.org/10.1016/0079-6611%2888%2990053-5) placed diatom flocs among the major sources of marine snow. The idea shaped expectations for iron fertilization. Diatoms dominated most of the experiments reviewed by [Boyd et al. (2007)](https://doi.org/10.1126/science.1131669), but blooms did not always sink. [Smetacek et al. (2012)](https://doi.org/10.1038/nature11229) followed one that did, and concluded that at least half of its biomass sank far below 1,000 m. Diatoms also became central to explanations of ocean carbon uptake over geological time, including the account of [Falkowski et al. (2004)](https://doi.org/10.1126/science.1095964). The specific claim that sinking is an evolved survival strategy is harder to prove. It remains an attractive hypothesis, and current work on programmed cell death and spore formation addresses it.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-38"></a>
-
-### 38. Martin et al. 1987: new production and export
+### 38. Martin et al. 1987: new production and export {#entry-38}
 
 Martin JH, Knauer GA, Karl DM, Broenkow WW (1987). VERTEX: carbon cycling in the northeast Pacific. *Deep Sea Research Part A. Oceanographic Research Papers* 34, 267–285. [doi:10.1016/0198-0149(87)90086-0](https://doi.org/10.1016/0198-0149%2887%2990086-0)
 
@@ -712,9 +636,7 @@ Martin, Knauer, Karl, and Broenkow measured how quickly sinking organic matter d
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-39"></a>
-
-### 39. Charlson et al. 1987: climate feedbacks
+### 39. Charlson et al. 1987: climate feedbacks {#entry-39}
 
 Charlson RJ, Lovelock JE, Andreae MO, Warren SG (1987). Oceanic phytoplankton, atmospheric sulphur, cloud albedo and climate. *Nature* 326, 655–661. [doi:10.1038/326655a0](https://doi.org/10.1038/326655a0)
 
@@ -726,9 +648,7 @@ Charlson, Lovelock, Andreae, and Warren proposed that plankton help regulate the
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-40"></a>
-
-### 40. Geider 1987: phytoplankton physiology
+### 40. Geider 1987: phytoplankton physiology {#entry-40}
 
 Geider RJ (1987). Light and temperature dependence of the carbon to chlorophyll *a* ratio in microalgae and cyanobacteria: implications for physiology and growth of phytoplankton. *New Phytologist* 106, 1–34. [doi:10.1111/j.1469-8137.1987.tb04788.x](https://doi.org/10.1111/j.1469-8137.1987.tb04788.x)
 
@@ -740,23 +660,19 @@ Geider asked how much carbon a phytoplankton cell carries for each unit of chlor
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-41"></a>
-
-### 41. Martin and Fitzwater 1988: iron limitation
+### 41. Martin and Fitzwater 1988: iron limitation {#entry-41}
 
 Martin JH, Fitzwater SE (1988). Iron deficiency limits phytoplankton growth in the north-east Pacific subarctic. *Nature* 331, 341–343. [doi:10.1038/331341a0](https://doi.org/10.1038/331341a0)
 
-Large areas of the ocean have plenty of nitrate and phosphate at the surface yet few phytoplankton. Martin and Fitzwater provided the first direct experimental evidence that iron explains the anomaly. They collected water from the northeast Pacific subarctic with techniques designed to prevent contamination, and added dissolved iron at concentrations measured in nmol L⁻¹. With iron the phytoplankton used nearly all of the available nitrate. Without it they used only about a quarter. Chlorophyll increased in proportion to the iron supplied. The authors concluded that iron deficiency limits growth in these otherwise fertile waters.
+Large areas of the ocean have plenty of nitrate and phosphate at the surface yet few phytoplankton. Martin and Fitzwater provided the first direct experimental evidence that iron explains the anomaly. In August 1987 they collected water at Ocean Station PAPA and two other sites in the northeast Pacific subarctic with techniques designed to prevent contamination, and added 1, 5, or 10 nmol of iron per kg. Nothing much happened for three days. Then chlorophyll rose from 0.7 to between 5 and 10 µg per kg in the enriched bottles, diatoms flourished, and nearly all of the nitrate was used by day six. Without added iron, chlorophyll barely changed and three quarters of the nitrate remained. The authors warned that without clean methods the controls would have bloomed too. They ended by proposing that the Southern Ocean is short of iron for the same reason, too little dust, and that dustier glacial periods lowered atmospheric carbon dioxide by relieving the shortage.
 
 **Built on:** The possibility had been raised in the 1930s, but reliable tests were out of reach because ships, wires, and bottles shed iron. Clean methods developed for trace metals in the 1970s and applied in the VERTEX programme ([Martin et al. 1987](https://doi.org/10.1016/0198-0149%2887%2990086-0)) showed that open-ocean concentrations were far lower than believed. The competing explanation was that small, efficient grazers keep phytoplankton scarce.
 
-**Led to:** The paper opened a long and productive line of research. [Martin (1990)](https://doi.org/10.1029/pa005i001p00001) extended the idea to the Southern Ocean and the ice ages. Critics objected that bottles exclude large grazers and alter the community, and that objection led to the enrichment of patches of open sea ([Martin et al. 1994](https://doi.org/10.1038/371123a0)). By 2007 twelve such experiments had confirmed that iron limits production in about a third of the ocean ([Boyd et al. 2007](https://doi.org/10.1126/science.1131669)). [Moore et al. (2013)](https://doi.org/10.1038/ngeo1765) and [Browning and Moore (2023)](https://doi.org/10.1038/s41467-023-40774-0) mapped iron limitation alongside nitrogen and other nutrients, and found co-limitation to be common. The grazing explanation was not wrong but complementary. Small cells with modest iron needs are held in check by grazers, while large diatoms need more iron to escape. The bottle experiment remains the standard first test for nutrient limitation at sea, and an international programme, GEOTRACES, now maps the iron itself.
+**Led to:** The paper opened a long and productive line of research. [Martin (1990)](https://doi.org/10.1029/pa005i001p00001) developed the closing paragraphs on the Southern Ocean and the ice ages into a full hypothesis. Critics objected that bottles exclude large grazers and alter the community, and that objection led to the enrichment of patches of open sea ([Martin et al. 1994](https://doi.org/10.1038/371123a0)). By 2007 twelve such experiments had confirmed that iron limits production in about a third of the ocean ([Boyd et al. 2007](https://doi.org/10.1126/science.1131669)). [Moore et al. (2013)](https://doi.org/10.1038/ngeo1765) and [Browning and Moore (2023)](https://doi.org/10.1038/s41467-023-40774-0) mapped iron limitation alongside nitrogen and other nutrients, and found co-limitation to be common. The grazing explanation was not wrong but complementary. Small cells with modest iron needs are held in check by grazers, while large diatoms need more iron to escape. The bottle experiment remains the standard first test for nutrient limitation at sea, and an international programme, GEOTRACES, now maps the iron itself.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-42"></a>
-
-### 42. Chisholm et al. 1988: picocyanobacteria
+### 42. Chisholm et al. 1988: picocyanobacteria {#entry-42}
 
 Chisholm SW, Olson RJ, Zettler ER, Goericke R, Waterbury JB, Welschmeyer NA (1988). A novel free-living prochlorophyte abundant in the oceanic euphotic zone. *Nature* 334, 340–343. [doi:10.1038/334340a0](https://doi.org/10.1038/334340a0)
 
@@ -768,9 +684,7 @@ Chisholm and colleagues took a flow cytometer to sea and found a group of cells 
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-43"></a>
-
-### 43. Alldredge and Silver 1988: new production and export
+### 43. Alldredge and Silver 1988: new production and export {#entry-43}
 
 Alldredge AL, Silver MW (1988). Characteristics, dynamics and significance of marine snow. *Progress in Oceanography* 20, 41–82. [doi:10.1016/0079-6611(88)90053-5](https://doi.org/10.1016/0079-6611%2888%2990053-5)
 
@@ -782,25 +696,21 @@ Alldredge and Silver reviewed what was known about marine snow, the fragile aggr
 
 *Summary based on: bibliographic record and secondary sources (not read in full)*
 
-<a id="entry-44"></a>
-
-### 44. Bergh et al. 1989: marine viruses
+### 44. Bergh et al. 1989: marine viruses {#entry-44}
 
 Bergh Ø, Børsheim KY, Bratbak G, Heldal M (1989). High abundance of viruses found in aquatic environments. *Nature* 340, 467–468. [doi:10.1038/340467a0](https://doi.org/10.1038/340467a0)
 
-Bergh, Børsheim, Bratbak, and Heldal used a new way of counting to show that natural waters are crowded with viruses. Particles were spun out of the water directly onto electron microscope grids and counted, without any need to grow them on a host. They found up to 2.5 × 10⁸ virus particles per mL. The prevailing belief was that viruses in unpolluted water were rare and of no ecological consequence. The authors inferred that infection might be an important control on planktonic microorganisms, and that viruses might move genes between bacteria. The paper fills only two pages.
+Bergh, Børsheim, Bratbak, and Heldal used a new way of counting to show that natural waters are crowded with viruses. Particles were spun out of the water directly onto electron microscope grids and counted, without any need to grow them on a host. The highest count, 2.5 × 10⁸ virus particles per mL, came from a eutrophic German lake. Marine samples from the productive season held 5 to 15 × 10⁶ per mL, which was 10³ to 10⁷ times more than earlier reports, while winter samples held very few. Most were smaller than the marine viruses then in culture. The prevailing belief was that viruses in unpolluted water were rare and of no ecological consequence. From adsorption rates measured for a laboratory virus, the authors calculated that up to a third of the bacteria might be attacked each day, and they suggested that viruses might move genes between bacteria. The paper fills only two pages.
 
 **Built on:** Marine viruses had been known since the 1950s, but their abundance had been estimated by plaque assay, which detects only viruses able to infect a chosen cultured bacterium. The error resembled the one corrected for bacteria by [Hobbie et al. (1977)](https://doi.org/10.1128/aem.33.5.1225-1228.1977), where plate counts missed nearly all of the cells.
 
 **Led to:** The result forced ecologists to consider a cause of death that they had ignored. [Proctor and Fuhrman (1990)](https://doi.org/10.1038/343060a0) showed within months that a measurable share of marine bacteria and cyanobacteria were visibly infected. Fluorescent stains soon made counting quick, and a ratio of roughly ten viruses to each bacterium became a rule of thumb. [Wigington et al. (2016)](https://doi.org/10.1038/nmicrobiol.2015.24) tested it against 5,671 estimates and found that a fixed ratio explains little or none of the variation. [Fuhrman (1999)](https://doi.org/10.1038/21119) and [Suttle (2007)](https://doi.org/10.1038/nrmicro1750) set out the biogeochemical consequences: lysis diverts carbon and nutrients from grazers back to dissolved matter, and the pressure on successful hosts helps maintain diversity, which bears on [Hutchinson's (1961)](https://doi.org/10.1086/282171) paradox. Metagenomic surveys, including Tara Oceans ([Sunagawa et al. 2015](https://doi.org/10.1126/science.1261359)), have since catalogued very large numbers of viral sequences, most with no known host. [Lindell et al. (2005)](https://doi.org/10.1038/nature04111) showed that viruses of *Prochlorococcus* express photosynthesis genes, originally from cyanobacteria, during infection, which supports the speculation about gene exchange. The principal gap is quantitative. Viral mortality rates are still difficult to measure, and most ecosystem models continue to leave them out.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
 ## 1990s
 
-<a id="entry-45"></a>
-
-### 45. Martin 1990: iron limitation
+### 45. Martin 1990: iron limitation {#entry-45}
 
 Martin JH (1990). Glacial‐interglacial CO2 change: The Iron Hypothesis. *Paleoceanography* 5, 1–13. [doi:10.1029/pa005i001p00001](https://doi.org/10.1029/pa005i001p00001)
 
@@ -812,9 +722,7 @@ Martin proposed that iron-rich dust helped cause the ice ages to be as cold as t
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-46"></a>
-
-### 46. Cushing 1990: fisheries and food webs
+### 46. Cushing 1990: fisheries and food webs {#entry-46}
 
 Cushing DH (1990). Plankton Production and Year-class Strength in Fish Populations: an Update of the Match/Mismatch Hypothesis. *Advances in Marine Biology* 26, 249–293. [doi:10.1016/s0065-2881(08)60202-3](https://doi.org/10.1016/s0065-2881%2808%2960202-3)
 
@@ -826,51 +734,43 @@ Cushing's review gathered the evidence for an idea he had developed over two dec
 
 *Summary based on: bibliographic record and secondary sources (not read in full)*
 
-<a id="entry-47"></a>
-
-### 47. Fasham et al. 1990: ecosystem modelling
+### 47. Fasham et al. 1990: ecosystem modelling {#entry-47}
 
 Fasham MJR, Ducklow HW, McKelvie SM (1990). A nitrogen-based model of plankton dynamics in the oceanic mixed layer. *Journal of Marine Research* 48, 591–639. [doi:10.1357/002224090784984678](https://doi.org/10.1357/002224090784984678)
 
-Fasham, Ducklow, and McKelvie built a model of the plankton that became the template for a generation. It follows nitrogen through seven compartments in the surface mixed layer: phytoplankton, zooplankton, bacteria, nitrate, ammonium, dissolved organic nitrogen, and detritus. The seasonal cycle of mixing and sunlight drives the changes. Applied to Station S near Bermuda, the model gave a spring bloom fed by nitrate mixed up during winter. In summer, supply through the shallow thermocline fell and recycled nitrogen took over. The fraction of new production varied from about 0.8 or 0.9 in winter to between 0.1 and 0.2 in summer. The annual average had to be high, near 0.7, if accepted values for the fluxes were to be reconciled.
+Fasham, Ducklow, and McKelvie built a model of the plankton that became the template for a generation. It follows nitrogen through seven compartments in the surface mixed layer: phytoplankton, zooplankton, bacteria, nitrate, ammonium, dissolved organic nitrogen, and detritus. The seasonal cycle of mixing and sunlight drives the changes. More than 200 runs were made for Station S near Bermuda, and the least known rate, phytoplankton mortality, was adjusted until annual production matched measurements. Deepening of the mixed layer in autumn and winter brought in 85% of the nitrate, and diffusion the rest. New production made up 0.8 to 0.9 of the total in winter and as little as 0.2 after the bloom. Its annual share was 0.7, which the authors called surprising and slightly disturbing, since nitrate observations had suggested 0.3. Whether detritus sank at 1 or 10 m per day decided how much nitrogen was recycled, and even whether there was a distinct spring bloom. The fit to the data was only partial: the model had far too much phytoplankton in summer.
 
 **Built on:** Earlier mathematical models of plankton usually had three or four compartments. The advance here was to include bacteria and dissolved organic matter, which brought the microbial loop ([Azam et al. 1983](https://doi.org/10.3354/meps010257)) into a budget. The separation of nitrate from ammonium follows [Dugdale and Goering (1967)](https://doi.org/10.4319/lo.1967.12.2.0196), and the maximum growth rate, which was held constant, was chosen from [Eppley's (1972)](https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/1972/704/eppley.pdf) temperature curve.
 
-**Led to:** [Sarmiento et al. (1993)](https://doi.org/10.1029/93gb00375) placed the structure in a general circulation model of the North Atlantic, an early step towards the biogeochemical components of today's Earth system models. Its descendants added iron, silica, several plankton types, and variable stoichiometry. They produce the projections compared by [Kwiatkowski et al. (2020)](https://doi.org/10.5194/bg-17-3439-2020). Growing complexity created its own problem, because the many parameters cannot be constrained by the available observations. [Follows et al. (2007)](https://doi.org/10.1126/science.1138544) answered with a different philosophy, in which many types compete and the environment selects among them. The high annual ratio at Bermuda pointed to a mismatch between production and nitrate supply that took years to resolve, through better measurements, eddies, and nitrogen fixation ([Capone et al. 1997](https://doi.org/10.1126/science.276.5316.1221); [Karl et al. 1997](https://doi.org/10.1038/41474)). Simple models with this layout are still widely used, since they can be understood completely.
+**Led to:** [Sarmiento et al. (1993)](https://doi.org/10.1029/93gb00375) placed the structure in a general circulation model of the North Atlantic, a companion study already under way when the model was published. Its descendants added iron, silica, several plankton types, and variable stoichiometry. They produce the projections compared by [Kwiatkowski et al. (2020)](https://doi.org/10.5194/bg-17-3439-2020). Growing complexity created its own problem, because the many parameters cannot be constrained by the available observations. [Follows et al. (2007)](https://doi.org/10.1126/science.1138544) answered with a different philosophy, in which many types compete and the environment selects among them. The high annual ratio at Bermuda pointed to a mismatch between production and nitrate supply that took years to resolve, through better measurements, eddies, and nitrogen fixation ([Capone et al. 1997](https://doi.org/10.1126/science.276.5316.1221); [Karl et al. 1997](https://doi.org/10.1038/41474)). Simple models with this layout are still widely used, since they can be understood completely.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-48"></a>
-
-### 48. Giovannoni et al. 1990: microbial diversity
+### 48. Giovannoni et al. 1990: microbial diversity {#entry-48}
 
 Giovannoni SJ, Britschgi TB, Moyer CL, Field KG (1990). Genetic diversity in Sargasso Sea bacterioplankton. *Nature* 345, 60–63. [doi:10.1038/345060a0](https://doi.org/10.1038/345060a0)
 
-Giovannoni, Britschgi, Moyer, and Field identified marine bacteria without growing them. They amplified ribosomal RNA genes directly from picoplankton collected in the Sargasso Sea, cloned the products, and compared the sequences. One cluster did not match any known organism and made up a significant part of the community. They called it SAR11. A second cluster was related to cyanobacteria, but none of its genes matched the marine strains then in culture. Within each cluster the sequences were diverse, which suggested that apparently uniform groups consist of many separate lineages.
+Giovannoni, Britschgi, Moyer, and Field identified marine bacteria without growing them. They amplified ribosomal RNA genes directly from picoplankton collected in the Sargasso Sea, cloned the products, and compared the sequences. They sequenced only twelve clones. Eight formed a cluster that did not match any known organism, a deep branch of what are now called the alphaproteobacteria. They called it SAR11. A probe for the cluster bound 12.5 percent of the ribosomal RNA in the Sargasso Sea sample, and far less or none in three coastal samples, so the authors guessed that it might be confined to tropical or nutrient-poor seas. The other cluster was related to cyanobacteria, but none of its genes matched the marine strains then in culture. Within each cluster the sequences were diverse, which suggested that apparently uniform groups consist of many separate lineages.
 
 **Built on:** The abstract begins with the discrepancy between microscope counts ([Hobbie et al. 1977](https://doi.org/10.1128/aem.33.5.1225-1228.1977)) and plate counts, which cast doubt on whether cultured bacteria represent those that dominate the sea. [Woese and Fox (1977)](https://doi.org/10.1073/pnas.74.11.5088) had shown that ribosomal RNA records evolutionary relationships, and it had since been proposed that the molecule could be read directly from the environment. The polymerase chain reaction, then only a few years old, made this practical for dilute ocean water.
 
-**Led to:** The paper marks the start of molecular surveys of marine plankton. [DeLong (1992)](https://doi.org/10.1073/pnas.89.12.5685) used the same strategy two years later and found archaea. SAR11 turned out to be among the most abundant organisms on Earth. [Rappé et al. (2002)](https://doi.org/10.1038/nature00917) finally cultured it by diluting seawater into very dilute media, and reported that the group accounted for 26 percent of all ribosomal genes identified from seawater. [Giovannoni et al. (2005)](https://doi.org/10.1126/science.1114057) reported the smallest genome then known in a free-living cell, which made it the standard example of streamlining under nutrient scarcity. Shotgun sequencing ([Venter et al. 2004](https://doi.org/10.1126/science.1093857)) and global surveys ([Sunagawa et al. 2015](https://doi.org/10.1126/science.1261359)) have extended the approach from one gene to entire communities. The diversity within clusters raised a question that is still open: what counts as a species or an ecological unit among bacteria? Genome comparisons of *Prochlorococcus* ([Rocap et al. 2003](https://doi.org/10.1038/nature01947)) have provided the clearest marine answers. Ribosomal surveys of seawater are now routine monitoring tools, used in the same way as net hauls once were.
+**Led to:** The paper marks the start of molecular surveys of marine plankton. [DeLong (1992)](https://doi.org/10.1073/pnas.89.12.5685) used the same strategy two years later and found archaea. SAR11 turned out to be widespread, not confined to the subtropics, and among the most abundant organisms on Earth. [Rappé et al. (2002)](https://doi.org/10.1038/nature00917) finally cultured it by diluting seawater into very dilute media, and reported that the group accounted for 26 percent of all ribosomal genes identified from seawater. [Giovannoni et al. (2005)](https://doi.org/10.1126/science.1114057) reported the smallest genome then known in a free-living cell, which made it the standard example of streamlining under nutrient scarcity. Shotgun sequencing ([Venter et al. 2004](https://doi.org/10.1126/science.1093857)) and global surveys ([Sunagawa et al. 2015](https://doi.org/10.1126/science.1261359)) have extended the approach from one gene to entire communities. The diversity within clusters raised a question that is still open: what counts as a species or an ecological unit among bacteria? Genome comparisons of *Prochlorococcus* ([Rocap et al. 2003](https://doi.org/10.1038/nature01947)) have provided the clearest marine answers. Ribosomal surveys of seawater are now routine monitoring tools, used in the same way as net hauls once were.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-49"></a>
-
-### 49. Proctor and Fuhrman 1990: marine viruses
+### 49. Proctor and Fuhrman 1990: marine viruses {#entry-49}
 
 Proctor LM, Fuhrman JA (1990). Viral mortality of marine bacteria and cyanobacteria. *Nature* 343, 60–62. [doi:10.1038/343060a0](https://doi.org/10.1038/343060a0)
 
-Proctor and Fuhrman asked whether the abundant viruses recently reported in the sea were actually killing anything. Free particles are ambiguous, since their hosts, age, and ability to infect are unknown. The authors looked inside cells instead. By electron microscopy they counted bacteria and cyanobacteria that contained mature virus particles, a sign that the cell is in the last stage of infection and about to burst. In samples from diverse marine locations, up to 7 percent of heterotrophic bacteria and 5 percent of cyanobacteria were in this state. Mature particles are visible for only a short part of the infection cycle, so the true proportion infected must be much higher. Using data from cultures, they suggested that as many as 70 percent of the prokaryotes could be infected.
+Proctor and Fuhrman asked whether the abundant viruses recently reported in the sea were actually killing anything. Free particles are ambiguous, since their hosts, age, and ability to infect are unknown. The authors looked inside cells instead. By electron microscopy they counted bacteria and cyanobacteria that contained mature virus particles, a sign that the cell is in the last stage of infection and about to burst. At five sites from Long Island Sound to the Sargasso and Caribbean Seas, an average of 3.2 percent of heterotrophic bacteria and 1.5 percent of cyanobacteria were in this state, with maxima of 7 and 5 percent. In a cultured marine bacterium, mature particles are visible for only the last tenth of the infection cycle, so the authors multiplied by ten. A simple steady-state model then attributed about 60 percent of the mortality of heterotrophic bacteria and 30 percent of that of cyanobacteria to viruses. They called this a first approximation, and asked that viral mortality be included in models of marine systems.
 
 **Built on:** The study followed the counts of [Bergh et al. (1989)](https://doi.org/10.1038/340467a0) by a few months. The assumption at the time was that protozoan grazing, central to the microbial loop ([Azam et al. 1983](https://doi.org/10.3354/meps010257)), was the principal cause of bacterial death.
 
 **Led to:** The work established viral lysis as a second major source of mortality, and later estimates have often placed it on a level with grazing. The difference between the two is ecologically important. A grazed cell passes carbon and nutrients up the food chain, whereas a burst cell releases them as dissolved and fine particulate matter that other bacteria use. [Fuhrman (1999)](https://doi.org/10.1038/21119) developed this idea of a viral diversion, and [Suttle (2007)](https://doi.org/10.1038/nrmicro1750) reviewed its implications for global cycles. The visible infection method, with revised conversion factors, was used for years until dilution and virus reduction techniques joined it. Studies of cyanobacterial viruses revealed genes for photosynthesis carried by the viruses themselves. Whether lysis increases or decreases the sinking of carbon is still disputed, because it can recycle material near the surface or make particles that are sticky. That uncertainty is one reason viruses are absent from most climate models.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-50"></a>
-
-### 50. Longhurst et al. 1990: zooplankton and grazing
+### 50. Longhurst et al. 1990: zooplankton and grazing {#entry-50}
 
 Longhurst AR, Bedo AW, Harrison WG, Head EJH, Sameoto DD (1990). Vertical flux of respiratory carbon by oceanic diel migrant biota. *Deep Sea Research Part A. Oceanographic Research Papers* 37, 685–694. [doi:10.1016/0198-0149(90)90098-g](https://doi.org/10.1016/0198-0149%2890%2990098-g)
 
@@ -882,37 +782,31 @@ Every night many zooplankton and small fish swim up to feed near the surface, an
 
 *Summary based on: abstract (not read in full)*
 
-<a id="entry-51"></a>
-
-### 51. DeLong 1992: microbial diversity
+### 51. DeLong 1992: microbial diversity {#entry-51}
 
 DeLong EF (1992). Archaea in coastal marine environments. *Proceedings of the National Academy of Sciences* 89, 5685–5689. [doi:10.1073/pnas.89.12.5685](https://doi.org/10.1073/pnas.89.12.5685)
 
-DeLong showed that archaea are ordinary inhabitants of cool, oxygenated seawater. At the time they were thought to be confined to extreme or oxygen-free places such as hot springs, salt lakes, and anaerobic mud. He cloned ribosomal genes from plankton collected off both coasts of North America, and found two archaeal lineages that occurred at distant sites. Quantitative estimates indicated that archaea contributed up to 2 percent of the ribosomal RNA in coastal bacterioplankton. Because the surface waters were cold and oxygenated, he concluded that the organisms must represent physiological types that had not been described, and that they live alongside and compete with bacteria.
+DeLong found archaea in cool, oxygenated coastal seawater. At the time their marine habitats were thought to be limited to extreme or oxygen-free places such as hot springs, land-locked salt seas, and anaerobic mud. The archaeal genes turned up unexpectedly, in a study comparing free-living bacteria with those attached to particles. DeLong then cloned ribosomal genes from plankton collected off both coasts of North America, and found only two archaeal lineages, in contrast to the great variety of bacteria in the same waters. One of them, group II, was loosely related to known methane producers. The other, group I, had no close relative in culture, and its place in the tree was uncertain. Archaea made up about 1 to 2 percent of the ribosomal RNA in samples from the Santa Barbara Channel, and less at Woods Hole. The paper weighed several explanations, including cells stirred up from sediments and methane producers living in oxygen-free pockets. Its most provocative suggestion was that both groups were undescribed organisms that use oxygen, live at moderate temperatures, and compete with bacteria in the plankton.
 
-**Built on:** The study applied the environmental gene approach introduced to the open ocean by [Giovannoni et al. (1990)](https://doi.org/10.1038/345060a0). [Fuhrman et al. (1992)](https://doi.org/10.1038/356148a0) reported a novel archaeal group from marine plankton in the same year, so the discovery was made independently by two laboratories.
+**Built on:** The study applied the environmental gene approach introduced to the open ocean by [Giovannoni et al. (1990)](https://doi.org/10.1038/345060a0). [Fuhrman et al. (1992)](https://doi.org/10.1038/356148a0) reported a novel archaeal group from deep Pacific water in the same year. DeLong added a note about that report, which appeared while the paper was under review, so the discovery was made independently by two laboratories.
 
-**Led to:** The sequences presented a puzzle: abundant organisms whose way of life was unknown. [Karner et al. (2001)](https://doi.org/10.1038/35054051) counted cells through the water column near Hawaii for a year and found that one of the groups made up as much as 39 percent of picoplankton at depth, rivalling bacteria below 1,000 m. [Könneke et al. (2005)](https://doi.org/10.1038/nature03911) solved the metabolic question by isolating a relative that lives by oxidizing ammonia. Marine archaea thus moved from curiosity to major participants in the nitrogen cycle within thirteen years. The second lineage, which is more common near the surface, has been harder to grow and appears to live on organic matter with help from light. DeLong's group went on to clone large pieces of environmental DNA, which led directly to the discovery of bacterial rhodopsin ([Béjà et al. 2000](https://doi.org/10.1126/science.289.5486.1902)). The result also altered ideas about the tree of life, since the ancestry and environmental range of archaea had been inferred almost entirely from extreme habitats.
+**Led to:** The sequences presented a puzzle: widespread organisms whose way of life was unknown. DeLong had warned that relatedness alone could not reveal it. [Karner et al. (2001)](https://doi.org/10.1038/35054051) counted cells through the water column near Hawaii for a year and found that one of the groups made up as much as 39 percent of picoplankton at depth, rivalling bacteria below 1,000 m. [Könneke et al. (2005)](https://doi.org/10.1038/nature03911) went far toward answering the metabolic question by isolating a relative that lives by oxidizing ammonia. Within thirteen years, marine archaea had moved from a curiosity to likely major participants in the nitrogen cycle. The second lineage, which is more common near the surface, has been harder to grow, and genetic evidence suggests that many of its members live on organic matter with help from light. DeLong also proposed searching large pieces of environmental DNA for genes lying next to archaeal ribosomal genes. Work of that kind, applied to bacteria, led to the discovery of bacterial rhodopsin ([Béjà et al. 2000](https://doi.org/10.1126/science.289.5486.1902)). The result also altered ideas about the environmental range of archaea, which had been inferred almost entirely from extreme and oxygen-free habitats.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-52"></a>
-
-### 52. Chisholm et al. 1992: picocyanobacteria
+### 52. Chisholm et al. 1992: picocyanobacteria {#entry-52}
 
 Chisholm SW, Frankel SL, Goericke R, Olson RJ, Palenik B, Waterbury JB, West-Johnsrud L, Zettler ER (1992). Prochlorococcus marinus nov. gen. nov. sp.: an oxyphototrophic marine prokaryote containing divinyl chlorophyll a and b. *Archives of Microbiology* 157, 297–300. [doi:10.1007/bf00245165](https://doi.org/10.1007/bf00245165)
 
-Chisholm and colleagues gave a formal name and description to the organism they had found at sea four years earlier. By this time several strains had been grown in culture. The cells were very small and lacked the phycobiliprotein pigments typical of cyanobacteria. Their main light-harvesting pigments were divinyl chlorophylls *a* and *b*. DNA sequences placed them closer to a group of marine cyanobacteria than to the other known prochlorophytes, *Prochloron* and *Prochlorothrix*. The authors named the organism *Prochlorococcus marinus*. They described the cells as common through the sunlit layer of tropical and temperate oceans.
+Chisholm and colleagues gave a formal name and description to the organism they had found at sea four years earlier. Brian Palenik had grown the first strain in 1988 from water taken at 120 m in the Sargasso Sea. The trick was to pass the sample through 0.6 µm filters, which held back *Synechococcus*, and to keep trace metals out. The cells were 0.6 to 0.8 µm wide and lacked the phycobiliprotein pigments typical of cyanobacteria. Their main light-harvesting pigments were divinyl chlorophylls *a* and *b*, and the authors corrected their own earlier report of ordinary chlorophyll *b*. DNA sequences placed them closer to a group of marine cyanobacteria than to the other known prochlorophytes, *Prochloron* and *Prochlorothrix*. The authors named the organism *Prochlorococcus marinus*. They put its usual abundance at 10,000 to 100,000 cells per mL through the sunlit layer of tropical and temperate oceans.
 
 **Built on:** The entry on [Chisholm et al. (1988)](https://doi.org/10.1038/334340a0) describes the original discovery by flow cytometry. [Johnson and Sieburth (1979)](https://doi.org/10.4319/lo.1979.24.5.0928) had earlier reported small photosynthetic bacteria from microscopy of open-ocean water. [Urbach et al. (1992)](https://doi.org/10.1038/355267a0), published in the same year, supplied the genetic comparison, and concluded that chlorophyll *b* had arisen more than once.
 
-**Led to:** A named organism in culture could be studied as physiology instead of as a signal on an instrument. [Vaulot et al. (1995)](https://doi.org/10.1126/science.268.5216.1480) used the cell cycle to measure growth in the equatorial Pacific, and found about one division a day at 30 m, timed by the daily light cycle. [Moore et al. (1998)](https://doi.org/10.1038/30965) showed that strains from the same water differ in their response to light. [Rocap et al. (2003)](https://doi.org/10.1038/nature01947) then compared complete genomes. The pigments matter beyond taxonomy, because divinyl chlorophylls make *Prochlorococcus* recognizable in pigment analyses from any ship. [Flombaum et al. (2013)](https://doi.org/10.1073/pnas.1307701110) later combined many cell counts to map the global population. The most consequential recent use of that knowledge is the study by [Ribalet et al. (2025)](https://doi.org/10.1038/s41564-025-02106-4), who found that natural populations divide more slowly above about 28 °C. The 1992 description deserves its place beside the 1988 discovery because it turned an observation into an experimental system, which is now among the best studied in marine microbiology.
+**Led to:** A named organism in culture could be studied as physiology instead of as a signal on an instrument. [Vaulot et al. (1995)](https://doi.org/10.1126/science.268.5216.1480) used the cell cycle to measure growth in the equatorial Pacific, and found about one division a day at 30 m, timed by the daily light cycle. [Moore et al. (1998)](https://doi.org/10.1038/30965) showed that strains from the same water differ in their response to light. [Rocap et al. (2003)](https://doi.org/10.1038/nature01947) then compared complete genomes. The pigments matter beyond taxonomy, because divinyl chlorophylls make *Prochlorococcus* recognizable in pigment analyses from any ship. [Flombaum et al. (2013)](https://doi.org/10.1073/pnas.1307701110) later combined many cell counts to map the global population. The most consequential recent use of that knowledge is the study by [Ribalet et al. (2025)](https://doi.org/10.1038/s41564-025-02106-4), who found that natural populations divide more slowly above about 28 °C. The type strain had already pointed that way, since it would not grow above 29 °C. The 1992 description deserves its place beside the 1988 discovery because it turned an observation into an experimental system, which is now among the best studied in marine microbiology.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-53"></a>
-
-### 53. Davis et al. 1992: plankton imaging
+### 53. Davis et al. 1992: plankton imaging {#entry-53}
 
 Davis CS, Gallager SM, Solow AR (1992). Microaggregations of Oceanic Plankton Observed by Towed Video Microscopy. *Science* 257, 230–232. [doi:10.1126/science.257.5067.230](https://doi.org/10.1126/science.257.5067.230)
 
@@ -924,79 +818,67 @@ Davis, Gallager, and Solow towed a video microscope through the sea and recorded
 
 *Summary based on: abstract (not read in full)*
 
-<a id="entry-54"></a>
-
-### 54. Martin et al. 1994: iron limitation
+### 54. Martin et al. 1994: iron limitation {#entry-54}
 
 Martin JH, Coale KH, Johnson KS, Fitzwater SE, Gordon RM, Tanner SJ, Hunter CN, Elrod VA, Nowicki JL, Coley TL, et al. (1994). Testing the iron hypothesis in ecosystems of the equatorial Pacific Ocean. *Nature* 371, 123–129. [doi:10.1038/371123a0](https://doi.org/10.1038/371123a0)
 
-Martin and colleagues carried out the first iron enrichment of the open ocean. In 1993 they released iron over 64 km² of the equatorial Pacific south of the Galápagos and followed the patch with an inert tracer. Plant biomass doubled, chlorophyll rose threefold, and production rose fourfold. Similar increases occurred naturally in a plume of iron-rich water downstream of the islands. The authors concluded that iron can control the rate of phytoplankton production and biomass in the ocean. The draw-down of nutrients was very small, however, and the patch sank beneath less dense water after four days.
+Martin and colleagues carried out the first iron enrichment of the open ocean. In October 1993 they released 450 kg of iron over 64 km² of the equatorial Pacific, about 500 km south of the Galápagos, and followed the patch with the inert tracer sulphur hexafluoride. Plant biomass doubled, chlorophyll rose threefold, and production rose three- to fourfold, in small cells as well as large. Similar increases occurred naturally in a plume of iron-rich water downstream of the islands. Nitrate did not change measurably, however, and the patch slid beneath less saline water after four days. The authors weighed three explanations for the muted response. They judged another trace metal unlikely, allowed that grazers consumed most of the new growth, and favoured the rapid loss of iron, which fell by about 15 percent a day. They also stated that such experiments were not meant as preliminary steps to climate manipulation.
 
 **Built on:** Bottle experiments ([Martin and Fitzwater 1988](https://doi.org/10.1038/331341a0)) had been criticized because they exclude large grazers and enclose the community. [Martin's (1990)](https://doi.org/10.1029/pa005i001p00001) glacial hypothesis had raised the stakes. He died in 1993, before the cruise, and his colleagues at Moss Landing completed the work.
 
 **Led to:** The experiment, known as IronEx I, introduced a new way to study the sea, in which an entire ecosystem is manipulated and followed. [Coale et al. (1996)](https://doi.org/10.1038/383495a0) returned with repeated additions and produced a dramatic bloom. Chlorophyll rose about 27-fold, diatoms increased 85-fold, and surface carbon dioxide fell substantially. That second result settled the main argument about the equatorial Pacific. [Boyd et al. (2000)](https://doi.org/10.1038/35037500) took the method to the Southern Ocean, and [Boyd et al. (2007)](https://doi.org/10.1126/science.1131669) later synthesized twelve experiments. The tracer techniques have since been used to add phosphate and to study mixing. The weak response of nutrients and carbon dioxide in 1994 also foreshadowed the later difficulty of showing that added iron increases the storage of carbon at depth. Commercial interest in fertilization followed, as did international rules to restrict it. Interest has now revived under the heading of marine carbon dioxide removal, and planned trials use essentially the same design with greater attention to what sinks.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-55"></a>
-
-### 55. Armstrong 1994: ecosystem modelling
+### 55. Armstrong 1994: ecosystem modelling {#entry-55}
 
 Armstrong RA (1994). Grazing limitation and nutrient limitation in marine ecosystems: Steady state solutions of an ecosystem model with multiple food chains. *Limnology and Oceanography* 39, 597–608. [doi:10.4319/lo.1994.39.3.0597](https://doi.org/10.4319/lo.1994.39.3.0597)
 
-Armstrong asked how grazing and nutrients can both limit phytoplankton at the same time. His model placed several food chains side by side. Each had a phytoplankton size class and its own grazer. Small algae had the advantage when nutrients were scarce, and larger size classes were added one at a time as the nutrient supply increased. In this system each size class is held down by its grazers, while the total amount of phytoplankton is set by nutrients, particularly iron. Allometric relationships linked the size classes, so that a model with many groups needed few free parameters. Armstrong applied the result to the equatorial Pacific, where nitrate stays high although plankton are few.
+Armstrong asked how grazing and nutrients can both limit phytoplankton at the same time. His model placed several food chains side by side. Each had a phytoplankton size class and its own grazer. Small algae had the advantage when nutrients were scarce, and larger size classes were added one at a time as the nutrient supply increased. In this system each size class is held down by its grazers, while the total amount of phytoplankton is set by nutrients, particularly iron. Allometric relationships linked the size classes, so that a model with many groups needed few free parameters. Armstrong applied the result to the equatorial Pacific, where nitrate stays high although plankton are few. With normal growth rates, up to six size classes appeared and used nearly all the nitrate. When a shortage of iron slowed growth, most of all in large cells, only one to three classes survived and more than half of the nitrate was left. The question about such waters thus became what keeps larger cells from invading. The solutions are steady states, and sinking detritus was left out.
 
-**Built on:** The paper brings together two explanations that had been treated as rivals. One was the iron hypothesis of [Martin (1990)](https://doi.org/10.1029/pa005i001p00001). The other was that small grazers keep pace with small algae, as the dilution experiments of [Landry and Hassett (1982)](https://doi.org/10.1007/bf00397668) allowed people to test. The model extended the single food chain of [Fasham et al. (1990)](https://doi.org/10.1357/002224090784984678). It also used the regular size structure described by [Sheldon et al. (1972)](https://doi.org/10.4319/lo.1972.17.3.0327).
+**Built on:** The paper brings together two explanations that had been treated as rivals. One was the iron hypothesis of [Martin (1990)](https://doi.org/10.1029/pa005i001p00001). The other was that small grazers keep pace with small algae, as the dilution experiments of [Landry and Hassett (1982)](https://doi.org/10.1007/bf00397668) allowed people to test. The model simplified an earlier size-based food web by Moloney and Field. It drew on Chisholm's observation that each size class seems to have a ceiling of chlorophyll, so that more can be added only by adding larger cells, and it took its nutrient uptake constant from Eppley and colleagues ([Sanders 1968](https://doi.org/10.1086/282541)). It also answered models with a single phytoplankton and a single grazer, such as that of [Fasham et al. (1990)](https://doi.org/10.1357/002224090784984678), in which the grazer alone sets the amount of phytoplankton.
 
 **Led to:** The scheme explained a pattern seen in many regions: small cells form a fairly constant background, and larger cells are added on top of it when nutrients increase. Iron fertilization, as in [Martin et al. (1994)](https://doi.org/10.1038/371123a0) and the review by [Boyd et al. (2007)](https://doi.org/10.1126/science.1131669), typically favoured large diatoms, in agreement with the idea. [Ward et al. (2012)](https://doi.org/10.4319/lo.2012.57.6.1877) built a global model on size-dependent traits for both prey and predators. [Ward and Follows (2016)](https://doi.org/10.1073/pnas.1517118113) then allowed organisms in such a model to be both plant and animal. The method also changed the practice of modelling. Rules based on size offered a way to increase diversity without inventing a new set of numbers for every group, which is the principle behind many trait-based models used today.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-56"></a>
-
-### 56. Pauly and Christensen 1995: fisheries and food webs
+### 56. Pauly and Christensen 1995: fisheries and food webs {#entry-56}
 
 Pauly D, Christensen V (1995). Primary production required to sustain global fisheries. *Nature* 374, 255–257. [doi:10.1038/374255a0](https://doi.org/10.1038/374255a0)
 
-Pauly and Christensen calculated how much of the ocean's primary production is needed to support the world's fisheries. They divided the average annual catch for 1988 to 1991, 94.3 Tg, into 39 species groups, and added 27 Tg of discards. Each group received a trophic level taken from 48 published ecosystem models, from 1.0 for edible algae to 4.2 for tunas. Energy transfer between levels averaged about 10 percent. Working backwards, they found that fisheries require 8 percent of global aquatic primary production, roughly four times the previous estimate. The average hides sharp contrasts. The requirement was 2 percent in the open ocean, but 24 to 35 percent in freshwater, upwelling, and shelf systems.
+Pauly and Christensen calculated how much of the ocean's primary production is needed to support the world's fisheries. They divided the average annual catch for 1988 to 1991, 94.3 Tg, into 39 species groups, and added 27 Tg of discards. Each group received a trophic level taken from 48 published ecosystem models, from 1.0 for edible algae to 4.2 for tunas. Energy transfer between levels, measured from 140 estimates in the same models, averaged 10 percent, which confirmed the value usually assumed. Working backwards, they found that fisheries require 8 percent of global aquatic primary production, roughly four times the previous estimate. The average hides sharp contrasts. The requirement was 2 percent in the open ocean, but 24 to 35 percent in freshwater, upwelling, and shelf systems. The 95 percent confidence interval for the global figure was 6 to 14 percent. The authors concluded that the prospects for larger catches were dim.
 
 **Built on:** The study reversed [Ryther's (1969)](https://doi.org/10.1126/science.166.3901.72) calculation, working from catches down to production where he had worked from production up to fish. It replaced his assumed trophic levels with values from the Ecopath modelling approach, which made balanced food web models available for many ecosystems.
 
 **Led to:** The result undermined the belief that fisheries take only a trivial share of marine production, and it is often compared with the human appropriation of plant growth on land. It introduced the primary production required as an indicator of fishing pressure. The trophic levels compiled here led directly to the more famous analysis of declining catches by [Pauly et al. (1998)](https://doi.org/10.1126/science.279.5352.860). [Chassot et al. (2010)](https://doi.org/10.1111/j.1461-0248.2010.01443.x) found that production increasingly constrains global catches, and that fisheries appropriate more than sustainable levels would allow. The estimates are sensitive to transfer efficiency, since a small change compounds at each level, and this is among the least certain quantities in marine ecology. It is also the reason that projections of fish biomass amplify projected decreases in primary production. The framework therefore passes straight into present attempts to estimate how much food the ocean can provide under climate change.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-57"></a>
-
-### 57. Longhurst et al. 1995: production and remote sensing
+### 57. Longhurst et al. 1995: production and remote sensing {#entry-57}
 
 Longhurst A, Sathyendranath S, Platt T, Caverhill C (1995). An estimate of global primary production in the ocean from satellite radiometer data. *Journal of Plankton Research* 17, 1245–1271. [doi:10.1093/plankt/17.6.1245](https://doi.org/10.1093/plankt/17.6.1245)
 
-Longhurst, Sathyendranath, Platt, and Caverhill produced one of the first satellite estimates of ocean primary production based on regional physiology. They used monthly chlorophyll fields from the Coastal Zone Color Scanner for 1979 to 1986, and combined them with sun angle, cloud cover, the vertical distribution of chlorophyll, and photosynthesis-light parameters. The last two cannot be seen from space, so the authors divided the ocean into 57 biogeochemical provinces and assigned values to each from ship data. The global total came to 45 to 50 Pg C per year, with the range reflecting how turbid coastal waters were treated. That is comparable to published estimates for land plants.
+Longhurst, Sathyendranath, Platt, and Caverhill produced one of the first satellite estimates of ocean primary production based on regional physiology. They used monthly chlorophyll fields from the Coastal Zone Color Scanner for 1979 to 1986, and combined them with sun angle, cloud cover, the vertical distribution of chlorophyll, and photosynthesis-light parameters. The last two cannot be seen from space, so the authors divided the ocean into four domains (polar, westerlies, trade winds, and coastal) and 57 biogeochemical provinces. Fits to 21,872 chlorophyll profiles gave seasonal values for each province. The light parameters were set only by domain, and came from 1,862 stations, all in the North Atlantic. The global total was 45 to 50 Pg C per year, with the range reflecting how turbid coastal waters were treated. That is comparable to published estimates for land plants. The authors warned that agreement between global totals can be coincidence, because each depends on the areas assumed. Their upwelling provinces covered 23 times the area that [Ryther (1969)](https://doi.org/10.1126/science.166.3901.72) had used.
 
-**Built on:** The calculation needed the standard light parameters of [Jassby and Platt (1976)](https://doi.org/10.4319/lo.1976.21.4.0540) and the idea, present in [Ryther's (1969)](https://doi.org/10.1126/science.166.3901.72) three provinces, that the ocean consists of regions with distinct ways of working. Longhurst defined his provinces mainly by the physics that controls mixing and light.
+**Built on:** The calculation needed the standard light parameters of [Jassby and Platt (1976)](https://doi.org/10.4319/lo.1976.21.4.0540) and the idea, present in Ryther's three provinces, that the ocean consists of regions with distinct ways of working. The domains were defined by the physics that controls mixing, light, and nutrient supply, extending Sverdrup's reasoning beyond the North Atlantic, whose large spring bloom the satellite had shown to be an exception.
 
-**Led to:** The provinces have outlasted the production estimate. They are used to stratify data, compare time series, and design sampling, and Longhurst expanded them into a widely read book on the ecological geography of the sea. The production figure agreed well with the independent approaches of [Behrenfeld and Falkowski (1997)](https://doi.org/10.4319/lo.1997.42.1.0001) and [Field et al. (1998)](https://doi.org/10.1126/science.281.5374.237), which gave confidence that ocean production lies near 50 Pg C. [Kulk et al. (2020)](https://doi.org/10.3390/rs12050826) worked in the same tradition with satellite data for 1998 to 2018. After a correction ([Kulk et al. 2021](https://doi.org/10.3390/rs13173462)), their annual totals run from 48.7 to 52.5 Pg C. The weakness is that fixed boundaries and seasonal parameters cannot respond to change. Moving provinces defined from satellite data were developed in answer. The question for modern biogeography is whether such regions can be derived objectively, or emerge from models such as that of [Follows et al. (2007)](https://doi.org/10.1126/science.1138544), and how their borders will shift as the ocean warms.
+**Led to:** The provinces have outlasted the production estimate. They are used to stratify data, compare time series, and design sampling, and Longhurst expanded them into a widely read book on the ecological geography of the sea. The production figure agreed well with the independent approaches of [Behrenfeld and Falkowski (1997)](https://doi.org/10.4319/lo.1997.42.1.0001) and [Field et al. (1998)](https://doi.org/10.1126/science.281.5374.237), which gave confidence that ocean production lies near 50 Pg C. [Kulk et al. (2020)](https://doi.org/10.3390/rs12050826) worked in the same tradition with satellite data for 1998 to 2018. After a correction ([Kulk et al. 2021](https://doi.org/10.3390/rs13173462)), their annual totals run from 48.7 to 52.5 Pg C. The weakness, which the authors acknowledged, is that fixed boundaries cannot respond to change. Moving provinces defined from satellite data were developed in answer. The question for modern biogeography is whether such regions can be derived objectively, or emerge from models such as that of [Follows et al. (2007)](https://doi.org/10.1126/science.1138544), and how their borders will shift as the ocean warms.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-58"></a>
-
-### 58. Behrenfeld and Falkowski 1997: production and remote sensing
+### 58. Behrenfeld and Falkowski 1997: production and remote sensing {#entry-58}
 
 Behrenfeld MJ, Falkowski PG (1997). Photosynthetic rates derived from satellite‐based chlorophyll concentration. *Limnology and Oceanography* 42, 1–20. [doi:10.4319/lo.1997.42.1.0001](https://doi.org/10.4319/lo.1997.42.1.0001)
 
-Behrenfeld and Falkowski assembled a large collection of radiocarbon measurements and asked how much of the variation in depth-integrated production could be explained by quantities that a satellite can see. Their Vertically Generalized Production Model divides the problem into light, the depth distribution of photosynthesis, chlorophyll, and a maximum rate of carbon fixation within the water column. When the measured maximum rate was supplied, the model accounted for most of the observed variability. The vertical structure mattered much less than differences between places and times. Because the maximum rate cannot be measured from orbit, they described it as a function of temperature. Applied to global chlorophyll fields, the model gave annual production of 43.5 Pg C.
+Behrenfeld and Falkowski assembled 11,283 radiocarbon measurements from 1,698 stations and asked how much of the variation in depth-integrated production could be explained by quantities that a satellite can see. Chlorophyll and the depth of the sunlit layer explained only 38 percent. Their Vertically Generalized Production Model adds light, day length, and the maximum rate of carbon fixation within the water column. When the measured maximum rate was supplied, the model accounted for 86 percent of the variability. Describing the vertical distribution of chlorophyll in more detail did not improve it. The maximum rate cannot be measured from orbit, so they described its median as a function of temperature, and the explained variability then fell to 58 percent. Applied to chlorophyll fields from the Coastal Zone Color Scanner, the model gave annual production of 43.5 Pg C. Removing all clouds raised the total by only 3.4 percent.
 
-**Built on:** The structure formalizes the approach of [Ryther and Yentsch (1957)](https://doi.org/10.1002/lno.1957.2.3.0281), and the temperature function was compared with [Eppley's (1972)](https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/1972/704/eppley.pdf) curve. Several groups, including [Longhurst et al. (1995)](https://doi.org/10.1093/plankt/17.6.1245), were producing rival satellite models, and the paper showed that most of them share a common form and differ chiefly in the physiological term.
+**Built on:** The authors noted that the simplified model resembles a line of earlier equations that includes [Ryther and Yentsch (1957)](https://doi.org/10.1002/lno.1957.2.3.0281). Their temperature function was compared with [Eppley's (1972)](https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/1972/704/eppley.pdf) curve, which rises steadily, whereas theirs peaks near 20 °C and then declines. They attributed the decline to nutrient shortage in warm, stratified water and not to heat itself. Several groups, including [Longhurst et al. (1995)](https://doi.org/10.1093/plankt/17.6.1245), were producing rival satellite models. The global totals were similar, but the maps differed, and the authors traced the differences mainly to the physiological term.
 
-**Led to:** The model became the standard for its simplicity. Its output has been used widely in ecological, fisheries, and carbon studies, including the global comparison of land and ocean by [Field et al. (1998)](https://doi.org/10.1126/science.281.5374.237), and the climate analysis by [Behrenfeld et al. (2006)](https://doi.org/10.1038/nature05317). Its authors have been among its strongest critics. The temperature function falls at high temperatures, unlike Eppley's, and this difference can reverse the predicted effect of warming on production. Reliance on chlorophyll is another concern, because pigment falls when cells are well lit, even if growth does not. Carbon-based and absorption-based successors address the issue, among them [Silsbe et al. (2016)](https://doi.org/10.1002/2016gb005521). [Saba et al. (2011)](https://doi.org/10.5194/bg-8-489-2011) compared 21 satellite models with 1,156 field measurements, and found that the simplest did about as well as the most complex. This supports the paper's main message, that progress depends on understanding physiology and not on adding detail elsewhere.
+**Led to:** The model became a standard, helped by its simplicity. Its output has been used widely in ecological, fisheries, and carbon studies, including the global comparison of land and ocean by [Field et al. (1998)](https://doi.org/10.1126/science.281.5374.237), and the climate analysis by [Behrenfeld et al. (2006)](https://doi.org/10.1038/nature05317). Its authors called the temperature function preliminary, and have since proposed alternatives. The choice between it and a curve like Eppley's can reverse the predicted effect of warming on production. Reliance on chlorophyll is another concern, because pigment falls when cells are well lit, even if growth does not. Carbon-based and absorption-based successors address the issue, among them [Silsbe et al. (2016)](https://doi.org/10.1002/2016gb005521). [Saba et al. (2011)](https://doi.org/10.5194/bg-8-489-2011) compared 21 satellite models with 1,156 field measurements, and found that the simplest did about as well as the most complex. This supports the paper's main message, that progress depends on understanding physiology more than on adding detail elsewhere.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-59"></a>
-
-### 59. Capone et al. 1997: nitrogen fixation
+### 59. Capone et al. 1997: nitrogen fixation {#entry-59}
 
 Capone DG, Zehr JP, Paerl HW, Bergman B, Carpenter EJ (1997). Trichodesmium, a Globally Significant Marine Cyanobacterium. *Science* 276, 1221–1229. [doi:10.1126/science.276.5316.1221](https://doi.org/10.1126/science.276.5316.1221)
 
@@ -1008,9 +890,7 @@ Capone and colleagues reviewed the biology of *Trichodesmium*, a colonial cyanob
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-60"></a>
-
-### 60. Karl et al. 1997: nitrogen fixation
+### 60. Karl et al. 1997: nitrogen fixation {#entry-60}
 
 Karl D, Letelier R, Tupas L, Dore J, Christian J, Hebel D (1997). The role of nitrogen fixation in biogeochemical cycling in the subtropical North Pacific Ocean. *Nature* 388, 533–538. [doi:10.1038/41474](https://doi.org/10.1038/41474)
 
@@ -1022,79 +902,67 @@ Karl and colleagues used seven years of observations at Station ALOHA, north of 
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-61"></a>
-
-### 61. Smayda 1997: phytoplankton blooms
+### 61. Smayda 1997: phytoplankton blooms {#entry-61}
 
 Smayda TJ (1997). Harmful algal blooms: Their ecophysiology and general relevance to phytoplankton blooms in the sea. *Limnology and Oceanography* 42, 1137–1153. [doi:10.4319/lo.1997.42.5_part_2.1137](https://doi.org/10.4319/lo.1997.42.5_part_2.1137)
 
-Smayda asked what sets harmful algae apart, and whether their blooms follow the same rules as others. Some 60 to 80 species had been reported as harmful. About 90 percent of them are flagellates, mostly dinoflagellates. He compared how these species respond to light and turbulence, how fast they grow, and how well they take up nutrients. As a group, flagellates take up dilute nutrients less effectively than diatoms. Smayda proposed four adaptations that make up for this: swimming down to retrieve nutrients, combining photosynthesis with feeding, using chemicals against competitors, and using them against grazers. Swimming also helps cells to hold their depth, gather together, and avoid predators and turbulence. He found no single physiological profile that separates harmful flagellates from harmless ones. The clearer contrast is with diatoms. Flagellates "swim" and depend on stratified water, while diatoms "sink".
+Smayda asked what sets harmful algae apart, and whether their blooms follow the same rules as others. Some 60 to 80 species, about 2 percent of the known phytoplankton, had been reported as harmful. About 90 percent of them are flagellates, and most of these are dinoflagellates. He compared their growth rates, their nutrient uptake, and their responses to light and turbulence with those of diatoms, which he used as the norm. As a group, flagellates take up dilute nutrients less effectively than diatoms, a result that ran against earlier expectation. Dinoflagellates also proved less slow-growing than was believed, since several species could divide more than once a day. Smayda suggested four adaptations that may make up for weak uptake: swimming down to retrieve nutrients, combining photosynthesis with feeding, using chemicals against competitors, and using them against grazers. He was cautious about them, and called the role of chemicals between species in the sea speculative. He found no single physiological profile that separates harmful flagellates from harmless ones. The clearer contrast is with diatoms. Flagellates "swim" and are associated with stratified water, while diatoms "sink". He also asked for clearer thinking about scale, because turbulence acts on cells while stratification acts on populations.
 
-**Built on:** The contrast extends the scheme of [Margalef (1978)](https://archimer.ifremer.fr/doc/00123/23403/), who placed motile dinoflagellates in calm water and diatoms in turbulent water. [Eppley et al. (1969)](https://doi.org/10.4319/lo.1969.14.6.0912) had measured the weak nutrient uptake of a large dinoflagellate, and suggested that it succeeds by swimming down at night to deeper nitrate. Sinking as a strategy for diatoms had been argued by [Smetacek (1985)](https://doi.org/10.1007/bf00392493). [Hallegraeff (1993)](https://doi.org/10.2216/i0031-8884-32-2-79.1) had reviewed harmful blooms and their apparent increase around the world.
+**Built on:** The contrast extends the scheme of [Margalef (1978)](https://archimer.ifremer.fr/doc/00123/23403/), who placed motile dinoflagellates in calm water and diatoms in turbulent water. Smayda disagreed with one part of it, because the compiled uptake constants were the reverse of what Margalef had expected. [Eppley et al. (1969)](https://doi.org/10.4319/lo.1969.14.6.0912) had measured the weak nutrient uptake of a large dinoflagellate, and suggested that it succeeds by swimming down at night to deeper nitrate. Sinking as a strategy for diatoms had been argued by [Smetacek (1985)](https://doi.org/10.1007/bf00392493). [Hallegraeff (1993)](https://doi.org/10.2216/i0031-8884-32-2-79.1) had reviewed harmful blooms and their apparent increase around the world.
 
 **Led to:** [Smayda and Reynolds (2001)](https://doi.org/10.1093/plankt/23.5.447) sorted harmful dinoflagellates into nine habitat types along a gradient of mixing and nutrients. They concluded that life-form decides which kinds of species can bloom, but that chance has a large part in which one does. [Glibert (2016)](https://doi.org/10.1016/j.hal.2016.01.008) later built mixotrophy, toxins, and grazing into an enlarged version of Margalef's diagram. Two questions about change have been studied since. [Gobler et al. (2017)](https://doi.org/10.1073/pnas.1619575114) calculated that warming since 1982 has lengthened the season in which two toxic species can grow along many North Atlantic coasts. [Hallegraeff et al. (2021)](https://doi.org/10.1038/s43247-021-00178-8) examined records from 1985 to 2018, and found no uniform global increase in harmful events once monitoring effort was considered. Trends differ between regions and species. That agrees with Smayda's finding that harmful species share no single physiology, and it suggests that forecasts will have to be made species by species. Automated imaging, as described by [Olson and Sosik (2007)](https://doi.org/10.4319/lom.2007.5.195), now allows some blooms to be detected as they begin.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-62"></a>
-
-### 62. Field et al. 1998: production and remote sensing
+### 62. Field et al. 1998: production and remote sensing {#entry-62}
 
 Field CB, Behrenfeld MJ, Randerson JT, Falkowski P (1998). Primary Production of the Biosphere: Integrating Terrestrial and Oceanic Components. *Science* 281, 237–240. [doi:10.1126/science.281.5374.237](https://doi.org/10.1126/science.281.5374.237)
 
-Field, Behrenfeld, Randerson, and Falkowski made the first consistent satellite-based estimate of plant production for the whole planet. Earlier totals for land and ocean came from different disciplines, using different methods and definitions. The authors combined two models that share the same logic, in which production depends on absorbed light and on the efficiency of its use. The result was 104.9 Pg C per year, with roughly equal contributions from land and sea. Both realms were highly uneven. Ocean patterns were consistent with limitation by light, nutrients, and temperature, and water was an additional constraint on land.
+Field, Behrenfeld, Randerson, and Falkowski made the first consistent satellite-based estimate of plant production for the whole planet. Earlier totals for land and ocean came from different disciplines, using different methods and definitions. The authors combined two models that share the same logic, in which production depends on absorbed light and on the efficiency of its use. The result was 104.9 Pg C per year, of which the ocean supplied 48.5 Pg (46.2 percent). Per unit area the land was about three times as productive, 426 against 140 g C m⁻² yr⁻¹, largely because seawater itself competes for light. Phytoplankton absorb only about 7 percent of the light that reaches the sea surface, and land plants about 31 percent. Both realms were highly uneven, but only 1.7 percent of the ocean exceeded 500 g C m⁻² yr⁻¹, compared with a quarter of ice-free land. The satellite records did not overlap fully: ocean colour covered 1978 to 1983 and vegetation 1982 to 1990.
 
 **Built on:** The ocean component was the model of [Behrenfeld and Falkowski (1997)](https://doi.org/10.4319/lo.1997.42.1.0001), which descends from [Ryther and Yentsch (1957)](https://doi.org/10.1002/lno.1957.2.3.0281). The land component was a well-tested model based on vegetation indices. A decade of satellite chlorophyll had made the comparison possible, and [Longhurst et al. (1995)](https://doi.org/10.1093/plankt/17.6.1245) had already noted the similar totals.
 
-**Led to:** The paper is among the most cited in Earth system science, with more than 9,000 citations in Google Scholar and 5,800 in Crossref. Its statement that phytoplankton provide about half of the world's primary production now opens countless papers and proposals. The comparison is instructive because the standing stocks are so different. [Bar-On et al. (2018)](https://doi.org/10.1073/pnas.1711842115) put land biomass about two orders of magnitude above marine biomass, so ocean plants must turn over in days while land plants turn over in years. As a result ocean production can respond within weeks to a change in climate, as shown by [Behrenfeld et al. (2006)](https://doi.org/10.1038/nature05317). The exact split depends on which ocean model is chosen. The main refinement has been to distinguish production from storage. Most marine production is respired quickly, and only the exported fraction ([Eppley and Peterson 1979](https://doi.org/10.1038/282677a0)) affects atmospheric carbon dioxide on longer time scales, a point that the authors themselves were careful to make.
+**Led to:** The paper is among the most cited in Earth system science, with more than 9,000 citations in Google Scholar and 5,800 in Crossref. Its statement that phytoplankton provide about half of the world's primary production now opens countless papers and proposals. The comparison is instructive because the standing stocks are so different. The authors gave ocean producers 0.2 percent of the world's plant biomass, turning over in 2 to 6 days, against an average of 19 years on land. [Bar-On et al. (2018)](https://doi.org/10.1073/pnas.1711842115) later confirmed that the great majority of biomass is on land. As a result ocean production can respond within weeks to a change in climate, as shown by [Behrenfeld et al. (2006)](https://doi.org/10.1038/nature05317). The exact split depends on which ocean model is chosen. The main refinement has been to distinguish production from storage. The authors made this point themselves: even a large rise in ocean production stores little carbon in phytoplankton, and matters to the atmosphere only through what is exported to the interior ([Eppley and Peterson 1979](https://doi.org/10.1038/282677a0)).
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-63"></a>
-
-### 63. O'Reilly et al. 1998: production and remote sensing
+### 63. O'Reilly et al. 1998: production and remote sensing {#entry-63}
 
 O'Reilly JE, Maritorena S, Mitchell BG, Siegel DA, Carder KL, Garver SA, Kahru M, McClain C (1998). Ocean color chlorophyll algorithms for SeaWiFS. *Journal of Geophysical Research: Oceans* 103, 24937–24953. [doi:10.1029/98jc02160](https://doi.org/10.1029/98jc02160)
 
-O'Reilly and colleagues decided how chlorophyll would be measured from space. A satellite records the colour of the water, and some formula must convert colour into concentration. A working group brought together 919 stations at which chlorophyll and reflected light had been measured at the same time, spanning concentrations from about 0.02 to 33 µg L⁻¹. They tested 17 algorithms against the data, 15 empirical and 2 semianalytic. The empirical ones generally performed better. A cubic polynomial based on the ratio of blue to green light, named OC2, was selected for the launch of the SeaWiFS sensor. A version called OC4, which chooses the strongest of several blue and green bands, did better still.
+O'Reilly and colleagues compared formulas for measuring chlorophyll from space. A satellite records the colour of the water, and some formula must convert colour into concentration. A working group organized by NASA assembled 919 stations at which chlorophyll and reflected light had been measured together, spanning concentrations from about 0.02 to 33 µg L⁻¹. It was the largest such data set of its time. The formula used for the previous sensor had been based on fewer than 60 stations. They tested 17 algorithms, 15 empirical and 2 semianalytic, the second kind being derived from the optics of water and its contents. The empirical ones generally performed better, although the semianalytic ones could in principle estimate other constituents too. A modified cubic polynomial in the ratio of blue to green light (490 and 555 nm), named OC2, was selected for the launch of the SeaWiFS sensor. The authors also introduced OC4, which compares three bands with the green one and uses whichever ratio is largest. It fitted the data slightly better, and it keeps the signal strong across three orders of magnitude in chlorophyll.
 
-**Built on:** [Clarke et al. (1970)](https://doi.org/10.1126/science.167.3921.1119) had shown from aircraft that ocean colour responds to chlorophyll, and the Coastal Zone Color Scanner had proved the principle from 1978 to 1986. That mission left many researchers with algorithms tuned to their own regions. The new exercise replaced competing formulas with a shared data set and an open comparison.
+**Built on:** [Clarke et al. (1970)](https://doi.org/10.1126/science.167.3921.1119) had shown from aircraft that ocean colour responds to chlorophyll, and the Coastal Zone Color Scanner had proved the principle from 1978 to 1986. Several formulas had since been published for that sensor and for its planned successors, many of them tuned to small or regional data sets. The new exercise compared them openly on shared data.
 
-**Led to:** The maximum band ratio approach was carried over to later sensors, and it underlies a continuous record that now extends for more than a quarter of a century. Production estimates ([Behrenfeld and Falkowski 1997](https://doi.org/10.4319/lo.1997.42.1.0001); [Field et al. 1998](https://doi.org/10.1126/science.281.5374.237)), studies of climate variability ([Behrenfeld et al. 2006](https://doi.org/10.1038/nature05317)), and analyses of bloom timing ([Behrenfeld 2010](https://doi.org/10.1890/09-1207.1)) all rest on it. The paper also set a pattern for community validation. Known weaknesses have guided subsequent work. Band ratios confuse chlorophyll with dissolved organic matter and sediment, so they perform poorly in coastal waters, and most of the calibration data came from nonpolar open-ocean waters. [Henson et al. (2010)](https://doi.org/10.5194/bg-7-621-2010) estimated that several decades of such data are needed to separate a climate trend from natural variability. Hyperspectral sensors now allow the estimation of phytoplankton groups as well as total chlorophyll, but continuity with this 1998 standard is still required.
+**Led to:** The maximum band ratio approach was carried over to later sensors, and it underlies a record that now extends for more than a quarter of a century. Many later estimates of production, made with methods such as that of [Behrenfeld and Falkowski (1997)](https://doi.org/10.4319/lo.1997.42.1.0001), studies of climate variability ([Behrenfeld et al. 2006](https://doi.org/10.1038/nature05317)), and analyses of bloom timing ([Behrenfeld 2010](https://doi.org/10.1890/09-1207.1)) use chlorophyll obtained in this way. The paper also set a pattern for community validation. Its limits were stated at the time. Only about 20 stations came from turbid coastal water, there were almost none from polar seas, and none from the Antarctic. Band ratios can confuse chlorophyll with dissolved organic matter and sediment, so they are least reliable in coastal waters. [Henson et al. (2010)](https://doi.org/10.5194/bg-7-621-2010) estimated that several decades of such data are needed to separate a climate trend from natural variability. Hyperspectral sensors now support estimates of phytoplankton groups as well as total chlorophyll, but new products still have to be reconciled with the long record that began with these formulas.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-64"></a>
-
-### 64. Pauly et al. 1998: fisheries and food webs
+### 64. Pauly et al. 1998: fisheries and food webs {#entry-64}
 
 Pauly D, Christensen V, Dalsgaard J, Froese R, Torres F (1998). Fishing Down Marine Food Webs. *Science* 279, 860–863. [doi:10.1126/science.279.5352.860](https://doi.org/10.1126/science.279.5352.860)
 
-Pauly, Christensen, Dalsgaard, Froese, and Torres proposed a simple measure of how fishing changes the sea. They assigned a trophic level to each group in global catch statistics from 1950 to 1994, and calculated the average for each year. The mean declined. Landings had shifted from large, long-lived, fish-eating species towards small, short-lived plankton feeders and invertebrates. The trend was strongest in the Northern Hemisphere, and it also appeared in inland fisheries. Moving down the food web first raised catches, as the greater production at lower levels became available, and later led to stagnation or decline. The authors concluded that current patterns of exploitation were unsustainable.
+Pauly, Christensen, Dalsgaard, Froese, and Torres proposed a simple measure of how fishing changes the sea. They assigned a trophic level to each of 220 groups in global catch statistics from 1950 to 1994, and calculated the average for each year. For the sea it fell from slightly above 3.3 to below 3.1, or about 0.1 per decade in recent decades. Landings had shifted from large fish-eating species towards plankton feeders and invertebrates. The decline was clearest in northern temperate waters. No trend appeared in the tropical Indo-Pacific, which the authors blamed on poor statistics, and the huge catches of Peruvian anchoveta bent the global curve in the 1960s. Theory predicted that catches should rise as fishing moves down the food web. In several regions they rose and then fell back. The authors expected widespread collapses if the trend continued, and called for rebuilding fish populations within large no-take reserves.
 
 **Built on:** The trophic levels came from the collection of ecosystem models that Pauly and Christensen had used three years earlier to estimate production requirements ([Pauly and Christensen 1995](https://doi.org/10.1038/374255a0)). The view of fishing as an ecosystem process, and not a series of separate stocks, goes back through [Ryther (1969)](https://doi.org/10.1126/science.166.3901.72).
 
 **Led to:** "Fishing down marine food webs" became one of the most familiar phrases in conservation, and mean trophic level was adopted internationally as an indicator of biodiversity. The interpretation has been strongly challenged. [Branch et al. (2010)](https://doi.org/10.1038/nature09528) compared catches with surveys and stock assessments. They found that the trophic level of the catch does not reliably track that of the ecosystem, and that it had recently been rising. A shift in catches can reflect the addition of new low-level fisheries, sometimes called fishing through the food web, without the loss of predators. [Worm et al. (2009)](https://doi.org/10.1126/science.1173146) offered a partial reconciliation, by showing that exploitation had fallen in several well-studied systems although most assessed stocks still needed rebuilding. The long view of [Jackson et al. (2001)](https://doi.org/10.1126/science.1059199) suggests that serial depletion of large animals is real and much older than the statistics. The paper's lasting effect was to make the condition of whole food webs a measurable concern for fisheries policy.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-65"></a>
-
-### 65. Geider et al. 1998: phytoplankton physiology
+### 65. Geider et al. 1998: phytoplankton physiology {#entry-65}
 
 Geider RJ, MacIntyre HL, Kana TM (1998). A dynamic regulatory model of phytoplanktonic acclimation to light, nutrients, and temperature. *Limnology and Oceanography* 43, 679–694. [doi:10.4319/lo.1998.43.4.0679](https://doi.org/10.4319/lo.1998.43.4.0679)
 
-Geider, MacIntyre, and Kana described how a phytoplankton cell adjusts its composition when light, nutrients, and temperature change. Their model tracks three quantities, carbon, nitrogen, and chlorophyll, instead of one. The maximum rate of photosynthesis depends on the ratio of nitrogen to carbon. New chlorophyll is made in proportion to nitrogen assimilation, and is reduced when the cell absorbs more light than it can use. Nitrogen uptake slows as the cell fills its quota. Respiration includes the cost of building new material. The model matched data from cultures in steady growth and in changing conditions.
+Geider, MacIntyre, and Kana described how a phytoplankton cell adjusts its composition when light, nutrients, and temperature change. Their model tracks three quantities, carbon, nitrogen, and chlorophyll, instead of one. The maximum rate of photosynthesis depends on the ratio of nitrogen to carbon. New chlorophyll is made in proportion to nitrogen assimilation, and less is made when the cell absorbs more light than it can use. Nitrogen uptake slows as the cell fills its quota. Respiration includes the cost of building new material. The speed of adjustment is not set in advance, but emerges from these rates. The model reproduced much of the behaviour of four cultured species, in steady growth, after sudden changes of light, over cycles of day and night, and as nutrients ran out. It needed ten parameters, which the authors argued is no more than a conventional model would need to do the same. They also listed what it leaves out, including photoinhibition and the difference between nitrate and ammonium.
 
-**Built on:** The internal store of nutrients comes from [Droop (1968)](https://doi.org/10.1017/s0025315400019238), and the response of photosynthesis to light follows the curves of [Jassby and Platt (1976)](https://doi.org/10.4319/lo.1976.21.4.0540). Temperature enters in the spirit of [Eppley (1972)](https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/1972/704/eppley.pdf). The authors' contribution was to join these separate pieces into one set of equations in which light and nutrients interact.
+**Built on:** The internal store of nutrients is an idea associated with [Droop (1968)](https://doi.org/10.1017/s0025315400019238). [Jassby and Platt (1976)](https://doi.org/10.4319/lo.1976.21.4.0540) had compared equations for the response to light, although this model uses a different one. Earlier models, including [Shuter (1979)](https://doi.org/10.1016/0022-5193%2879%2990189-9), had treated cells in balanced growth, and the authors had already published a dynamic model for light alone. The new contribution was to add nitrogen, so that light and nutrients interact in changing conditions.
 
-**Led to:** The approach gave modellers an affordable way to let chlorophyll and biomass vary independently. That matters because satellites see chlorophyll, whereas the carbon cycle depends on carbon. A decrease in chlorophyll may mean fewer cells, or the same number of cells that have adjusted to brighter light. [Moore et al. (2004)](https://doi.org/10.1029/2004gb002220) used equations of this kind in a global model, and they have become common in Earth system models such as those compared by [Kwiatkowski et al. (2020)](https://doi.org/10.5194/bg-17-3439-2020). The distinction is important in interpreting the satellite record of [Behrenfeld et al. (2006)](https://doi.org/10.1038/nature05317), and it is a reason why [Silsbe et al. (2016)](https://doi.org/10.1002/2016gb005521) based production on absorbed energy. Flexible composition also gives a mechanism for the regional differences in elemental ratios reported by [Martiny et al. (2013)](https://doi.org/10.1038/ngeo1757). The remaining gap is between a cell in culture and a community. The parameters of the model differ among species, and models still have to choose which species they represent.
+**Led to:** The approach gave modellers an affordable way to let chlorophyll and biomass vary independently. That matters because satellites see chlorophyll, whereas the carbon cycle depends on carbon. A decrease in chlorophyll may mean fewer cells, or the same number of cells that have adjusted to brighter light. [Moore et al. (2004)](https://doi.org/10.1029/2004gb002220) used equations of this kind in a global model, and they have become common in Earth system models such as those compared by [Kwiatkowski et al. (2020)](https://doi.org/10.5194/bg-17-3439-2020). The distinction is important in interpreting the satellite record of [Behrenfeld et al. (2006)](https://doi.org/10.1038/nature05317), and it is a reason why [Silsbe et al. (2016)](https://doi.org/10.1002/2016gb005521) based production on absorbed energy. Flexible composition also gives one mechanism for the regional differences in elemental ratios reported by [Martiny et al. (2013)](https://doi.org/10.1038/ngeo1757). The remaining gap is between a cell in culture and a community. The parameters of the model differ among species, and models still have to choose which species they represent.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-66"></a>
-
-### 66. Kolber et al. 1998: phytoplankton physiology
+### 66. Kolber et al. 1998: phytoplankton physiology {#entry-66}
 
 Kolber ZS, Prášil O, Falkowski PG (1998). Measurements of variable chlorophyll fluorescence using fast repetition rate techniques: defining methodology and experimental protocols. *Biochimica et Biophysica Acta (BBA) - Bioenergetics* 1367, 88–106. [doi:10.1016/s0005-2728(98)00135-2](https://doi.org/10.1016/s0005-2728%2898%2900135-2)
 
@@ -1106,9 +974,7 @@ Kolber, Prášil, and Falkowski set out the method of fast repetition rate fluor
 
 *Summary based on: abstract (not read in full)*
 
-<a id="entry-67"></a>
-
-### 67. Tyrrell 1999: stoichiometry and nutrient cycles
+### 67. Tyrrell 1999: stoichiometry and nutrient cycles {#entry-67}
 
 Tyrrell T (1999). The relative influences of nitrogen and phosphorus on oceanic primary production. *Nature* 400, 525–531. [doi:10.1038/22941](https://doi.org/10.1038/22941)
 
@@ -1120,23 +986,19 @@ Tyrrell offered a resolution to a long dispute between those who hold that nitro
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-68"></a>
-
-### 68. Huisman and Weissing 1999: community ecology
+### 68. Huisman and Weissing 1999: community ecology {#entry-68}
 
 Huisman J, Weissing FJ (1999). Biodiversity of plankton by species oscillations and chaos. *Nature* 402, 407–410. [doi:10.1038/46540](https://doi.org/10.1038/46540)
 
-Huisman and Weissing offered a new solution to the paradox of the plankton. They used a standard model in which species compete for shared nutrients. With one or two limiting resources the model settles to a steady state, and there are no more species than resources. With three or more, it can oscillate or become chaotic. As the winner is constantly changing, no species has time to exclude the rest, and many species can persist on a handful of resources. The surprising part is that this occurs in a constant environment. The variability comes from the competition itself.
+Huisman and Weissing offered a new solution to the paradox of the plankton. They used a standard model in which species compete for shared nutrients. With one or two limiting resources the model settles to a steady state, and there are no more species than resources. With three it can oscillate, as species that are each limited by a different resource displace one another in turn, and nine species persisted in one simulation. With five it can become chaotic, and twelve species persisted. Chaos was common when each species was an intermediate competitor for the resources that limited it most. Total biomass stayed nearly constant while individual species rose and fell. The surprising part is that this occurs in a constant environment. The variability comes from the competition itself.
 
 **Built on:** The question was the paradox posed by [Hutchinson (1961)](https://doi.org/10.1086/282171), and the opening was made by [Armstrong and McGehee (1980)](https://doi.org/10.1086/283553), who had shown that exclusion is guaranteed only when populations settle to fixed densities. The growth curves are of the type introduced by [Monod (1949)](https://doi.org/10.1146/annurev.mi.03.100149.002103). What was new was to show that ordinary nutrient competition among phytoplankton, with realistic numbers of resources, is enough.
 
-**Led to:** The paper gave a mechanism for diversity that needs no weather, predators, or spatial structure. That made it a useful reference point even for those who think other mechanisms are more important in the sea. It also raised a question about prediction. If competition is chaotic, the species present next month may be impossible to forecast, although total biomass and nutrient use may still be predictable. The scheme of [Margalef (1978)](https://archimer.ifremer.fr/doc/00123/23403/), in which turbulence and nutrients select the life-forms, operates at that more predictable level. [Litchman et al. (2007)](https://doi.org/10.1111/j.1461-0248.2007.01117.x) grouped species by measured nutrient traits, which are what the model needs. [Follows et al. (2007)](https://doi.org/10.1126/science.1138544) seeded a global model with many types, and found that communities organized themselves along environmental gradients. Sequencing by [Sunagawa et al. (2015)](https://doi.org/10.1126/science.1261359) has made the paradox larger by revealing far more species than Hutchinson counted. How much of that diversity is maintained by internal dynamics is still not known.
+**Led to:** The paper gave a mechanism for diversity that needs no weather, predators, or spatial structure. That made it a useful reference point even for those who think other mechanisms are more important in the sea. It also raised a question about prediction. If competition is chaotic, the species present next month may be impossible to forecast, although total biomass, as the authors showed, may still be predictable. The scheme of [Margalef (1978)](https://archimer.ifremer.fr/doc/00123/23403/), in which turbulence and nutrients select the life-forms, operates at that more predictable level. [Litchman et al. (2007)](https://doi.org/10.1111/j.1461-0248.2007.01117.x) grouped species by measured nutrient traits, which are what the model needs. [Follows et al. (2007)](https://doi.org/10.1126/science.1138544) seeded a global model with many types, and found that communities organized themselves along environmental gradients. Sequencing by [Sunagawa et al. (2015)](https://doi.org/10.1126/science.1261359) has made the paradox larger by revealing far more species than Hutchinson counted. How much of that diversity is maintained by internal dynamics is still not known.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-69"></a>
-
-### 69. Fuhrman 1999: marine viruses
+### 69. Fuhrman 1999: marine viruses {#entry-69}
 
 Fuhrman JA (1999). Marine viruses and their biogeochemical and ecological effects. *Nature* 399, 541–548. [doi:10.1038/21119](https://doi.org/10.1038/21119)
 
@@ -1150,51 +1012,43 @@ Fuhrman drew ten years of scattered evidence into a general account of what viru
 
 ## 2000s
 
-<a id="entry-70"></a>
-
-### 70. Béjà et al. 2000: marine metagenomics
+### 70. Béjà et al. 2000: marine metagenomics {#entry-70}
 
 Béjà O, Aravind L, Koonin EV, Suzuki MT, Hadd A, Nguyen LP, Jovanovich SB, Gates CM, Feldman RA, Spudich JL, et al. (2000). Bacterial Rhodopsin: Evidence for a New Type of Phototrophy in the Sea. *Science* 289, 1902–1906. [doi:10.1126/science.289.5486.1902](https://doi.org/10.1126/science.289.5486.1902)
 
-Béjà and colleagues found that ordinary marine bacteria carry a gene for harvesting light without chlorophyll. While examining a long piece of DNA cloned directly from seawater, they recognized a sequence similar to the rhodopsins of salt-loving archaea. It belonged to an uncultivated gammaproteobacterium identified by its ribosomal gene on the same fragment. They expressed the gene in *Escherichia coli*. The protein bound retinal, absorbed light, and pumped protons across the membrane, which can provide energy for the cell. The photochemistry resembled that of known proton pumps. The authors suggested that this kind of phototrophy might be common in surface waters throughout the world.
+Béjà and colleagues found that marine bacteria carry a gene for harvesting light without chlorophyll. While examining a piece of DNA 130,000 base pairs long, cloned directly from seawater, they recognized a sequence similar to the rhodopsins of salt-loving archaea. It belonged to SAR86, an uncultivated group of gammaproteobacteria identified by the ribosomal gene on the same fragment. No rhodopsin had been reported in bacteria before. They expressed the gene in *Escherichia coli*. The protein bound retinal, absorbed green light, and pumped protons across the membrane, which can provide energy for the cell. Its photochemical cycle took about 15 milliseconds, fast like a pump and unlike a light sensor. How active the protein is in its natural host was not known. The authors suggested that this kind of phototrophy might influence the flow of carbon and energy in surface waters throughout the world.
 
-**Built on:** [DeLong's (1992)](https://doi.org/10.1073/pnas.89.12.5685) survey of marine archaea had led his group to clone large environmental DNA fragments in order to learn what uncultivated microbes can do. The technique linked identity to function, which ribosomal surveys like that of [Giovannoni et al. (1990)](https://doi.org/10.1038/345060a0) could not.
+**Built on:** DeLong, who had surveyed marine archaea ([DeLong 1992](https://doi.org/10.1073/pnas.89.12.5685)), led the group, which cloned large fragments of environmental DNA in order to learn what uncultivated microbes can do. The technique linked identity to function, which ribosomal surveys like that of [Giovannoni et al. (1990)](https://doi.org/10.1038/345060a0) could not.
 
-**Led to:** The suggestion proved correct. [Venter et al. (2004)](https://doi.org/10.1126/science.1093857) found more than 782 new rhodopsin-like genes in the Sargasso Sea, and the genes were soon reported in SAR11 and many other groups. The physiological benefit has been harder to establish. [Gómez-Consarnau et al. (2007)](https://doi.org/10.1038/nature05381) found that one cultured bacterium grew much better in the light, but other cultures show no clear effect. [Gómez-Consarnau et al. (2019)](https://doi.org/10.1126/sciadv.aaw8855) measured the pigments directly in the Mediterranean and Atlantic, and concluded that rhodopsins may absorb as much light energy as chlorophyll-based photosynthesis. That energy supports maintenance and does not fix carbon, so the ocean's carbon budget is not simply doubled. It does, however, blur the division between producers and consumers on which the microbial loop ([Azam et al. 1983](https://doi.org/10.3354/meps010257)) was built, because many "heterotrophs" obtain part of their energy from the sun. The paper was also an early proof that environmental genomics could reveal unknown biology and not merely list organisms.
+**Led to:** Later surveys showed that the genes are widespread. [Venter et al. (2004)](https://doi.org/10.1126/science.1093857) found 782 new rhodopsin-like genes in the Sargasso Sea, and they were soon reported in SAR11 and many other groups. The physiological benefit has been harder to establish. [Gómez-Consarnau et al. (2007)](https://doi.org/10.1038/nature05381) found that one cultured bacterium grew much better in the light, but some other cultures show no clear effect. [Gómez-Consarnau et al. (2019)](https://doi.org/10.1126/sciadv.aaw8855) measured the pigments directly in the Mediterranean and Atlantic, and concluded that rhodopsins may absorb as much light energy as chlorophyll-based photosynthesis. That energy is thought mostly to support maintenance and uptake instead of fixing carbon, so the ocean's carbon budget is not simply doubled. It does, however, blur the division between producers and consumers on which the microbial loop ([Azam et al. 1983](https://doi.org/10.3354/meps010257)) was built, because many "heterotrophs" can obtain part of their energy from the sun. The paper was also an early demonstration that environmental genomics could reveal unknown biology and not merely list organisms.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-71"></a>
-
-### 71. Riebesell et al. 2000: ocean acidification
+### 71. Riebesell et al. 2000: ocean acidification {#entry-71}
 
 Riebesell U, Zondervan I, Rost B, Tortell PD, Zeebe RE, Morel FMM (2000). Reduced calcification of marine plankton in response to increased atmospheric CO2. *Nature* 407, 364–367. [doi:10.1038/35030078](https://doi.org/10.1038/35030078)
 
-Riebesell and colleagues reported that the main planktonic calcifiers respond to rising carbon dioxide in the same way as corals. They grew two coccolithophores, *Gephyrocapsa huxleyi* (formerly *Emiliania huxleyi*) and *Gephyrocapsa oceanica*, at a range of carbon dioxide concentrations. Calcite production fell as carbon dioxide rose, relative to the production of organic matter, and more cells carried malformed or incomplete plates. Natural communities from the North Pacific behaved similarly when incubated under raised carbon dioxide. Calcification releases carbon dioxide to the water, so the authors suggested that a decrease could act as a small negative feedback on atmospheric levels.
+Riebesell and colleagues reported that the main planktonic calcifiers respond to rising carbon dioxide in the same way as corals. They grew two coccolithophores, *Gephyrocapsa huxleyi* (formerly *Emiliania huxleyi*) and *Gephyrocapsa oceanica*, from preindustrial carbon dioxide (280 ppm) to nearly triple that (750 ppm), adjusting the chemistry with acid or base. Photosynthesis rose slightly. Calcification fell by 16 percent in the first species and 45 percent in the second, and more cells carried malformed or incomplete plates. In five experiments with natural communities from the subarctic North Pacific, calcification fell by 36 to 83 percent under high carbon dioxide, although not every decrease was statistically significant. Calcification releases carbon dioxide to the water, so the authors suggested that a decrease could act as a negative feedback, which they put at 6 to 32 Pg C of extra storage between 1950 and 2100.
 
 **Built on:** Experiments such as those of [Gattuso et al. (1998)](https://doi.org/10.1016/s0921-8181%2898%2900035-6) had shown that corals calcify more slowly when the saturation of calcium carbonate falls. Most calcium carbonate in the ocean, however, is made by plankton in the open sea, and their response was largely unknown.
 
 **Led to:** The study helped to found ocean acidification as a research field, five years before [Orr et al. (2005)](https://doi.org/10.1038/nature04095) mapped where undersaturation would occur. Its generality was soon disputed. [Iglesias-Rodriguez et al. (2008)](https://doi.org/10.1126/science.1154122) found that calcification and production in *G. huxleyi* increased at high carbon dioxide, and reported that average coccolith mass in a deep-sea record had risen by 40 percent over 220 years. The conflict led to a careful examination of methods, particularly whether seawater chemistry was changed by adding acid or by bubbling gas, and of differences between strains. [Meyer and Riebesell (2015)](https://doi.org/10.5194/bg-12-1671-2015) combined the published results and found that acidification reduces calcification in the two most abundant species studied, but not clearly in the more heavily calcified *Coccolithus braarudii*. [Lohbeck et al. (2012)](https://doi.org/10.1038/ngeo1441) showed that populations can recover part of the loss over hundreds of generations. The overall lesson is that responses depend on species, strain, and conditions, which makes it difficult to include calcifiers in climate models with a single rule.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-72"></a>
-
-### 72. Boetius et al. 2000: deep-sea and benthic ecology
+### 72. Boetius et al. 2000: deep-sea and benthic ecology {#entry-72}
 
 Boetius A, Ravenschlag K, Schubert CJ, Rickert D, Widdel F, Gieseke A, Amann R, Jørgensen BB, Witte U, Pfannkuche O (2000). A marine microbial consortium apparently mediating anaerobic oxidation of methane. *Nature* 407, 623–626. [doi:10.1038/35036572](https://doi.org/10.1038/35036572)
 
-Boetius and colleagues showed which organisms consume methane in oxygen-free marine sediment. Geochemists had known for decades that methane rising from below disappears where it meets sulphate, but no known organism could do this. In sediment above gas hydrates off Oregon, the authors used fluorescent probes for ribosomal RNA to identify cells under the microscope. They found dense clusters of about 100 archaeal cells surrounded by a shell of sulphate-reducing bacteria. The clusters were abundant where sulphate reduction fuelled by methane was extremely fast. The authors proposed that the archaea run methane production in reverse and that their bacterial partners use the products to reduce sulphate.
+Boetius and colleagues showed which organisms consume methane in oxygen-free marine sediment. Geochemists had known for decades that methane rising from below disappears where it meets sulphate, but no known organism could do this. In sediment above gas hydrates at 780 m off Oregon, the authors used fluorescent probes for ribosomal RNA to identify cells under the microscope. They found dense clusters, on average about 100 archaeal cells surrounded by about 200 sulphate-reducing bacteria. There were up to 70 million clusters per cm³, and they held more than 90 percent of both groups of cells. Sulphate reduction there was the fastest measured in cold marine sediment. Lipids from the archaea were extremely poor in carbon-13, as expected if they feed on methane. The authors proposed that the archaea run methane production in reverse and that their bacterial partners remove the products. They admitted that the energetics were hard to reconcile with exchange of hydrogen or acetate at such rates.
 
 **Built on:** Chemical profiles and radiotracer studies had established the reaction, and [Hinrichs et al. (1999)](https://doi.org/10.1038/19751) had used biomarkers with extremely light carbon isotopes to show that archaea consume the methane. The search was guided by theory, because the energy yield is so small that cooperation between species seemed necessary.
 
-**Led to:** [Orphan et al. (2001)](https://doi.org/10.1126/science.1061338) confirmed the interpretation a year later by measuring carbon isotopes in individual cells, and noted that microbes in anoxic sediments consume more than 80 percent of the methane produced in the world's oceans. [Knittel and Boetius (2009)](https://doi.org/10.1146/annurev.micro.61.080706.093130) reviewed the several archaeal groups now known to be involved. The mechanism of cooperation was long a mystery. [Wegener et al. (2015)](https://doi.org/10.1038/nature15733) found evidence that electrons pass directly between the partners, through connections that resemble conductive fibres. The communities also support animals with chemosynthetic symbionts at cold seeps, connecting this work to that of Corliss and Cavanaugh ([Corliss et al. 1979](https://doi.org/10.1126/science.203.4385.1073); [Cavanaugh et al. 1981](https://doi.org/10.1126/science.213.4505.340)). For climate, the process is a crucial filter that keeps a potent greenhouse gas out of the water and atmosphere. How well it would function if warming destabilized gas hydrates is a continuing concern. The combination of microscopy, molecular identity, and geochemistry became a model for studying organisms that cannot be cultured.
+**Led to:** [Orphan et al. (2001)](https://doi.org/10.1126/science.1061338) confirmed the interpretation a year later by measuring carbon isotopes in individual cells, and noted that microbes in anoxic sediments consume more than 80 percent of the methane produced in the world's oceans. [Knittel and Boetius (2009)](https://doi.org/10.1146/annurev.micro.61.080706.093130) reviewed the several archaeal groups now known to be involved. The mechanism of cooperation, the problem the authors had left open, was long a mystery. [Wegener et al. (2015)](https://doi.org/10.1038/nature15733) found evidence that electrons pass directly between the partners, through connections that resemble conductive fibres. The communities also support animals with chemosynthetic symbionts at cold seeps, connecting this work to that of Corliss and Cavanaugh ([Corliss et al. 1979](https://doi.org/10.1126/science.203.4385.1073); [Cavanaugh et al. 1981](https://doi.org/10.1126/science.213.4505.340)). For climate, the process is a crucial filter that keeps a potent greenhouse gas out of the water and atmosphere. How well it would function if warming destabilized gas hydrates is a continuing concern. The combination of microscopy, molecular identity, and geochemistry became a model for studying organisms that cannot be cultured.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-73"></a>
-
-### 73. Finkel and Irwin 2000: size structure
+### 73. Finkel and Irwin 2000: size structure {#entry-73}
 
 Finkel ZV, Irwin AJ (2000). Modeling Size-dependent Photosynthesis: Light Absorption and the Allometric Rule. *Journal of Theoretical Biology* 204, 361–369. [doi:10.1006/jtbi.2000.2020](https://doi.org/10.1006/jtbi.2000.2020)
 
@@ -1206,37 +1060,31 @@ Finkel and Irwin asked why photosynthesis in microalgae often fails to follow th
 
 *Summary based on: abstract (not read in full)*
 
-<a id="entry-74"></a>
-
-### 74. Jackson et al. 2001: fisheries and food webs
+### 74. Jackson et al. 2001: fisheries and food webs {#entry-74}
 
 Jackson JBC, Kirby MX, Berger WH, Bjorndal KA, Botsford LW, Bourque BJ, Bradbury RH, Cooke R, Erlandson J, Estes JA, et al. (2001). Historical Overfishing and the Recent Collapse of Coastal Ecosystems. *Science* 293, 629–637. [doi:10.1126/science.1059199](https://doi.org/10.1126/science.1059199)
 
-Jackson and eighteen co-authors argued that ecologists had been studying the remains of coastal ecosystems without realizing it. They combined sediment cores, archaeological middens, historical accounts, and ecological data from kelp forests, coral reefs, seagrass beds, and estuaries. In every case, the ecological extinction of large animals by fishing came before other human disturbances, such as pollution, eutrophication, and climate change. Whales, turtles, sea cows, large fish, and oysters had once been fantastically abundant. Their loss often had no immediate effect, because other species of similar trophic level took over their roles until those were overfished too, or died in epidemics. Collapse could thus lag by decades or centuries.
+Jackson and eighteen co-authors argued that ecologists had been studying the remains of coastal ecosystems without realizing it. They combined sediment cores, archaeological middens, historical accounts, and ecological data from kelp forests, coral reefs, seagrass beds, and estuaries. In every case they examined, overfishing of large animals and shellfish came before other human disturbances, such as pollution, eutrophication, and climate change. Whales, turtles, sea cows, large fish, and oysters had once been so abundant that modern observers find the numbers hard to believe. Their loss often had no immediate effect, because other species of similar trophic level took over their roles until those were overfished too, or died in epidemics. Collapse could thus lag by decades or centuries. In Chesapeake Bay, runoff from farms rose after 1750, but low oxygen became widespread only in the 1930s, after mechanical dredging had destroyed the oyster reefs that filtered the water. The authors stated the primacy of overfishing as a hypothesis, and acknowledged that historical evidence is less precise than experiment.
 
 **Built on:** The kelp forest example depended on [Estes and Palmisano (1974)](https://doi.org/10.1126/science.185.4156.1058). The concept of the shifting baseline, by which each generation accepts as normal the state it first saw, had been put forward by [Pauly (1995)](https://doi.org/10.1016/s0169-5347%2800%2989171-5), and his fishing down analysis ([Pauly et al. 1998](https://doi.org/10.1126/science.279.5352.860)) covered only the period since 1950.
 
 **Led to:** The paper gave historical marine ecology its standing, and stimulated work with old logbooks, menus, paintings, and bones. It changed the goals of restoration by showing what had been possible. The oyster reefs of Chesapeake Bay became a prominent example, and support for restoring filter feeders increased accordingly. Some critics thought that the order of causes was presented too uniformly, and that nutrient pollution is the immediate problem in many estuaries ([Ryther and Dunstan 1971](https://doi.org/10.1126/science.171.3975.1008); [Diaz and Rosenberg 2008](https://doi.org/10.1126/science.1156401)). The two views are compatible if overfishing made systems less able to withstand nutrients. [Hatton et al. (2021)](https://doi.org/10.1126/sciadv.abh3732) supplied a global measure of the loss, concluding that people have truncated the upper third of the ocean's size spectrum. Projects to rebuild whale, turtle, and shark populations now provide an opportunity to test the argument in reverse, by observing which functions return.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-75"></a>
-
-### 75. Zehr et al. 2001: nitrogen fixation
+### 75. Zehr et al. 2001: nitrogen fixation {#entry-75}
 
 Zehr JP, Waterbury JB, Turner PJ, Montoya JP, Omoregie E, Steward GF, Hansen A, Karl DM (2001). Unicellular cyanobacteria fix N2 in the subtropical North Pacific Ocean. *Nature* 412, 635–638. [doi:10.1038/35088063](https://doi.org/10.1038/35088063)
 
-Zehr and colleagues showed that small, single-celled cyanobacteria fix nitrogen in the open ocean. The gyre near Hawaii seemed to receive more fixed nitrogen than the known organisms could provide. The authors searched for the gene that encodes nitrogenase, and for its messenger RNA as evidence that it was in use. They found sequences from unicellular cyanobacteria that were distinct from *Trichodesmium*, and observed cells of 3 to 10 µm in the water. The genes were being expressed, and the cells appeared to be abundant enough to contribute significantly to the nitrogen budget.
+Zehr and colleagues showed that small, single-celled cyanobacteria fix nitrogen in the open ocean. The gyre near Hawaii seemed to receive more fixed nitrogen than the known organisms could provide. The authors searched water that had passed a 10 µm mesh for messenger RNA of the gene that encodes nitrogenase, as evidence that it was in use. Most of the sequences came from two groups of unicellular cyanobacteria, A and B, both distinct from *Trichodesmium*. They grew two strains close to group B, which fixed nitrogen at night, and saw glowing cells of 3 to 10 µm in the water. The small size fraction took up nitrogen-15 gas. From earlier cell counts they calculated that a bloom of these cells could fix 92 µmol N m⁻² d⁻¹, comparable to the average for *Trichodesmium*, but they called the ecological significance uncertain.
 
 **Built on:** *Trichodesmium* had been considered the principal fixer since 1961, a view strengthened by [Capone et al. (1997)](https://doi.org/10.1126/science.276.5316.1221). [Karl et al. (1997)](https://doi.org/10.1038/41474) had measured rates at Station ALOHA that were hard to reconcile with its observed abundance. Zehr's laboratory had developed the gene-based approach over the preceding decade.
 
-**Led to:** One of the unicellular groups turned out to be extraordinary. Known as UCYN-A, it could not be cultured. [Tripp et al. (2010)](https://doi.org/10.1038/nature08786) reconstructed its genome, and found that it cannot produce oxygen and must obtain essential compounds from other organisms. [Thompson et al. (2012)](https://doi.org/10.1126/science.1222700) discovered the reason: it lives with a single-celled alga, trading nitrogen for carbon. [Suzuki et al. (2021)](https://doi.org/10.3389/fpls.2021.749895) later grew the host, *Braarudosphaera bigelowii*, in culture. [Coale et al. (2024)](https://doi.org/10.1126/science.adk1075) have since shown that it is an early-stage organelle. The findings extended the range of marine nitrogen fixation, because UCYN-A occurs in cooler and more coastal waters than *Trichodesmium*. Global maps and models based on a single type of fixer therefore had to be revised. The gene used here, *nifH*, became the standard marker for surveys that have since detected many bacterial fixers that are not cyanobacteria, whose contribution is still uncertain. The study is an example of a budget discrepancy leading to the discovery of organisms. It also shows the value of returning to one well-studied site with new tools.
+**Led to:** Group B is now placed in *Crocosphaera* and its relatives. Group A turned out to be extraordinary. Known as UCYN-A, it long resisted culture. [Tripp et al. (2010)](https://doi.org/10.1038/nature08786) reconstructed its genome, and found that it cannot produce oxygen and must obtain essential compounds from other organisms. [Thompson et al. (2012)](https://doi.org/10.1126/science.1222700) discovered the reason: it lives with a single-celled alga, trading nitrogen for carbon. [Suzuki et al. (2021)](https://doi.org/10.3389/fpls.2021.749895) later grew the host, *Braarudosphaera bigelowii*, in culture. [Coale et al. (2024)](https://doi.org/10.1126/science.adk1075) have since shown that it is an early-stage organelle. The findings extended the range of marine nitrogen fixation, because UCYN-A occurs in cooler and more coastal waters than *Trichodesmium*. Global maps and models based on a single type of fixer therefore had to be revised. The gene used here, *nifH*, became the standard marker for surveys that have since detected many bacterial fixers that are not cyanobacteria, whose contribution is still uncertain. The study is an example of a budget discrepancy leading to the discovery of organisms. It also shows the value of returning to one well-studied site with new tools.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-76"></a>
-
-### 76. Fasham et al. 2001: new production and export
+### 76. Fasham et al. 2001: new production and export {#entry-76}
 
 Fasham MJR, Baliño BM, Bowles MC, Anderson R, Archer D, Bathmann U, Boyd P, Buesseler K, Burkill P, Bychkov A, et al. (2001). A new vision of ocean biogeochemistry after a decade of the Joint Global Ocean Flux Study (JGOFS). *Ambio* Special Report 10, 4–31. [Web page](https://oceanrep.geomar.de/id/eprint/38192)
 
@@ -1248,135 +1096,115 @@ Fasham and a large group of colleagues summarized what had been learned from the
 
 *Summary based on: abstract (not read in full)*
 
-<a id="entry-77"></a>
-
-### 77. Beaugrand et al. 2002: climate and plankton change
+### 77. Beaugrand et al. 2002: climate and plankton change {#entry-77}
 
 Beaugrand G, Reid PC, Ibañez F, Lindley JA, Edwards M (2002). Reorganization of North Atlantic Marine Copepod Biodiversity and Climate. *Science* 296, 1692–1694. [doi:10.1126/science.1071329](https://doi.org/10.1126/science.1071329)
 
-Beaugrand and colleagues documented one of the first ocean-wide biological responses to warming. Using decades of samples from the Continuous Plankton Recorder, a device towed by merchant ships, they grouped calanoid copepods into assemblages with shared distributions, and mapped them through time. In the eastern North Atlantic and European shelf seas, warm-water assemblages had moved northward by more than 10 degrees of latitude. Colder-water assemblages had declined in diversity. The changes were related to rising Northern Hemisphere temperature and to the North Atlantic Oscillation, and were consistent with shifts already observed on land in Europe.
+Beaugrand and colleagues documented one of the first ocean-basin biological responses to warming. They used 176,778 samples from the Continuous Plankton Recorder, a device towed by merchant ships, collected between 1960 and 1999. They grouped calanoid copepods into assemblages with shared distributions, and mapped the number of species in each through time. In the eastern North Atlantic and European shelf seas, warm-water assemblages had moved northward by about 10 degrees of latitude, and colder-water assemblages had lost diversity. West of the mid-Atlantic ridge the trend was the opposite. In the Labrador Sea, arctic species increased. In the east the changes followed rising Northern Hemisphere temperature, helped in the North Sea by the North Atlantic Oscillation. In the west, where the water had cooled, they followed the oscillation. The evidence was correlation, and the authors wrote that warming might have influenced the shifts.
 
-**Built on:** The recorder survey was started by Alister Hardy in 1931 and has been maintained with nearly unchanged methods. Few marine records could support such a study. Earlier analyses, including [Reid et al. (1998)](https://doi.org/10.1038/35290), had reported changes in total phytoplankton, but combining species into assemblages made the signal clearer, and reduced the noise in counts of individual species.
+**Built on:** The recorder survey was started by Alister Hardy in 1931 and has been maintained with methods that have changed little. Few marine records could support such a study. Earlier analyses, including [Reid et al. (1998)](https://doi.org/10.1038/35290), had reported changes in total phytoplankton, but combining species into assemblages with known habitats turned the counts into an indicator of what kind of water the ecosystem resembled.
 
-**Led to:** The size of the shift surprised terrestrial ecologists, since it was much faster than most movements on land. [Poloczanska et al. (2013)](https://doi.org/10.1038/nclimate1958) confirmed in a global synthesis that marine species have generally moved in the direction expected from warming, at rates comparable to or faster than those on land. [Edwards and Richardson (2004)](https://doi.org/10.1038/nature02808) used the same survey to study seasonal timing. [Beaugrand et al. (2003)](https://doi.org/10.1038/nature02164) followed the consequences up the food web to cod, whose larvae depend on the size and season of their copepod prey. The replacement of the large, lipid-rich *Calanus finmarchicus* by smaller relatives also has implications for the carbon carried to depth by overwintering animals. Separating human-caused warming from natural oscillation was difficult with the data available in 2002, and later years have strengthened the case for a long-term trend. The work remains a leading argument for continuing old monitoring programmes, whose value appears only after decades.
+**Led to:** The shift was larger than most that had been reported on land. [Poloczanska et al. (2013)](https://doi.org/10.1038/nclimate1958) confirmed in a global synthesis that marine species have generally moved in the direction expected from warming, at rates comparable to or faster than those on land. [Edwards and Richardson (2004)](https://doi.org/10.1038/nature02808) used the same survey to study seasonal timing. The authors warned that boreal fish such as cod, already weakened by overfishing, could suffer. [Beaugrand et al. (2003)](https://doi.org/10.1038/nature02164) followed that question, since larval cod depend on the size and season of their copepod prey. The replacement of the large, lipid-rich *Calanus finmarchicus* by smaller relatives also has implications for the carbon carried to depth by overwintering animals. Separating human-caused warming from natural oscillation was difficult with the data available in 2002, and later years have strengthened the case for a long-term trend. The work remains a strong argument for continuing old monitoring programmes, whose value may appear only after decades.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-78"></a>
-
-### 78. Rocap et al. 2003: picocyanobacteria
+### 78. Rocap et al. 2003: picocyanobacteria {#entry-78}
 
 Rocap G, Larimer FW, Lamerdin J, Malfatti S, Chain P, Ahlgren NA, Arellano A, Coleman M, Hauser L, Hess WR, et al. (2003). Genome divergence in two Prochlorococcus ecotypes reflects oceanic niche differentiation. *Nature* 424, 1042–1047. [doi:10.1038/nature01947](https://doi.org/10.1038/nature01947)
 
-Rocap and colleagues compared the complete genomes of two strains of *Prochlorococcus* adapted to different light. The strain that grows near the surface has only 1.66 million base pairs and 1,716 genes, which made it the smallest genome then known for an organism that produces oxygen by photosynthesis. The strain adapted to dim light at depth has 2.41 million base pairs and 2,275 genes. They share 1,350 genes. The rest have been kept, lost, duplicated, or acquired from other organisms, and several are clearly connected with where each lives. The high-light strain carries more genes for repairing damage from ultraviolet radiation, for example, and the low-light strain more genes for gathering light.
+Rocap and colleagues compared the complete genomes of two strains of *Prochlorococcus* adapted to different light. The strain that grows near the surface has only 1.66 million base pairs and 1,716 genes, which made it the smallest genome then known for an organism that produces oxygen by photosynthesis. The strain adapted to dim light at depth has 2.41 million base pairs and 2,275 genes. They share 1,352 genes, all but 38 of which also occur in the related *Synechococcus*. The rest have been kept, lost, duplicated, or acquired from other organisms, and several are clearly connected with where each lives. The high-light strain repairs ultraviolet damage and can probably use organic phosphorus, and the low-light strain has more genes for gathering light. Successive deletions removed the use of nitrate from both strains and of nitrite from the surface strain alone, so each uses the form of nitrogen that is common at its depth. Clusters of genes for the cell surface appear to have been exchanged with other bacteria, which the authors linked to pressure from viruses and grazers.
 
 **Built on:** *Prochlorococcus* had been discovered in 1988 ([Chisholm et al. 1988](https://doi.org/10.1038/334340a0)). [Moore et al. (1998)](https://doi.org/10.1038/30965) had shown that strains isolated from the same water sample have different light requirements, although their ribosomal genes are 97 percent similar. Genomes were needed to explain how organisms so alike could behave so differently.
 
 **Led to:** The paper brought the idea of the ecotype into marine microbiology with a genetic explanation. [Johnson et al. (2006)](https://doi.org/10.1126/science.1118052) mapped six ecotypes through the Atlantic, and found that their abundance shifts with temperature, and probably also with light and nutrients. [Coleman et al. (2006)](https://doi.org/10.1126/science.1122050) showed that most of the variation between closely related strains lies in genomic islands, acquired in part through viruses. [Kashtan et al. (2014)](https://doi.org/10.1126/science.1248575) revealed hundreds of subpopulations that may have coexisted for millions of years, adding a molecular chapter to [Hutchinson's (1961)](https://doi.org/10.1086/282171) paradox. The model of [Follows et al. (2007)](https://doi.org/10.1126/science.1138544) reproduced ecotype distributions from traits alone, which linked genomes to biogeography. The small genome raised its own question about the costs of losing genes. [Morris et al. (2012)](https://doi.org/10.1128/mbio.00036-12) proposed that a species can gain by dropping a costly task, such as removing hydrogen peroxide, that its neighbours perform, so even the simplest phototroph has to be understood as a member of a community.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-79"></a>
-
-### 79. Kuypers et al. 2003: stoichiometry and nutrient cycles
+### 79. Kuypers et al. 2003: stoichiometry and nutrient cycles {#entry-79}
 
 Kuypers MMM, Sliekers AO, Lavik G, Schmid M, Jørgensen BB, Kuenen JG, Sinninghe Damsté JS, Strous M, Jetten MSM (2003). Anaerobic ammonium oxidation by anammox bacteria in the Black Sea. *Nature* 422, 608–611. [doi:10.1038/nature01472](https://doi.org/10.1038/nature01472)
 
-Kuypers and colleagues found a second way for the ocean to lose nitrogen. Textbooks held that fixed nitrogen returns to the atmosphere through denitrification alone, carried out by bacteria that respire nitrate. In the Black Sea, the largest oxygen-free basin in the world, the authors showed that bacteria combine ammonium with nitrite to form nitrogen gas, a process known as anammox. Four kinds of evidence agreed: nutrient profiles, ribosomal genes and fluorescent probes, nitrogen-15 experiments, and unusual ladder-shaped lipids found only in these organisms. Ammonium diffusing up from the deep was consumed before it reached oxygenated water.
+Kuypers and colleagues found a second way for the ocean to lose nitrogen. Textbooks held that fixed nitrogen returns to the atmosphere through denitrification alone, carried out by bacteria that respire nitrate. In the Black Sea, the largest oxygen-free basin in the world, the authors showed that bacteria combine ammonium with nitrite to form nitrogen gas, a process known as anammox. Four kinds of evidence agreed: nutrient profiles, ribosomal genes and fluorescent probes, nitrogen-15 experiments, and unusual ladder-shaped lipids found only in these organisms. Ammonium diffusing up from the deep was consumed before it reached oxygenated water. The bacteria were scarce, about 1,900 cells per mL and less than 1 percent of the total, but enough to account for the loss if they worked as fast as those in bioreactors. The authors estimated that nitrate reduction coupled to anammox removes 0.3 Tg of nitrogen a year, more than 40 percent of what sinks into the anoxic water.
 
 **Built on:** Chemists had suspected such a reaction since the 1960s, because ammonium disappears from anoxic water without explanation. [Strous et al. (1999)](https://doi.org/10.1038/22749) identified the bacteria responsible in wastewater treatment, and [Thamdrup and Dalsgaard (2002)](https://doi.org/10.1128/aem.68.3.1312-1318.2002) found the reaction in marine sediments. This was the first time they had been identified and directly linked to nitrogen removal in the environment.
 
 **Led to:** [Kuypers et al. (2005)](https://doi.org/10.1073/pnas.0502088102) found anammox to be the main pathway of nitrogen loss off Namibia, and similar reports followed from Peru and Chile. [Ward et al. (2009)](https://doi.org/10.1038/nature08276) disagreed. Denitrification accounted for 87 to 99 percent of the loss in seven of their eight experiments in the Arabian Sea. [Lam et al. (2009)](https://doi.org/10.1073/pnas.0812444106) showed that anammox off Peru depends on a network of other processes that supply its nitrite and ammonium, including ammonia oxidation of the kind performed by the archaea of [Könneke et al. (2005)](https://doi.org/10.1038/nature03911). The two pathways now appear to vary in time and space with the supply of organic matter. The distinction matters for budgets because anammox does not itself consume organic carbon or release nitrous oxide. With low-oxygen zones expanding ([Diaz and Rosenberg 2008](https://doi.org/10.1126/science.1156401)), estimates of future nitrogen loss, and therefore of the balance with fixation described by [Tyrrell (1999)](https://doi.org/10.1038/22941), depend on getting it right.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-80"></a>
-
-### 80. Venter et al. 2004: marine metagenomics
+### 80. Venter et al. 2004: marine metagenomics {#entry-80}
 
 Venter JC, Remington K, Heidelberg JF, Halpern AL, Rusch D, Eisen JA, Wu D, Paulsen I, Nelson KE, Nelson W, et al. (2004). Environmental Genome Shotgun Sequencing of the Sargasso Sea. *Science* 304, 66–74. [doi:10.1126/science.1093857](https://doi.org/10.1126/science.1093857)
 
-Venter and colleagues applied the methods of the human genome project to a body of water. They filtered microbes from the Sargasso Sea near Bermuda, broke up all of the DNA together, sequenced it at random, and assembled the pieces by computer. The effort produced more than a billion base pairs of nonredundant sequence, from an estimated 1,800 or more genomic species, including 148 previously unknown types of bacteria. It contained over 1.2 million new genes, among them more than 782 new rhodopsin-like light receptors. The amount of new information from one nutrient-poor location was astonishing.
+Venter and colleagues applied the methods of the human genome project to a body of water. They filtered microbes from 170 to 200 L samples of surface water from the Sargasso Sea near Bermuda, broke up all of the DNA together, sequenced it at random, and assembled the pieces by computer. The effort produced more than a billion base pairs of nonredundant sequence, from an estimated 1,800 or more genomic species, including 148 previously unknown types of bacteria. It contained over 1.2 million new genes, among them 782 new rhodopsin-like light receptors, about ten times as many as were known. The authors called it a pilot study, and estimated that about twelve times more sequencing would be needed to capture 95 percent of the diversity in one of their samples. They also noticed a gene for oxidizing ammonia next to archaeal genes, an early sign that marine archaea might nitrify.
 
-**Built on:** Giovannoni and colleagues had taken the first ribosomal survey from the same sea ([Giovannoni et al. 1990](https://doi.org/10.1038/345060a0)), and [Béjà et al. (2000)](https://doi.org/10.1126/science.289.5486.1902) had shown the value of environmental DNA by examining long cloned fragments. Shotgun sequencing removed the need to choose a gene or a fragment in advance.
+**Built on:** Giovannoni and colleagues had taken an early ribosomal survey from the same sea ([Giovannoni et al. 1990](https://doi.org/10.1038/345060a0)), and [Béjà et al. (2000)](https://doi.org/10.1126/science.289.5486.1902) had shown the value of environmental DNA by examining long cloned fragments. Shotgun sequencing removed the need to choose a gene or a fragment in advance.
 
-**Led to:** The study established metagenomics as a central method in oceanography and well beyond it. [Rusch et al. (2007)](https://doi.org/10.1371/journal.pbio.0050077) extended the sampling from the North Atlantic to the eastern Pacific, and also improved the analysis. [Sogin et al. (2006)](https://doi.org/10.1073/pnas.0605127103) used a different sequencing strategy to describe a "rare biosphere" of very many low-abundance types. Tara Oceans ([Sunagawa et al. 2015](https://doi.org/10.1126/science.1261359)) then produced a global gene catalogue with more than 40 million sequences. The Sargasso data were also a warning. Some of the abundant sequences were later thought to be contaminants, not true residents, and assembling closely related strains proved very difficult. Those problems stimulated the development of better assembly methods and of single-cell genomics. Biologically, the main challenge has shifted from finding genes to discovering what they do, since a large share still has no known function. Ship time and sequencing are no longer the limiting steps, and interpretation is.
+**Led to:** The study helped to establish metagenomics as a central method in oceanography and well beyond it. [Rusch et al. (2007)](https://doi.org/10.1371/journal.pbio.0050077) extended the sampling from the North Atlantic to the eastern Pacific, and also improved the analysis. [Sogin et al. (2006)](https://doi.org/10.1073/pnas.0605127103) used a different sequencing strategy to describe a "rare biosphere" of very many low-abundance types. Tara Oceans ([Sunagawa et al. 2015](https://doi.org/10.1126/science.1261359)) then produced a global gene catalogue with more than 40 million sequences. The hint about archaea was confirmed when [Könneke et al. (2005)](https://doi.org/10.1038/nature03911) grew one that lives on ammonia. The Sargasso data were also a warning. One sample was dominated by *Burkholderia* and *Shewanella*, which are not typical of the open ocean. The authors argued that they were real, perhaps living on particles, but others later suspected contamination. SAR11 was abundant yet assembled poorly, because its strains differ so much. Such problems encouraged better assembly methods and single-cell genomics. The main challenge has since moved from finding genes to discovering what they do, since a large share still has no known function.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-81"></a>
-
-### 81. Edwards and Richardson 2004: climate and plankton change
+### 81. Edwards and Richardson 2004: climate and plankton change {#entry-81}
 
 Edwards M, Richardson AJ (2004). Impact of climate change on marine pelagic phenology and trophic mismatch. *Nature* 430, 881–884. [doi:10.1038/nature02808](https://doi.org/10.1038/nature02808)
 
-Edwards and Richardson examined whether warming changes the seasonal timing of plankton, and whether all parts of the community change together. They analysed 66 plankton taxa collected by the Continuous Plankton Recorder in the North Sea from 1958 to 2002. Many groups reached their seasonal peak earlier as temperature rose, but by different amounts. Organisms that peak in summer, such as dinoflagellates and many temporary members of the plankton, had advanced considerably. Diatoms, whose spring bloom is influenced more by light and day length, had on average moved little. The seasonal relationships between producers, grazers, and predators were therefore changing.
+Edwards and Richardson examined whether warming changes the seasonal timing of plankton, and whether all parts of the community change together. They analysed 66 plankton taxa collected by the Continuous Plankton Recorder in the central North Sea from 1958 to 2002, a period in which the surface warmed by 0.9 °C. Many groups reached their seasonal peak earlier, but by different amounts. In summer, larvae of bottom animals and other temporary members of the plankton had advanced by 27 days, dinoflagellates by 23, and copepods by only 10. The spring diatom bloom had on average not moved at all, although individual species shifted both ways. The authors attributed its stability to control by day length instead of temperature. The seasonal relationships between producers, grazers, and predators were therefore changing.
 
 **Built on:** The study used the same long record as [Beaugrand et al. (2002)](https://doi.org/10.1126/science.1071329), and turned from geography to timing. It tested in whole communities the condition that [Cushing (1990)](https://doi.org/10.1016/s0065-2881%2808%2960202-3) had described for larval fish, namely that survival depends on overlap with prey. Phenology was already an established indicator of climate change on land.
 
 **Led to:** The paper made phenology a standard topic in biological oceanography. Satellite data were soon used to follow the timing of blooms worldwide, although a record of a few decades is short for detecting trends, as [Henson et al. (2010)](https://doi.org/10.5194/bg-7-621-2010) argued for chlorophyll in general. [Poloczanska et al. (2013)](https://doi.org/10.1038/nclimate1958) brought together 1,735 observed marine responses and found that more than 80 percent were in the direction expected from climate change. Evidence that mismatch actually reduces fish populations is less complete, because food quantity, predators, and fishing all vary at once. [Beaugrand et al. (2003)](https://doi.org/10.1038/nature02164) provides one of the better-supported examples. Current models attempt to predict which species can adjust their spawning and which cannot. The contrast between organisms controlled by light and those controlled by temperature, first drawn clearly here, is still the basis for predicting where food webs are most likely to come apart.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-82"></a>
-
-### 82. Falkowski et al. 2004: phytoplankton evolution
+### 82. Falkowski et al. 2004: phytoplankton evolution {#entry-82}
 
 Falkowski PG, Katz ME, Knoll AH, Quigg A, Raven JA, Schofield O, Taylor FJR (2004). The Evolution of Modern Eukaryotic Phytoplankton. *Science* 305, 354–360. [doi:10.1126/science.1095964](https://doi.org/10.1126/science.1095964)
 
-Falkowski and six co-authors explained how the three groups that dominate today's eukaryotic phytoplankton came to power. Photosynthetic eukaryotes have existed for more than 1.5 billion years, but diatoms, dinoflagellates, and coccolithophores rose to prominence only in the Mesozoic, between 251 and 65 million years ago. All three obtained their plastids from an ancestral red alga by secondary symbiosis. The authors examined geological, geochemical, and biological reasons for their success, including sea level, the oxidation state of the ocean, the trace metals available, and the armour that these groups possess. Although cyanobacteria outnumber them, these eukaryotes are responsible for most of the organic matter that reaches higher trophic levels and the deep sea.
+Falkowski and six co-authors reviewed how the three groups that dominate today's eukaryotic phytoplankton came to power. Diatoms, dinoflagellates, and coccolithophores entered or spread through the fossil record only from the Triassic onward, long after green algae had been prominent. All three belong to lineages whose plastids came from a red alga by secondary symbiosis. The authors proposed several reasons for their success. Red plastids keep more of their own genes, and so may be easier to transfer to a new host. The red lineage needs less iron, zinc, and copper, and more manganese, cobalt, and cadmium, which may have suited an oxygenated ocean. Among the three, calm Mesozoic seas would favour dinoflagellates and coccolithophores. Stronger winds and mixing after ice caps formed about 33 million years ago would favour diatoms, which can store nutrients. The spread of grasses, which speed the weathering of silica, may also have helped diatoms. Most of these are hypotheses, supported by matching patterns in time.
 
-**Built on:** The synthesis united fossil records, molecular phylogeny, and physiological research that seldom appear together. It included experiments showing that the red and green algal lineages have different trace metal contents, and drew on the export role of diatoms described by [Smetacek (1985)](https://doi.org/10.1007/bf00392493).
+**Built on:** The synthesis united fossil records, molecular phylogeny, and physiological research that seldom appear together. It included measurements of trace metals in 29 species, and used Margalef's proposal that turbulence and nutrient supply decide which group wins. The importance of diatoms to export, which [Smetacek (1985)](https://doi.org/10.1007/bf00392493) had emphasized, helps to explain why the change mattered for the carbon cycle.
 
-**Led to:** The paper helped to establish the evolutionary ecology of phytoplankton as a subject. In the same year [Armbrust et al. (2004)](https://doi.org/10.1126/science.1101156) published the first diatom genome, revealing a mixture of genes from several sources and an unexpected urea cycle. These results gave functional groups in ecosystem models an evolutionary justification, and helped to explain why groups differ in nutrient demand and stoichiometry ([Redfield 1958](https://ftp.soest.hawaii.edu/dkarl/misc/Oxford/article%20PDFs/I%20-%20Microbial%20ecology%20at%20sea/1958AmerSci46-205-221-Redfield.pdf)). The connection between diatom expansion and falling atmospheric carbon dioxide during the Cenozoic is still being refined, as is the role of grazers in the spread of shells and spines. The account begins with an engulfed alga, and the process is not over. [Coale et al. (2024)](https://doi.org/10.1126/science.adk1075) have described an alga in which a cyanobacterium has recently become a nitrogen-fixing organelle. A broader implication is that communities which seem permanent are the product of particular ocean conditions, and could be replaced again.
+**Led to:** The paper helped to establish the evolutionary ecology of phytoplankton as a subject. In the same year [Armbrust et al. (2004)](https://doi.org/10.1126/science.1101156) published the first diatom genome, revealing a mixture of genes from several sources and an unexpected urea cycle. These results gave functional groups in ecosystem models an evolutionary justification, and helped to explain why groups differ in nutrient demand and stoichiometry ([Redfield 1958](https://ftp.soest.hawaii.edu/dkarl/misc/Oxford/article%20PDFs/I%20-%20Microbial%20ecology%20at%20sea/1958AmerSci46-205-221-Redfield.pdf)). The authors linked the rise of these groups to greater burial of organic carbon and a gradual fall in carbon dioxide. That connection is still being refined, as is the role of grazers in the spread of shells and spines. The account begins with an engulfed cyanobacterium, and the process may not be over. [Coale et al. (2024)](https://doi.org/10.1126/science.adk1075) have described an alga in which a cyanobacterium has become a nitrogen-fixing organelle. A broader implication is that communities which seem permanent are the product of particular ocean conditions, and could be replaced again.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-83"></a>
-
-### 83. Moore et al. 2004: ecosystem modelling
+### 83. Moore et al. 2004: ecosystem modelling {#entry-83}
 
 Moore JK, Doney SC, Lindsay K (2004). Upper ocean ecosystem dynamics and iron cycling in a global three‐dimensional model. *Global Biogeochemical Cycles* 18, GB4028. [doi:10.1029/2004gb002220](https://doi.org/10.1029/2004gb002220)
 
-Moore, Doney, and Lindsay placed a marine ecosystem with several kinds of phytoplankton inside a global model of ocean circulation. The groups included diatoms, small phytoplankton, and nitrogen fixers, and growth could be limited by nitrogen, phosphorus, silicon, or iron. Iron had its own cycle, with sources and removal. The model could therefore ask which nutrient limits growth in each region, and what follows from it. Nitrogen fixers performed only about 0.5 percent of primary production directly, but the nitrogen they supplied supported about 10 percent of production and 8 percent of the carbon export. Dissolved iron remained in the upper ocean for a few years to a decade.
+Moore, Doney, and Lindsay placed a marine ecosystem with several kinds of phytoplankton inside a global model of ocean circulation. The groups were diatoms, small phytoplankton, and nitrogen fixers, with coccolithophores represented as a varying share of the small cells. Growth could be limited by nitrogen, phosphorus, silicon, iron, or light. Iron had its own cycle, supplied by dust and by shallow sediments, and removed on sinking particles. With iron included, the model reproduced the regions where nitrate remains unused at the surface, although the one in the equatorial Pacific was too large. Iron limited diatoms over about a quarter of the ocean in summer. Diatoms made about a third of primary production and nearly half of the sinking carbon. Nitrogen fixers performed only about 0.5 percent of primary production directly, but the nitrogen they supplied supported about 10 percent of production and 8 percent of the carbon export. In any year most of the iron taken up came from below, yet iron stayed in the upper ocean for only a few years to a decade, so the supply depended on continued dust. The authors noted that the model underestimated nitrogen fixation, and that it assumed all dissolved iron could be used.
 
-**Built on:** [Moore et al. (2002)](https://doi.org/10.1016/s0967-0645%2801%2900108-4) had developed the ecosystem model for the global surface ocean. The structure extends that of [Fasham et al. (1990)](https://doi.org/10.1357/002224090784984678), and the flexible cell composition follows [Geider et al. (1998)](https://doi.org/10.4319/lo.1998.43.4.0679). The explicit iron cycle would have made little sense before [Martin and Fitzwater (1988)](https://doi.org/10.1038/331341a0).
+**Built on:** [Moore et al. (2002)](https://doi.org/10.1016/s0967-0645%2801%2900108-4) had developed the ecosystem model for the surface layer of the global ocean. The general approach descends from [Fasham et al. (1990)](https://doi.org/10.1357/002224090784984678), and the variable chlorophyll content of cells follows [Geider et al. (1998)](https://doi.org/10.4319/lo.1998.43.4.0679). The explicit iron cycle reflects the case made by [Martin and Fitzwater (1988)](https://doi.org/10.1038/331341a0) and by the iron addition experiments that followed.
 
-**Led to:** The model became part of a widely used Earth system model, and helped to establish the functional group as the standard unit in projections of marine production. Its maps of limitation can be compared with the experiments summarized by [Moore et al. (2013)](https://doi.org/10.1038/ngeo1765) and with [Browning and Moore (2023)](https://doi.org/10.1038/s41467-023-40774-0). The indirect effect of nitrogen fixers gave a global setting for the field estimates of [Capone et al. (1997)](https://doi.org/10.1126/science.276.5316.1221) and [Karl et al. (1997)](https://doi.org/10.1038/41474). [Kwiatkowski et al. (2020)](https://doi.org/10.5194/bg-17-3439-2020) show both the success and the limits of the approach. Most models now contain such groups, yet they disagree about whether production will fall. [Follows et al. (2007)](https://doi.org/10.1126/science.1138544) responded to the difficulty of choosing groups in advance by letting them emerge from a larger set of possible types. The two approaches still exist side by side, one designed for long climate simulations and the other for exploring how communities assemble.
+**Led to:** The model became part of a widely used Earth system model, and it helped to establish the functional group as a common unit in projections of marine production. Its maps of limitation can be compared with the experiments summarized by [Moore et al. (2013)](https://doi.org/10.1038/ngeo1765) and with [Browning and Moore (2023)](https://doi.org/10.1038/s41467-023-40774-0). The indirect effect of nitrogen fixers gave a global setting for the field estimates of [Capone et al. (1997)](https://doi.org/10.1126/science.276.5316.1221) and [Karl et al. (1997)](https://doi.org/10.1038/41474). [Kwiatkowski et al. (2020)](https://doi.org/10.5194/bg-17-3439-2020) show both the success and the limits of the approach. Many models now contain such groups, yet they disagree about how much production will change, and in some regions about the direction. [Follows et al. (2007)](https://doi.org/10.1126/science.1138544) took a different route, letting groups emerge from a larger set of possible types instead of choosing them in advance. The two approaches still exist side by side, one used mostly for long climate simulations and the other for exploring how communities assemble.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-84"></a>
-
-### 84. Orr et al. 2005: ocean acidification
+### 84. Orr et al. 2005: ocean acidification {#entry-84}
 
 Orr JC, Fabry VJ, Aumont O, Bopp L, Doney SC, Feely RA, Gnanadesikan A, Gruber N, Ishida A, Joos F, et al. (2005). Anthropogenic ocean acidification over the twenty-first century and its impact on calcifying organisms. *Nature* 437, 681–686. [doi:10.1038/nature04095](https://doi.org/10.1038/nature04095)
 
-Orr and 26 co-authors showed that ocean acidification would affect marine life within decades. They used 13 models of the ocean carbon cycle to calculate how the saturation of calcium carbonate would change under a business-as-usual emissions scenario. Surface water in the Southern Ocean would start to become undersaturated in aragonite, the more soluble form of the mineral, by about 2050. By 2100 the condition could cover the whole Southern Ocean and extend into the subarctic Pacific. In an experiment aboard ship, live pteropods, swimming snails with aragonite shells, were exposed for two days to the predicted conditions, and their shells dissolved noticeably. Earlier work had suggested that such problems were centuries away.
+Orr and 26 co-authors showed that ocean acidification would affect marine life within decades. They used 13 models of the ocean carbon cycle to calculate how the saturation of calcium carbonate would change under a business-as-usual emissions scenario. Surface water in the Southern Ocean would start to become undersaturated in aragonite, the more soluble form of the mineral, by about 2050, first in winter. By 2100 the condition could cover the whole Southern Ocean and extend into the subarctic Pacific. Warming offset less than a tenth of the effect, so the outcome depended almost entirely on emissions. Under a scenario that stabilized carbon dioxide, the Southern Ocean surface stayed just above the threshold in 2100. In an experiment aboard ship, 14 live pteropods, swimming snails with aragonite shells, were exposed for two days to the predicted conditions. All survived, but every shell dissolved along its growing edge. Earlier work had suggested that such problems were centuries away.
 
 **Built on:** The chemistry was well understood, and global surveys had recently measured how much human carbon the ocean has absorbed. [Riebesell et al. (2000)](https://doi.org/10.1038/35030078) and coral researchers had shown biological effects. What had been lacking was a map with dates, and an ecologically important group in the area affected first.
 
 **Led to:** The study moved acidification from a specialist concern to an international policy issue. [Hoegh-Guldberg et al. (2007)](https://doi.org/10.1126/science.1152509) brought together warming and acidification for coral reefs two years later. [Feely et al. (2008)](https://doi.org/10.1126/science.1155676) found corrosive water upwelling onto the shelf of western North America, and [Bednaršek et al. (2012)](https://doi.org/10.1038/ngeo1635) found live pteropods with severely dissolved shells in the Southern Ocean. [Kwiatkowski et al. (2020)](https://doi.org/10.5194/bg-17-3439-2020) repeated the exercise with a new generation of models. They project continuing surface acidification that varies little between models, since it follows closely from atmospheric carbon dioxide. Biological outcomes are much less certain. Many animals can build and repair shells at some energetic cost, and evolution may help. Winter conditions, subsurface water, and interactions with warming and oxygen loss have proved more important than the annual surface average that was used here. The basic timetable for polar waters has nonetheless been confirmed or brought forward.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-85"></a>
-
-### 85. Könneke et al. 2005: stoichiometry and nutrient cycles
+### 85. Könneke et al. 2005: stoichiometry and nutrient cycles {#entry-85}
 
 Könneke M, Bernhard AE, de la Torre JR, Walker CB, Waterbury JB, Stahl DA (2005). Isolation of an autotrophic ammonia-oxidizing marine archaeon. *Nature* 437, 543–546. [doi:10.1038/nature03911](https://doi.org/10.1038/nature03911)
 
-Könneke and colleagues isolated the first archaeon known to oxidize ammonia. Marine Crenarchaeota had been recognized only from their genes, and were estimated at 10²⁸ cells in the world ocean, yet no one knew how they lived. The strain came from a tank in a tropical marine aquarium in Seattle. It grows by oxidizing ammonia to nitrite with oxygen, and uses the energy to fix carbon dioxide. This was the first demonstration of nitrification in the archaea, a process believed to be restricted to a few groups of bacteria. Its close relationship to sequences from the open ocean implied that its wild relatives do the same.
+Könneke and colleagues isolated the first archaeon known to oxidize ammonia. Marine Crenarchaeota had been recognized only from their genes, and were estimated at 10²⁸ cells in the world ocean, yet no one knew how they lived. The strain came from a tank in a tropical marine aquarium in Seattle. It grows by oxidizing ammonia to nitrite with oxygen, and uses the energy to fix carbon dioxide. It divided about once a day at best, and even small additions of organic compounds seemed to inhibit it. This was the first demonstration of nitrification in the archaea, a process believed to be restricted to a few groups of bacteria. Its close relationship to sequences from the open ocean implied that its wild relatives do the same.
 
 **Built on:** The puzzle had been created by [DeLong (1992)](https://doi.org/10.1073/pnas.89.12.5685) and by [Fuhrman et al. (1992)](https://doi.org/10.1038/356148a0), and enlarged by [Karner et al. (2001)](https://doi.org/10.1038/35054051), who found these archaea to be abundant in the deep Pacific. Isotopic studies of their lipids had suggested that they fix inorganic carbon. Fragments of environmental DNA had revealed genes similar to those for ammonia oxidation.
 
 **Led to:** The isolate, named *Nitrosopumilus maritimus*, made physiological experiments possible. [Martens-Habbena et al. (2009)](https://doi.org/10.1038/nature08465) found that it takes up ammonium at concentrations far below those needed by cultured bacteria, with a half-saturation constant of 133 nmol L⁻¹. This explains its dominance in dilute seawater, much as had been explained for oceanic phytoplankton by [Eppley et al. (1969)](https://doi.org/10.4319/lo.1969.14.6.0912). [Wuchter et al. (2006)](https://doi.org/10.1073/pnas.0600756103) found archaeal genes for ammonia oxidation to be 10 to 1,000 times as abundant as bacterial ones in the upper 1,000 m of the Atlantic, and archaea are now regarded as the main ammonia oxidizers in the ocean. The consequences extend to several topics on this list. Nitrification in the sunlit layer complicates the definition of new production ([Dugdale and Goering 1967](https://doi.org/10.4319/lo.1967.12.2.0196); [Eppley and Peterson 1979](https://doi.org/10.1038/282677a0)), the nitrite produced feeds anammox ([Kuypers et al. 2003](https://doi.org/10.1038/nature01472)), and the organisms produce nitrous oxide ([Santoro et al. 2011](https://doi.org/10.1126/science.1208239)). Carbon fixation by nitrifiers also supplies some new organic matter in the dark ocean. The work is a strong argument for the patience that cultivation demands, since one isolate settled what a decade of sequences could not.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-86"></a>
-
-### 86. Le Quéré et al. 2005: ecosystem modelling
+### 86. Le Quéré et al. 2005: ecosystem modelling {#entry-86}
 
 Le Quéré C, Harrison SP, Prentice IC, Buitenhuis ET, Aumont O, Bopp L, Claustre H, Cotrim Da Cunha L, Geider R, Giraud X, et al. (2005). Ecosystem dynamics based on plankton functional types for global ocean biogeochemistry models. *Global Change Biology* 11, 2016–2040. [doi:10.1111/j.1365-2486.2005.1004.x](https://doi.org/10.1111/j.1365-2486.2005.1004.x)
 
@@ -1388,37 +1216,31 @@ Le Quéré and colleagues asked which kinds of plankton a global model must cont
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-87"></a>
-
-### 87. Behrenfeld et al. 2006: climate and plankton change
+### 87. Behrenfeld et al. 2006: climate and plankton change {#entry-87}
 
 Behrenfeld MJ, O’Malley RT, Siegel DA, McClain CR, Sarmiento JL, Feldman GC, Milligan AJ, Falkowski PG, Letelier RM, Boss ES (2006). Climate-driven trends in contemporary ocean productivity. *Nature* 444, 752–755. [doi:10.1038/nature05317](https://doi.org/10.1038/nature05317)
 
-Behrenfeld and colleagues used the first decade of continuous satellite data to connect ocean production to climate. After a sharp rise of 1.93 Pg C per year, associated with the end of the 1997 to 1998 El Niño, global net primary production fell by an average of 0.19 Pg C per year. The changes occurred mainly in the permanently stratified ocean at low latitudes, and followed an index of climate variability closely. When the surface warmed and stratification strengthened, production fell. The authors reasoned that a stronger density barrier reduces the supply of nutrients from below, and suggested that recent warm years offer a preview of a warmer future.
+Behrenfeld and colleagues used the first decade of continuous satellite data to connect ocean production to climate. After a sharp rise of 1.93 Pg C per year, associated with the end of the 1997 to 1998 El Niño, global net primary production fell by an average of 0.19 Pg C per year. The changes occurred mainly in the permanently stratified ocean, the 74 percent of ice-free waters with a mean surface temperature above 15 °C. An index of climate variability explained 77 percent of the variance in production there, and stratification 73 percent. When the surface warmed and stratification strengthened, production fell. The increase that models predicted at high latitudes did not appear. The authors reasoned that a stronger density barrier reduces the supply of nutrients from below, and suggested that recent warm years offer a preview of a warmer future.
 
 **Built on:** The record came from the SeaWiFS sensor, with chlorophyll derived from the algorithms of [O'Reilly et al. (1998)](https://doi.org/10.1029/98jc02160), and production from the model of [Behrenfeld and Falkowski (1997)](https://doi.org/10.4319/lo.1997.42.1.0001). [Field et al. (1998)](https://doi.org/10.1126/science.281.5374.237) had given the global total, and this paper described how it varies.
 
 **Led to:** The relationship between warming, stratification, and production became the standard expectation for climate change. [Boyce et al. (2010)](https://doi.org/10.1038/nature09268) went much further, and used ship records of water clarity since 1899 to report a decline in phytoplankton of about 1 percent of the global median per year. That claim was contested immediately, because the combination of different measurement types may introduce a false trend. [Henson et al. (2010)](https://doi.org/10.5194/bg-7-621-2010) argued that about 40 years of observations would be needed to distinguish climate change from natural oscillations, so a single decade reveals variability and not a trend. Earth system models compared by [Kwiatkowski et al. (2020)](https://doi.org/10.5194/bg-17-3439-2020) project a modest global decrease in production, but with wide disagreement among models. Part of the observed change in chlorophyll is also physiological, since cells in brighter, shallower layers contain less pigment. Whether the ocean is becoming less productive is therefore still not known with confidence.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-88"></a>
-
-### 88. Follows et al. 2007: ecosystem modelling
+### 88. Follows et al. 2007: ecosystem modelling {#entry-88}
 
 Follows MJ, Dutkiewicz S, Grant S, Chisholm SW (2007). Emergent Biogeography of Microbial Communities in a Model Ocean. *Science* 315, 1843–1846. [doi:10.1126/science.1138544](https://doi.org/10.1126/science.1138544)
 
-Follows, Dutkiewicz, Grant, and Chisholm allowed a model ocean to choose its own phytoplankton. Instead of prescribing a few functional types, they started a global simulation with many, and drew the physiological traits of each at random from ranges observed in the laboratory and field. Competition for light and nutrients then determined which survived, and where. The resulting communities resembled the real ocean. Some of the successful types matched *Prochlorococcus*, and their distribution and physiology agreed with observations along with those of its known ecotypes. The authors presented this as a flexible way to explore links between ecosystems, biogeochemistry, and climate.
+Follows, Dutkiewicz, Grant, and Chisholm allowed a model ocean to choose its own phytoplankton. Instead of prescribing a few functional types, they started a global simulation with 78, and drew the light, temperature, and nutrient requirements of each at random from ranges guided by laboratory and field studies. They ran it ten times with different random draws. In every run, about 20 types came to account for almost all of the biomass, and the large-scale pattern of communities was similar. Large cells dominated the subpolar regions, and small ones the subtropics. Global production averaged 44 Pg C per year. The authors tested the result against counts of *Prochlorococcus* ecotypes along a transect of the Atlantic. The surviving model types resembled the real ones in habitat, in rank abundance, and in their preferred light and temperature, which had not been imposed. The match was not complete. The model did not show the widespread low numbers of the deep-living types, perhaps because competition in models excludes losers too thoroughly.
 
-**Built on:** Models descended from [Fasham et al. (1990)](https://doi.org/10.1357/002224090784984678) had become more complex, and required ever more poorly known parameters. The new approach made that uncertainty useful. It drew on [Hutchinson's (1961)](https://doi.org/10.1086/282171) question, on trait measurements like those of [Eppley et al. (1969)](https://doi.org/10.4319/lo.1969.14.6.0912), and on the ecotype research that produced the genomes of [Rocap et al. (2003)](https://doi.org/10.1038/nature01947).
+**Built on:** Models descended from [Fasham et al. (1990)](https://doi.org/10.1357/002224090784984678) had become more complex, and required ever more poorly known parameters. The new approach made use of that uncertainty. It bears on [Hutchinson's (1961)](https://doi.org/10.1086/282171) question of how many species can coexist, uses the kind of trait measurement made by [Eppley et al. (1969)](https://doi.org/10.4319/lo.1969.14.6.0912), and depends on the ecotype research that produced the genomes of [Rocap et al. (2003)](https://doi.org/10.1038/nature01947).
 
-**Led to:** The approach, often called the Darwin model after the project that developed it, became a major branch of ecosystem modelling. [Dutkiewicz et al. (2020)](https://doi.org/10.5194/bg-17-609-2020) used a version with hundreds of types to separate the controls on phytoplankton diversity according to size, function, and temperature preference. It has been combined with optics, grazing, mixotrophy, and climate change scenarios, and has helped to explain where nitrogen fixers live. It also made empirical trait data, such as those of [Litchman et al. (2007)](https://doi.org/10.1111/j.1461-0248.2007.01117.x), directly useful to global modellers. The limitations are instructive. Selection acts only on the types supplied at the start, so real evolution is absent, and the outcome depends on the trade-offs assumed. Many of those trade-offs are not well measured. Adding adaptation and connecting traits to genes from surveys such as Tara Oceans ([Sunagawa et al. 2015](https://doi.org/10.1126/science.1261359)) are the obvious next steps.
+**Led to:** The approach, often called the Darwin model after the project that developed it, became a major branch of ecosystem modelling. [Dutkiewicz et al. (2020)](https://doi.org/10.5194/bg-17-609-2020) used a version with hundreds of types to separate the controls on phytoplankton diversity according to size, function, and temperature preference. It has been combined with optics, grazing, mixotrophy, and climate change scenarios, and has helped to explain where nitrogen fixers live. It also made empirical trait data, such as those of [Litchman et al. (2007)](https://doi.org/10.1111/j.1461-0248.2007.01117.x), directly useful to global modellers. The limitations are instructive. Selection acts only on the types supplied at the start, so new traits do not evolve, and the outcome depends on the trade-offs assumed. Many of those trade-offs are not well measured. Adding adaptation and connecting traits to genes from surveys such as Tara Oceans ([Sunagawa et al. 2015](https://doi.org/10.1126/science.1261359)) are natural next steps.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-89"></a>
-
-### 89. Boyd et al. 2007: iron limitation
+### 89. Boyd et al. 2007: iron limitation {#entry-89}
 
 Boyd PW, Jickells T, Law CS, Blain S, Boyle EA, Buesseler KO, Coale KH, Cullen JJ, de Baar HJW, Follows M, et al. (2007). Mesoscale Iron Enrichment Experiments 1993-2005: Synthesis and Future Directions. *Science* 315, 612–617. [doi:10.1126/science.1131669](https://doi.org/10.1126/science.1131669)
 
@@ -1430,9 +1252,7 @@ Boyd and 22 colleagues reviewed what twelve iron enrichment experiments had show
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-90"></a>
-
-### 90. Olson and Sosik 2007: plankton imaging
+### 90. Olson and Sosik 2007: plankton imaging {#entry-90}
 
 Olson RJ, Sosik HM (2007). A submersible imaging‐in‐flow instrument to analyze nano‐ and microplankton: Imaging FlowCytobot. *Limnology and Oceanography: Methods* 5, 195–203. [doi:10.4319/lom.2007.5.195](https://doi.org/10.4319/lom.2007.5.195)
 
@@ -1444,9 +1264,7 @@ Olson and Sosik built an instrument that takes a photograph of each phytoplankto
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-91"></a>
-
-### 91. Ducklow et al. 2007: long-term ecological research
+### 91. Ducklow et al. 2007: long-term ecological research {#entry-91}
 
 Ducklow HW, Baker K, Martinson DG, Quetin LB, Ross RM, Smith RC, Stammerjohn SE, Vernet M, Fraser W (2007). Marine pelagic ecosystems: the West Antarctic Peninsula. *Philosophical Transactions of the Royal Society B: Biological Sciences* 362, 67–94. [doi:10.1098/rstb.2006.1955](https://doi.org/10.1098/rstb.2006.1955)
 
@@ -1458,23 +1276,19 @@ Ducklow and colleagues brought together what was known about one of the fastest-
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-92"></a>
-
-### 92. Diaz and Rosenberg 2008: eutrophication and oxygen
+### 92. Diaz and Rosenberg 2008: eutrophication and oxygen {#entry-92}
 
 Diaz RJ, Rosenberg R (2008). Spreading Dead Zones and Consequences for Marine Ecosystems. *Science* 321, 926–929. [doi:10.1126/science.1156401](https://doi.org/10.1126/science.1156401)
 
-Diaz and Rosenberg drew attention to a worldwide loss of oxygen in coastal waters. They compiled reports of "dead zones", where oxygen is too low for most animals, and found them in more than 400 systems with a combined area above 245,000 km². The number had increased exponentially since the 1960s. The cause was usually the same. Fertilizer carried by rivers, together with nitrogen from burning fossil fuels, stimulates algal growth. When the additional organic matter sinks, bacteria consume it and use up the oxygen in stratified bottom water. Bottom animals die or leave, and energy that would have fed fish is diverted to microbes.
+Diaz and Rosenberg drew attention to a worldwide loss of oxygen in coastal waters. They compiled reports of "dead zones", where oxygen is too low for most bottom animals, and found them in more than 400 systems. The combined area was above 245,000 km², although only about a third of the systems had an estimate of area. The number had roughly doubled every decade since the 1960s. The usual cause was nutrient enrichment. Fertilizer carried by rivers, together with nitrogen from burning fossil fuels, stimulates algal growth. When the additional organic matter sinks, bacteria consume it and use up the oxygen in stratified bottom water. About half of the systems lose oxygen every summer, and others occasionally or permanently. Bottom animals die or leave, and energy that would have fed fish is diverted to microbes. Only 4 percent of the systems showed signs of improvement. The authors warned that recovery follows a different path from decline, and can take years.
 
-**Built on:** The chain of cause and effect starts with nutrient enrichment, for which [Ryther and Dunstan (1971)](https://doi.org/10.1126/science.171.3975.1008) had identified nitrogen as the critical element in coastal waters. The authors had earlier described how seabed communities change along gradients of oxygen, and drew on decades of case studies from the Baltic, the Gulf of Mexico, and elsewhere.
+**Built on:** The chain of cause and effect starts with nutrient enrichment, for which [Ryther and Dunstan (1971)](https://doi.org/10.1126/science.171.3975.1008) had identified nitrogen as the critical element in coastal waters. Rosenberg had earlier helped to describe how seabed communities change along gradients of organic enrichment, and the authors drew on decades of case studies from the Baltic, the Black Sea, the Gulf of Mexico, Chesapeake Bay, and elsewhere.
 
-**Led to:** The count of 400 systems became one of the most widely quoted statistics in marine policy, and the paper has more than 8,800 citations in Google Scholar and 5,900 in Crossref. Attention expanded from the coast to the open ocean in the same year, when [Stramma et al. (2008)](https://doi.org/10.1126/science.1153847) reported that tropical low-oxygen zones had been growing for 50 years. [Schmidtko et al. (2017)](https://doi.org/10.1038/nature21399) estimated that the whole ocean has lost more than 2 percent of its oxygen since 1960. [Breitburg et al. (2018)](https://doi.org/10.1126/science.aam7240) treated coastal and oceanic losses together, as consequences of nutrients and warming. Warming makes the coastal problem harder, because warm water holds less oxygen and is more strongly stratified, so nutrient reductions must be larger to achieve the same result. A few systems have recovered after inputs were cut, which demonstrates that the process can be reversed. Low oxygen also accelerates the nitrogen losses described by [Kuypers et al. (2003)](https://doi.org/10.1038/nature01472).
+**Led to:** The count of 400 systems became one of the most widely quoted statistics in marine policy, and the paper has more than 8,800 citations in Google Scholar and 5,900 in Crossref. Attention expanded from the coast to the open ocean in the same year, when [Stramma et al. (2008)](https://doi.org/10.1126/science.1153847) reported that tropical low-oxygen zones had been growing for 50 years. [Schmidtko et al. (2017)](https://doi.org/10.1038/nature21399) estimated that the whole ocean has lost more than 2 percent of its oxygen since 1960. [Breitburg et al. (2018)](https://doi.org/10.1126/science.aam7240) treated coastal and oceanic losses together, as consequences of nutrients and warming. Warming makes the coastal problem harder, because warm water holds less oxygen and is more strongly stratified, so nutrient reductions may have to be larger to achieve the same result. A few systems, including the Thames and Mersey estuaries, have recovered after inputs were managed, which demonstrates that the process can be reversed. Low oxygen can also promote the nitrogen losses described by [Kuypers et al. (2003)](https://doi.org/10.1038/nature01472).
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-93"></a>
-
-### 93. Duce et al. 2008: human impacts on the nitrogen cycle
+### 93. Duce et al. 2008: human impacts on the nitrogen cycle {#entry-93}
 
 Duce RA, LaRoche J, Altieri K, Arrigo KR, Baker AR, Capone DG, Cornell S, Dentener F, Galloway J, Ganeshram RS, et al. (2008). Impacts of Atmospheric Anthropogenic Nitrogen on the Open Ocean. *Science* 320, 893–897. [doi:10.1126/science.1150369](https://doi.org/10.1126/science.1150369)
 
@@ -1486,9 +1300,7 @@ Duce and 29 co-authors asked how much of the nitrogen released by farming and by
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-94"></a>
-
-### 94. Roemmich et al. 2009: ocean observing
+### 94. Roemmich et al. 2009: ocean observing {#entry-94}
 
 Roemmich D, Johnson G, Riser S, Davis R, Gilson J, Owens WB, Garzoli S, Schmid C, Ignaszewski M (2009). The Argo Program: Observing the Global Oceans with Profiling Floats. *Oceanography* 22, 34–43. [doi:10.5670/oceanog.2009.36](https://doi.org/10.5670/oceanog.2009.36)
 
@@ -1502,37 +1314,31 @@ Roemmich and colleagues described how Argo became the first system to observe th
 
 ## 2010s
 
-<a id="entry-95"></a>
-
-### 95. Behrenfeld 2010: phytoplankton blooms
+### 95. Behrenfeld 2010: phytoplankton blooms {#entry-95}
 
 Behrenfeld MJ (2010). Abandoning Sverdrup's Critical Depth Hypothesis on phytoplankton blooms. *Ecology* 91, 977–989. [doi:10.1890/09-1207.1](https://doi.org/10.1890/09-1207.1)
 
-Behrenfeld challenged the best-known theory in biological oceanography. Sverdrup had proposed that the spring bloom starts when the mixed layer becomes shallower than a critical depth, so that growth exceeds losses. Using nine years of satellite data from the subarctic Atlantic, Behrenfeld found that phytoplankton biomass begins to accumulate in midwinter, when mixing is deepest and growth is slowest. Net accumulation was generally unrelated or even inversely related to the rate of cell division. He proposed the Dilution Recoupling Hypothesis instead. Deepening of the mixed layer dilutes phytoplankton and grazers, so they meet less often and losses fall. In spring, shallow mixing concentrates them again, and grazing catches up with growth.
+Behrenfeld challenged one of the best-known theories in biological oceanography. Sverdrup had proposed that the spring bloom can start once the mixed layer becomes shallower than a critical depth, so that growth exceeds losses. Behrenfeld used nine years of satellite data from 12 areas of the North Atlantic, north of 40° N. He estimated the biomass of phytoplankton from the light scattered by particles as well as from chlorophyll, and allowed for its dilution as the mixed layer deepened. In 104 of the 108 annual cycles, concentrations began to rise when the mixed layer stopped deepening, in the middle of winter. Total biomass began to rise even earlier, while light was still declining. The rate of net accumulation was very small compared with the rate of cell division, and tended to vary inversely with it. He proposed the Dilution–Recoupling Hypothesis instead. Deepening of the mixed layer dilutes phytoplankton and grazers, so they meet less often and losses fall. In spring, shallow mixing concentrates the grazers, but better light allows growth to keep ahead for a time. He stressed that this was only a hypothesis, and that satellites reveal little about the separate causes of loss.
 
-**Built on:** The target was [Sverdrup (1953)](https://doi.org/10.1093/icesjms/18.3.287), but the mechanism came from the dilution experiments of [Landry and Hassett (1982)](https://doi.org/10.1007/bf00397668), scaled up to an ocean basin. The satellite record depended on the work of [O'Reilly et al. (1998)](https://doi.org/10.1029/98jc02160). Earlier authors had also stressed that blooms reflect an imbalance between growth and loss.
+**Built on:** The target was [Sverdrup (1953)](https://doi.org/10.1093/icesjms/18.3.287), whose own caution about placing too much weight on the agreement between theory and observation Behrenfeld quoted and then applied to himself. The mechanism drew on a model by Evans and Parslow, published in 1985, and he explained it by comparison with the dilution experiments of [Landry and Hassett (1982)](https://doi.org/10.1007/bf00397668). The satellite chlorophyll came from the OC4 formula of [O'Reilly et al. (1998)](https://doi.org/10.1029/98jc02160). Earlier authors, Banse among them, had also stressed that blooms reflect an imbalance between growth and loss.
 
-**Led to:** The paper provoked an unusually lively debate and renewed interest in a question that many had considered closed. Some argued that Sverdrup had been misread, because his criterion concerns active turbulence and not the depth of uniform density. Others showed that blooms can begin when winter cooling weakens and turbulence relaxes. [Behrenfeld and Boss (2014)](https://doi.org/10.1146/annurev-marine-052913-021325) generalized the argument, presenting blooms as the result of small, temporary disturbances in the balance between predator and prey. [Mignot et al. (2018)](https://doi.org/10.1038/s41467-017-02143-6) used nine robotic floats in the North Atlantic, and found weak growth from early winter but a true bloom only in spring, when cooling subsided and the mixed layer shoaled. There is no settled view of how much each mechanism matters. [Franks (2015)](https://doi.org/10.1093/icesjms/fsu175) argued that most tests of the critical depth used the depth of the mixed layer in place of turbulence, so the hypothesis cannot be judged without direct measurements of both turbulence and growth. The lasting contribution was to separate the rate of cell division from the rate of biomass accumulation, a distinction that had often been neglected.
+**Led to:** The paper provoked a lively debate and renewed interest in a question that had seemed settled to many. Some argued that Sverdrup had been misread, because his criterion concerns active turbulence and not the depth of uniform density. Others reported that blooms can begin when winter cooling weakens and turbulence relaxes. [Behrenfeld and Boss (2014)](https://doi.org/10.1146/annurev-marine-052913-021325) generalized the argument, presenting blooms as the result of small, temporary disturbances in the balance between predator and prey. [Mignot et al. (2018)](https://doi.org/10.1038/s41467-017-02143-6) used nine robotic floats in the North Atlantic, and found weak growth from early winter but a true bloom only in spring, when cooling subsided and the mixed layer shoaled. There is no settled view of how much each mechanism matters. [Franks (2015)](https://doi.org/10.1093/icesjms/fsu175) argued that most tests of the critical depth used the depth of the mixed layer in place of turbulence, so the hypothesis cannot be judged without direct measurements of both turbulence and growth. A lasting contribution was to insist on separating the rate of cell division from the rate of biomass accumulation, a distinction that had often been neglected.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-96"></a>
-
-### 96. Jiao et al. 2010: dissolved organic matter
+### 96. Jiao et al. 2010: dissolved organic matter {#entry-96}
 
 Jiao N, Herndl GJ, Hansell DA, Benner R, Kattner G, Wilhelm SW, Kirchman DL, Weinbauer MG, Luo T, Chen F, et al. (2010). Microbial production of recalcitrant dissolved organic matter: long-term carbon storage in the global ocean. *Nature Reviews Microbiology* 8, 593–599. [doi:10.1038/nrmicro2386](https://doi.org/10.1038/nrmicro2386)
 
-Jiao and colleagues proposed a second biological route by which the ocean stores carbon. In the familiar biological pump, organic matter sinks and carbon is held at depth until the water returns to the surface. In the microbial carbon pump, microbes transform reactive dissolved organic matter into forms that resist further breakdown and can remain in the water for thousands of years. No sinking is required. The authors described several ways in which this could happen, including direct release from living cells, the bursting of cells by viruses, and the partial degradation of larger molecules. They offered the concept as a framework for a reservoir whose formation was poorly understood.
+Jiao and colleagues proposed a second biological route by which the ocean stores carbon. In the familiar biological pump, organic matter sinks and carbon is held at depth until the water returns to the surface. In the microbial carbon pump, microbes transform reactive dissolved organic matter into forms that resist further breakdown and can remain in the water for thousands of years. No sinking is required, so the process could matter most in poor, stratified waters where the biological pump is weak. The authors described three main routes: direct release from living cells, the bursting of cells by viruses, and the partial degradation of particles. Resistant matter has far more carbon per atom of phosphorus than plankton, about 3,500 to 1, so the process stores carbon while returning nutrients. As evidence they cited year-long incubations in which bacteria turned simple compounds into long-lived ones. They presented the idea as an opinion and a set of hypotheses, for a reservoir whose formation was poorly understood.
 
 **Built on:** The ocean contains about as much carbon in dissolved organic matter as the atmosphere holds in carbon dioxide, and radiocarbon shows that much of it is thousands of years old. [Hansell et al. (2009)](https://doi.org/10.5670/oceanog.2009.109) had recently mapped and reviewed this pool. The microbial loop ([Azam et al. 1983](https://doi.org/10.3354/meps010257)) and viral lysis ([Proctor and Fuhrman 1990](https://doi.org/10.1038/343060a0)) explained how carbon flows through microbes, but concentrated on the part that is consumed.
 
 **Led to:** The name united chemists and microbiologists, and stimulated experiments in which bacteria given simple sugars produced long-lived compounds. High-resolution mass spectrometry has since revealed the enormous molecular variety of the pool. The main dispute concerns why old molecules persist. One view is that their structure makes them resistant. The other is that each compound is simply too dilute to be worth taking up, and [Arrieta et al. (2015)](https://doi.org/10.1126/science.1258955) gave it experimental support. The answer decides whether the reservoir could be enlarged or destabilized. The net rate at which persistent carbon forms is small, so the pump matters more over millennia than over decades, and proposals to increase it for climate purposes are speculative. [Boyd et al. (2019)](https://doi.org/10.1038/s41586-019-1098-2) addressed the complementary particle pathways. A complete budget will have to combine both, along with the attenuation described by [Martin et al. (1987)](https://doi.org/10.1016/0198-0149%2887%2990086-0).
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-97"></a>
-
-### 97. Picheral et al. 2010: plankton imaging
+### 97. Picheral et al. 2010: plankton imaging {#entry-97}
 
 Picheral M, Guidi L, Stemmann L, Karl DM, Iddaoud G, Gorsky G (2010). The Underwater Vision Profiler 5: An advanced instrument for high spatial resolution studies of particle size spectra and zooplankton. *Limnology and Oceanography: Methods* 8, 462–473. [doi:10.4319/lom.2010.8.462](https://doi.org/10.4319/lom.2010.8.462)
 
@@ -1544,9 +1350,7 @@ Picheral and colleagues described the fifth version of the Underwater Vision Pro
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-98"></a>
-
-### 98. Boyce et al. 2010: climate and plankton change
+### 98. Boyce et al. 2010: climate and plankton change {#entry-98}
 
 Boyce DG, Lewis MR, Worm B (2010). Global phytoplankton decline over the past century. *Nature* 466, 591–596. [doi:10.1038/nature09268](https://doi.org/10.1038/nature09268)
 
@@ -1558,9 +1362,7 @@ Boyce, Lewis, and Worm asked whether the ocean's phytoplankton had changed over 
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-99"></a>
-
-### 99. Henson et al. 2010: climate and plankton change
+### 99. Henson et al. 2010: climate and plankton change {#entry-99}
 
 Henson SA, Sarmiento JL, Dunne JP, Bopp L, Lima I, Doney SC, John J, Beaulieu C (2010). Detection of anthropogenic climate change in satellite records of ocean chlorophyll and productivity. *Biogeosciences* 7, 621–640. [doi:10.5194/bg-7-621-2010](https://doi.org/10.5194/bg-7-621-2010)
 
@@ -1572,9 +1374,7 @@ Henson and colleagues asked how long one must watch the ocean before a trend cau
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-100"></a>
-
-### 100. Roemmich et al. 2012: ocean observing
+### 100. Roemmich et al. 2012: ocean observing {#entry-100}
 
 Roemmich D, Gould WJ, Gilson J (2012). 135 years of global ocean warming between the Challenger expedition and the Argo Programme. *Nature Climate Change* 2, 425–428. [doi:10.1038/nclimate1461](https://doi.org/10.1038/nclimate1461)
 
@@ -1586,9 +1386,7 @@ Roemmich, Gould, and Gilson looked back at the *Challenger* expedition by repeat
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-101"></a>
-
-### 101. Lohbeck et al. 2012: phytoplankton evolution
+### 101. Lohbeck et al. 2012: phytoplankton evolution {#entry-101}
 
 Lohbeck KT, Riebesell U, Reusch TBH (2012). Adaptive evolution of a key phytoplankton species to ocean acidification. *Nature Geoscience* 5, 346–351. [doi:10.1038/ngeo1441](https://doi.org/10.1038/ngeo1441)
 
@@ -1600,23 +1398,19 @@ Lohbeck, Riebesell, and Reusch showed that a common marine phytoplankton can evo
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-102"></a>
-
-### 102. Moore et al. 2013: stoichiometry and nutrient cycles
+### 102. Moore et al. 2013: stoichiometry and nutrient cycles {#entry-102}
 
 Moore CM, Mills MM, Arrigo KR, Berman-Frank I, Bopp L, Boyd PW, Galbraith ED, Geider RJ, Guieu C, Jaccard SL, et al. (2013). Processes and patterns of oceanic nutrient limitation. *Nature Geoscience* 6, 701–710. [doi:10.1038/ngeo1765](https://doi.org/10.1038/ngeo1765)
 
-Moore and 22 co-authors summarized a century of argument about what limits phytoplankton in the sea. Two broad regimes stand out. Nitrogen is usually limiting over much of the low-latitude surface ocean, where the supply of nutrients from below is slow. Iron often limits growth where that supply is strong, including the Southern Ocean and the eastern equatorial Pacific. Phosphorus, vitamins, and micronutrients other than iron may also limit or co-limit, although how widely was uncertain. The authors related these patterns to the balance between the ratio of nutrients supplied and the ratio that cells require, and considered how human activity is changing the supply.
+Moore and 22 co-authors summarized a century of argument about what limits phytoplankton in the sea. They compiled nutrient addition experiments, in bottles and in patches of open sea, and two broad regimes stand out. Nitrogen is usually limiting over much of the low-latitude surface ocean, where the supply of nutrients from below is slow. Iron limits growth in about 30 percent of the ocean, where that supply is strong, including the Southern Ocean and the eastern equatorial Pacific. Phosphorus added alone rarely had an effect, even where cells showed signs of phosphorus stress. Phosphorus, vitamins, and micronutrients other than iron may be secondary or co-limiting, although few experiments had tested for them. The authors also separated ideas that the word limitation blurs, such as limits on growth rate and on final biomass. The authors related these patterns to the balance between the ratio of nutrients supplied and the ratio that cells require, and considered how human activity, which had already tripled the nitrogen deposited from the air, is changing the supply.
 
 **Built on:** The synthesis joins two traditions that had developed separately. One is [Redfield's (1958)](https://ftp.soest.hawaii.edu/dkarl/misc/Oxford/article%20PDFs/I%20-%20Microbial%20ecology%20at%20sea/1958AmerSci46-205-221-Redfield.pdf) stoichiometry and the nitrogen and phosphorus debate ([Ryther and Dunstan 1971](https://doi.org/10.1126/science.171.3975.1008); [Tyrrell 1999](https://doi.org/10.1038/22941)). The other is the iron research begun by [Martin and Fitzwater (1988)](https://doi.org/10.1038/331341a0) and reviewed by [Boyd et al. (2007)](https://doi.org/10.1126/science.1131669). It also revives [Droop's (1968)](https://doi.org/10.1017/s0025315400019238) interest in vitamins. By 2013 there were enough bioassays to draw a global map.
 
 **Led to:** The map has become the standard illustration of nutrient limitation. [Browning and Moore (2023)](https://doi.org/10.1038/s41467-023-40774-0) updated it with many more experiments. They confirmed the nitrogen and iron regimes, and found that co-limitation is common in the regions between them. Manganese can be co-limiting with iron in parts of the Southern Ocean. Molecular indicators of nutrient stress agree well with the experiments, so limitation can now be diagnosed from the genes and proteins of wild cells without incubation. Work is under way to connect these patterns to variable elemental ratios such as those reported by [Martiny et al. (2013)](https://doi.org/10.1038/ngeo1757). The question for the future is how the boundaries will move as stratification reduces the supply of nitrate, and as industry and fires change the delivery of nitrogen and iron from the air. Predictions of ocean productivity depend directly on where those boundaries lie.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-103"></a>
-
-### 103. Di Lorenzo and Ohman 2013: long-term ecological research
+### 103. Di Lorenzo and Ohman 2013: long-term ecological research {#entry-103}
 
 Di Lorenzo E, Ohman MD (2013). A double-integration hypothesis to explain ocean ecosystem response to climate forcing. *Proceedings of the National Academy of Sciences* 110, 2496–2499. [doi:10.1073/pnas.1218022110](https://doi.org/10.1073/pnas.1218022110)
 
@@ -1628,23 +1422,19 @@ Di Lorenzo and Ohman asked how much of the slow change seen in marine population
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-104"></a>
-
-### 104. Sunagawa et al. 2015: marine metagenomics
+### 104. Sunagawa et al. 2015: marine metagenomics {#entry-104}
 
 Sunagawa S, Coelho LP, Chaffron S, Kultima JR, Labadie K, Salazar G, Djahanschiri B, Zeller G, Mende DR, Alberti A, et al. (2015). Structure and function of the global ocean microbiome. *Science* 348, 1261359. [doi:10.1126/science.1261359](https://doi.org/10.1126/science.1261359)
 
-Sunagawa and colleagues published the first global inventory of the genes of ocean plankton. The Tara Oceans expedition sampled the world's seas from a schooner using uniform methods. From 243 samples at 68 locations, the team sequenced 7.2 trillion bases, and assembled a catalogue of more than 40 million genes, most of them new, from viruses, prokaryotes, and very small eukaryotes. The prokaryotic samples contained more than 35,000 species. In sunlit waters, temperature explained the composition of communities better than geography or any other environmental factor. A core set of functions was shared across the ocean, and more than 73 percent of its abundance was also shared with the human gut.
+Sunagawa and colleagues published the first global inventory of the genes of ocean plankton. The Tara Oceans expedition sampled the world's seas from a schooner using uniform methods. From 243 samples at 68 locations, the team sequenced 7.2 trillion bases, and assembled a catalogue of more than 40 million genes, most of them new, from viruses, prokaryotes, and very small eukaryotes. Four-fifths of the genes were found only in these samples. The prokaryotic samples contained more than 35,000 groups roughly equivalent to species, and nearly all matched known ribosomal sequences, so the novelty lay in genes more than in lineages. Depth separated communities most strongly. In sunlit waters temperature explained composition better than geography, salinity, or nutrients, and a statistical model could predict the temperature of a sample from its species. Which species were present varied greatly, but the mix of functions was steady. About 73 percent of the prokaryotic gene abundance belonged to functions also found in every sample from the human gut.
 
 **Built on:** The project was a successor to the Sargasso Sea study of [Venter et al. (2004)](https://doi.org/10.1126/science.1093857), with standardized sampling and accompanying environmental measurements. The use of size fractions follows [Sieburth et al. (1978)](https://doi.org/10.4319/lo.1978.23.6.1256), and the ribosomal tradition goes back to [Giovannoni et al. (1990)](https://doi.org/10.1038/345060a0).
 
-**Led to:** The paper was one of a group of five published together. [de Vargas et al. (2015)](https://doi.org/10.1126/science.1261605) reported about 150,000 types of eukaryotic plankton, about a third of which could not be assigned to any known group. They showed that much of the diversity belongs to parasites and symbiotic hosts, organisms that are poorly represented in models. The data are public, and have been used to study viruses, gene expression, interaction networks, and export. [Paoli et al. (2022)](https://doi.org/10.1038/s41586-022-04862-3) went on to reconstruct thousands of genomes from seawater and to search them for unknown biosynthetic pathways. The finding that temperature is the main organizer supports projections of community change with warming, and is consistent with the global pattern of thermal adaptation found by [Thomas et al. (2012)](https://doi.org/10.1126/science.1224836). Limits remain. Each site was visited briefly, so seasons are poorly covered, and the presence of a gene does not demonstrate activity. The greatest challenge is to convert a parts list into rates, so that gene catalogues can inform models such as that of [Follows et al. (2007)](https://doi.org/10.1126/science.1138544).
+**Led to:** The paper was one of a group of five published together. [de Vargas et al. (2015)](https://doi.org/10.1126/science.1261605) reported about 150,000 types of eukaryotic plankton, about a third of which could not be assigned to any known group. They showed that much of the diversity belongs to parasites and symbiotic hosts, organisms that are poorly represented in models. The data are public, and have been used to study viruses, gene expression, interaction networks, and export. [Paoli et al. (2022)](https://doi.org/10.1038/s41586-022-04862-3) went on to reconstruct thousands of genomes from seawater and to search them for unknown biosynthetic pathways. The finding that temperature is the main organizer supports projections of community change with warming, and is consistent with the global pattern of thermal adaptation found by [Thomas et al. (2012)](https://doi.org/10.1126/science.1224836). Limits remain. Each site was visited briefly, so seasons are poorly covered, the Arctic was not included, and the presence of a gene does not demonstrate activity. The greatest challenge is to convert a parts list into rates, so that gene catalogues can inform models such as that of [Follows et al. (2007)](https://doi.org/10.1126/science.1138544).
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-105"></a>
-
-### 105. Irwin et al. 2015: phytoplankton evolution
+### 105. Irwin et al. 2015: phytoplankton evolution {#entry-105}
 
 Irwin AJ, Finkel ZV, Müller-Karger FE, Troccoli Ghinaglia L (2015). Phytoplankton adapt to changing ocean environments. *Proceedings of the National Academy of Sciences* 112, 5762–5766. [doi:10.1073/pnas.1414752112](https://doi.org/10.1073/pnas.1414752112)
 
@@ -1656,9 +1446,7 @@ Irwin and colleagues looked for adaptation in a natural community. They used mon
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-106"></a>
-
-### 106. Sathyendranath et al. 2019: production and remote sensing
+### 106. Sathyendranath et al. 2019: production and remote sensing {#entry-106}
 
 Sathyendranath S, Brewin R, Brockmann C, Brotas V, Calton B, Chuprin A, Cipollini P, Couto A, Dingle J, Doerffer R, et al. (2019). An Ocean-Colour Time Series for Use in Climate Studies: The Experience of the Ocean-Colour Climate Change Initiative (OC-CCI). *Sensors* 19, 4285. [doi:10.3390/s19194285](https://doi.org/10.3390/s19194285)
 
@@ -1670,9 +1458,7 @@ Sathyendranath and colleagues joined several satellites into one record of ocean
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-107"></a>
-
-### 107. Werdell et al. 2019: production and remote sensing
+### 107. Werdell et al. 2019: production and remote sensing {#entry-107}
 
 Werdell PJ, Behrenfeld MJ, Bontempi PS, Boss E, Cairns B, Davis GT, Franz BA, Gliese UB, Gorman ET, Hasekamp O, et al. (2019). The Plankton, Aerosol, Cloud, Ocean Ecosystem Mission: Status, Science, Advances. *Bulletin of the American Meteorological Society* 100, 1775–1794. [doi:10.1175/bams-d-18-0056.1](https://doi.org/10.1175/bams-d-18-0056.1)
 
@@ -1686,9 +1472,7 @@ Werdell and colleagues described the mission that brings the full spectrum to oc
 
 ## 2020s
 
-<a id="entry-108"></a>
-
-### 108. Kwiatkowski et al. 2020: climate and plankton change
+### 108. Kwiatkowski et al. 2020: climate and plankton change {#entry-108}
 
 Kwiatkowski L, Torres O, Bopp L, Aumont O, Chamberlain M, Christian JR, Dunne JP, Gehlen M, Ilyina T, John JG, et al. (2020). Twenty-first century ocean warming, acidification, deoxygenation, and upper-ocean nutrient and primary production decline from CMIP6 model projections. *Biogeosciences* 17, 3439–3470. [doi:10.5194/bg-17-3439-2020](https://doi.org/10.5194/bg-17-3439-2020)
 
@@ -1700,37 +1484,31 @@ Kwiatkowski and colleagues compared what the latest Earth system models predict 
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-109"></a>
-
-### 109. Claustre et al. 2020: ocean observing
+### 109. Claustre et al. 2020: ocean observing {#entry-109}
 
 Claustre H, Johnson KS, Takeshita Y (2020). Observing the Global Ocean with Biogeochemical-Argo. *Annual Review of Marine Science* 12, 23–48. [doi:10.1146/annurev-marine-010419-010956](https://doi.org/10.1146/annurev-marine-010419-010956)
 
-Claustre, Johnson, and Takeshita reviewed Biogeochemical-Argo, a network of floats that carry chemical and optical sensors. The floats can measure six properties: oxygen, nitrate, pH, chlorophyll, suspended particles, and light. All data are available within 24 hours of transmission. The authors describe three aims, which are to understand processes such as the biological carbon pump, to detect change such as acidification and loss of oxygen, and to support management of the ocean. They argue that this is the most promising way to obtain repeated biogeochemical profiles throughout the ocean, and that the floats can link satellites, which see only the surface, with ships, which visit rarely.
+Claustre, Johnson, and Takeshita reviewed Biogeochemical-Argo, a network of floats that carry chemical and optical sensors. The floats can measure six properties: oxygen, nitrate, pH, chlorophyll, suspended particles, and light. Most drift at 1,000 m, and every ten days they dive to 2,000 m and record a profile on the way up. Data are free and available almost at once. Oxygen is measured to about 1%, but chlorophyll only to about 50%. The review lists early results. Winter measurements in the Southern Ocean showed so much carbon dioxide escaping that the region appeared close to neutral instead of a strong sink. In regions of deep winter mixing, the yearly shoaling of the mixed layer leaves particles behind at depth, and supplies on average 23% of the export of carbon. The target is 1,000 floats, a quarter of the size of the Argo array at that time.
 
 **Built on:** The platform is the Argo float described by [Roemmich et al. (2009)](https://doi.org/10.5670/oceanog.2009.36). [Bishop et al. (2002)](https://doi.org/10.1126/science.1074961) showed early that floats could follow plankton biomass through storms and a dust event, and [Johnson and Claustre (2016)](https://doi.org/10.1029/2016eo062427) made the case for a global array.
 
-**Led to:** The network makes it possible to measure production and export from changes in oxygen, nitrate, and carbon, without incubating water. It observes entire winters, and so can test the ideas of [Behrenfeld (2010)](https://doi.org/10.1890/09-1207.1) about how blooms begin. [Bif et al. (2025)](https://doi.org/10.1038/s41467-025-63605-w) used a decade of float data to follow the effects of marine heatwaves on sinking carbon in the northeast Pacific. The array is still incomplete. [Dove et al. (2026)](https://doi.org/10.5670/oceanog.2026.e207) give a target of 1,000 floats and describe how uncertain its funding is. Two scientific limits also remain. Sensors drift and must be corrected against reference data, so ship measurements are still necessary. In addition, the floats measure bulk properties and do not identify organisms, a gap that the imaging instruments of [Picheral et al. (2010)](https://doi.org/10.4319/lom.2010.8.462) could help to fill. This is a review and not a discovery, and it is included because the network it describes is likely to supply much of the evidence for the next generation of papers.
+**Led to:** The network makes it possible to measure production and export from changes in oxygen, nitrate, and carbon, without incubating water. It observes entire winters, and so can test the ideas of [Behrenfeld (2010)](https://doi.org/10.1890/09-1207.1) about how blooms begin. [Bif et al. (2025)](https://doi.org/10.1038/s41467-025-63605-w) used a decade of float data to follow the effects of marine heatwaves on sinking carbon in the northeast Pacific. The array is still incomplete. [Dove et al. (2026)](https://doi.org/10.5670/oceanog.2026.e207) give a target of 1,000 floats and describe how uncertain its funding is. Two scientific limits also remain. Nitrate and pH sensors must be corrected against deep reference data, so ship measurements are still necessary. In addition, the floats measure bulk properties and do not identify organisms, a gap that the imaging instruments of [Picheral et al. (2010)](https://doi.org/10.4319/lom.2010.8.462) could help to fill. This is a review and not a discovery, and it is included because the network it describes is likely to supply much of the evidence for the next generation of papers.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-110"></a>
-
-### 110. Paoli et al. 2022: marine metagenomics
+### 110. Paoli et al. 2022: marine metagenomics {#entry-110}
 
 Paoli L, Ruscheweyh H-J, Forneris CC, Hubrich F, Kautsar S, Bhushan A, Lotti A, Clayssen Q, Salazar G, Milanese A, et al. (2022). Biosynthetic potential of the global ocean microbiome. *Nature* 607, 111–118. [doi:10.1038/s41586-022-04862-3](https://doi.org/10.1038/s41586-022-04862-3)
 
-Paoli and colleagues searched the genomes of ocean microbes for the ability to make unusual chemical compounds. From more than 1,000 samples of seawater they reconstructed over 25,000 draft genomes, and added about 10,000 from cultures and single cells. In this collection they found around 40,000 groups of genes that appear to produce natural products, and most of them were new. One uncultivated lineage of bacteria, which they named *Candidatus* Eudoremicrobiaceae, was especially rich in them. The authors then went beyond the sequences and characterized two of the pathways, which revealed an unusual compound and an unusual kind of enzyme chemistry.
+Paoli and colleagues searched the genomes of ocean microbes for the ability to make unusual chemical compounds. From 1,038 samples of seawater they reconstructed about 26,000 draft genomes, and added about 8,500 from earlier work, mostly from single cells and cultures. The collection holds some 8,300 species, two thirds of them absent from the reference database. It contains about 39,000 clusters of genes that appear to make natural products. These fall into 6,907 families, and more than half of the families were new. One uncultivated lineage of bacteria, which they named *Candidatus* Eudoremicrobiaceae, was especially rich in them, and made up as much as 6% of the cells on particles in the deep sea. The authors then put two of its pathways into laboratory hosts. One made a phosphorylated peptide that inhibits a protein-cutting enzyme, and the other revealed an unexpected kind of enzyme chemistry.
 
 **Built on:** The project extends the gene catalogue of [Sunagawa et al. (2015)](https://doi.org/10.1126/science.1261359), and the shotgun sequencing introduced to the open sea by [Venter et al. (2004)](https://doi.org/10.1126/science.1093857). The change is from a list of genes to genomes, so that a gene can be assigned to the organism that carries it.
 
-**Led to:** The paper is included for its potential. It gives the field a public set of genomes that others can search, and it shows a complete path from seawater to a tested molecule. The compounds may be useful in medicine and industry, which makes the question of who benefits from high-seas genetic resources more urgent, now that a treaty on them has entered into force ([European Commission 2026](https://oceans-and-fisheries.ec.europa.eu/news/high-seas-treaty-enters-force-milestone-ocean-conservation-2026-01-16_en)). For ecology, the greater interest is what the compounds do in the sea. Microbes may use them to compete, to defend themselves, or to send signals, and such interactions are missing from most models. The phycosphere described by [Seymour et al. (2017)](https://doi.org/10.1038/nmicrobiol.2017.65) is one place where they could be important. It also remains to be shown how often these genes are active, and at what concentrations the products occur. The study demonstrates that the unknown part of the ocean's gene pool, first visible to [Giovannoni et al. (1990)](https://doi.org/10.1038/345060a0) as unfamiliar sequences, is a resource as well as a puzzle.
+**Led to:** The paper is included for its potential. It gives the field a public set of genomes that others can search, and it shows a complete path from seawater to a tested molecule. The compounds may be useful in medicine and industry, which makes the question of who benefits from high-seas genetic resources more urgent, now that a treaty on them has entered into force ([European Commission 2026](https://oceans-and-fisheries.ec.europa.eu/news/high-seas-treaty-enters-force-milestone-ocean-conservation-2026-01-16_en)). For ecology, the greater interest is what the compounds do in the sea. Microbes may use them to compete, to defend themselves, or to send signals, and such interactions are missing from most models. The phycosphere described by [Seymour et al. (2017)](https://doi.org/10.1038/nmicrobiol.2017.65) is one place where they could be important. In one of the new species, all of the clusters were being transcribed somewhere in the ocean, but the concentrations of the products are unknown. The study demonstrates that the unknown part of the ocean's gene pool, first visible to [Giovannoni et al. (1990)](https://doi.org/10.1038/345060a0) as unfamiliar sequences, is a resource as well as a puzzle.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-111"></a>
-
-### 111. Zayed et al. 2022: marine viruses
+### 111. Zayed et al. 2022: marine viruses {#entry-111}
 
 Zayed AA, Wainaina JM, Dominguez-Huerta G, Pelletier E, Guo J, Mohssen M, Tian F, Pratama AA, Bolduc B, Zablocki O, et al. (2022). Cryptic and abundant marine viruses at the evolutionary origins of Earth’s RNA virome. *Science* 376, 156–162. [doi:10.1126/science.abm5847](https://doi.org/10.1126/science.abm5847)
 
@@ -1742,9 +1520,7 @@ Zayed and colleagues searched the ocean for viruses whose genes are made of RNA.
 
 *Summary based on: full text*
 
-<a id="entry-112"></a>
-
-### 112. Cael et al. 2023: climate and plankton change
+### 112. Cael et al. 2023: climate and plankton change {#entry-112}
 
 Cael BB, Bisson K, Boss E, Dutkiewicz S, Henson S (2023). Global climate-change trends detected in indicators of ocean ecology. *Nature* 619, 551–554. [doi:10.1038/s41586-023-06321-z](https://doi.org/10.1038/s41586-023-06321-z)
 
@@ -1756,47 +1532,41 @@ Cael and colleagues looked for climate change in the colour of the ocean. Earlie
 
 *Summary based on: automatic summary of the full text (check exact numbers)*
 
-<a id="entry-113"></a>
-
-### 113. Coale et al. 2024: nitrogen fixation
+### 113. Coale et al. 2024: nitrogen fixation {#entry-113}
 
 Coale TH, Loconte V, Turk-Kubo KA, Vanslembrouck B, Mak WKE, Cheung S, Ekman A, Chen J-H, Hagino K, Takano Y, et al. (2024). Nitrogen-fixing organelle in a marine alga. *Science* 384, 217–222. [doi:10.1126/science.adk1075](https://doi.org/10.1126/science.adk1075)
 
-Coale and colleagues reported that a marine alga has a nitrogen-fixing organelle, the first known in any eukaryote. The cyanobacterium UCYN-A was believed to be a symbiont living inside a small single-celled alga, *Braarudosphaera bigelowii*. The authors imaged the cells and found that UCYN-A is fully integrated into the structure of its host and divides in coordination with the algal organelles. They also found that it imports proteins encoded by the algal genome. Coordinated division and the import of host proteins are the accepted signs that a symbiont has become an organelle. They named it the nitroplast, and described it as being at an early stage of evolution.
+Coale and colleagues reported that a marine alga has a nitrogen-fixing organelle, the first described in any eukaryote. The cyanobacterium UCYN-A was believed to be a symbiont living inside a small single-celled alga, *Braarudosphaera bigelowii*. The authors used X-ray tomography to image whole cells through the day. Each cell holds one UCYN-A, which divides in a fixed order with the other parts of the cell, after the mitochondria and before the nucleus and chloroplasts. They then compared the proteins of whole cells with those of isolated UCYN-A. They found 368 proteins encoded by the algal genome that were concentrated in UCYN-A, about 28 percent of its protein by day, and most of them carried a shared sequence that appears to act as an address label. Coordinated division and the import of host proteins are commonly used to separate an organelle from a symbiont. The authors called it a nitroplast, and described it as being at an early stage. No transfer of its genes to the algal nucleus has been found.
 
-**Built on:** The story began with an unexplained gene sequence found at Station ALOHA by [Zehr et al. (2001)](https://doi.org/10.1038/35088063), who established that unicellular cyanobacteria fix nitrogen in the open sea. [Thompson et al. (2012)](https://doi.org/10.1126/science.1222700) identified the partnership with an alga and the exchange of carbon and nitrogen. Success in culturing the alga, after years of effort by Japanese colleagues, made the decisive experiments possible.
+**Built on:** The story began with an unexplained gene sequence found at Station ALOHA by [Zehr et al. (2001)](https://doi.org/10.1038/35088063), who established that unicellular cyanobacteria fix nitrogen in the open sea. [Thompson et al. (2012)](https://doi.org/10.1126/science.1222700) identified the partnership with an alga and the exchange of carbon and nitrogen. Success in keeping the alga in culture, achieved by Japanese colleagues who are among the authors, made the decisive experiments possible.
 
-**Led to:** It is too early to judge the influence of a paper published in 2024, and its place here is a forecast. The case for including it is that mitochondria, chloroplasts, and very few other examples represent this kind of event, so the result is important to biology in general. It offers a rare opportunity to study how an organelle forms, and complements the account by [Falkowski et al. (2004)](https://doi.org/10.1126/science.1095964) of how phytoplankton acquired their plastids. For oceanography, it means that some eukaryotic algae should be regarded as nitrogen fixers in their own right. That affects how fixation is represented in the budgets and models that descend from Capone, Karl, and Tyrrell ([Capone et al. 1997](https://doi.org/10.1126/science.276.5316.1221); [Karl et al. 1997](https://doi.org/10.1038/41474); [Tyrrell 1999](https://doi.org/10.1038/22941)). Follow-up work has begun. [Frail et al. (2025)](https://doi.org/10.1073/pnas.2507237122) examined related nitrogen-fixing symbionts in diatoms and suggested an alternative route to becoming an organelle. [Chakraborty et al. (2026)](https://doi.org/10.1126/sciadv.aee1273) combined experiments with a model, and found that the partnership stays active in low light and over a wide range of temperature.
+**Led to:** It is too early to judge the influence of a paper published in 2024, and its place here is a forecast. The case for including it is that mitochondria, chloroplasts, and very few other examples represent this kind of event, so the result is important to biology in general. It offers a rare opportunity to study how an organelle forms, and complements the account by [Falkowski et al. (2004)](https://doi.org/10.1126/science.1095964) of how phytoplankton acquired their plastids. For oceanography, it suggests that some eukaryotic algae should be regarded as nitrogen fixers in their own right. That may affect how fixation is represented in the budgets and models that descend from Capone, Karl, and Tyrrell ([Capone et al. 1997](https://doi.org/10.1126/science.276.5316.1221); [Karl et al. 1997](https://doi.org/10.1038/41474); [Tyrrell 1999](https://doi.org/10.1038/22941)). Follow-up work has begun. [Frail et al. (2025)](https://doi.org/10.1073/pnas.2507237122) examined related nitrogen-fixing symbionts in diatoms and suggested an alternative route to becoming an organelle. [Chakraborty et al. (2026)](https://doi.org/10.1126/sciadv.aee1273) combined experiments with a model, and found that the partnership stays active in low light and over a wide range of temperature.
 
-*Summary based on: abstract (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-114"></a>
-
-### 114. Tschitschko et al. 2024: nitrogen fixation
+### 114. Tschitschko et al. 2024: nitrogen fixation {#entry-114}
 
 Tschitschko B, Esti M, Philippi M, Kidane AT, Littmann S, Kitzinger K, Speth DR, Li S, Kraberg A, Tienken D, et al. (2024). Rhizobia–diatom symbiosis fixes missing nitrogen in the ocean. *Nature* 630, 899–904. [doi:10.1038/s41586-024-07495-w](https://doi.org/10.1038/s41586-024-07495-w)
 
-Tschitschko and colleagues found a new kind of nitrogen-fixing partnership in the sea. A gene for nitrogen fixation known as gamma-A had been detected in most oceans for years, but its owner was a mystery. In samples from the tropical North Atlantic the authors recovered the genome, and saw the cells inside a small diatom. The bacterium belongs to the same order as the rhizobia that live in the roots of peas and beans. It supplies the diatom with fixed nitrogen, and appears to receive organic acids in return, much as rhizobia do on land. They named it *Candidatus* Tectiglobus diatomicola, and concluded that such partnerships can contribute as much fixed nitrogen as cyanobacteria in that region.
+Tschitschko and colleagues found a new kind of nitrogen-fixing partnership in the sea. A gene for nitrogen fixation known as gamma-A had been detected in most oceans for years, but its owner was a mystery. In samples from the tropical North Atlantic the authors recovered the genome, and saw the cells inside a small diatom. The bacterium belongs to the same order as the rhizobia that live in the roots of peas and beans. The gene had misled everyone, because the bacterium had acquired it from a distant relative. Isotope measurements on single cells showed that the bacterium passes more than 99% of the nitrogen it fixes to the diatom. The genes it transcribes suggest that it receives organic acids in return, much as rhizobia do on land. The authors named it *Candidatus* Tectiglobus diatomicola. At their stations the partnership fixed about 1.5 nmol N per litre per day, as much as the common partnerships of diatoms with cyanobacteria.
 
 **Built on:** [Zehr et al. (2001)](https://doi.org/10.1038/35088063) had shown that the known nitrogen fixers were not the only ones, using the same type of gene. [Foster et al. (2011)](https://doi.org/10.1038/ismej.2011.26) had measured the transfer of nitrogen from cyanobacteria to diatoms, one cell at a time.
 
-**Led to:** The discovery answers part of an old question. In many regions cyanobacteria are too scarce to account for the nitrogen fixation that is measured. [Capone et al. (1997)](https://doi.org/10.1126/science.276.5316.1221) had established how important one cyanobacterium could be. A second type of organism means that maps based on *Trichodesmium* and its relatives may be incomplete. The small genome is typical of organisms that depend on a host, which invites comparison with the nitroplast of [Coale et al. (2024)](https://doi.org/10.1126/science.adk1075), published in the same year. [Frail et al. (2025)](https://doi.org/10.1073/pnas.2507237122) have since examined how nitrogen-fixing symbionts of diatoms may be moving toward the status of organelles. The open questions are how widespread the partnership is, what controls it, and whether it responds to iron and phosphorus in the same way as cyanobacteria. Until that is known, models descended from [Moore et al. (2004)](https://doi.org/10.1029/2004gb002220) will represent nitrogen fixation with only some of its participants.
+**Led to:** The discovery answers part of an old question. In many regions cyanobacteria are too scarce to account for the nitrogen fixation that is measured. [Capone et al. (1997)](https://doi.org/10.1126/science.276.5316.1221) had established how important one cyanobacterium could be. A second type of organism means that maps based on *Trichodesmium* and its relatives may be incomplete. The small genome is typical of organisms that depend on a host, which invites comparison with the nitroplast of [Coale et al. (2024)](https://doi.org/10.1126/science.adk1075), published in the same year. [Frail et al. (2025)](https://doi.org/10.1073/pnas.2507237122) have since examined how nitrogen-fixing symbionts of diatoms may be moving toward the status of organelles. Its sequences turn up in all the major nutrient-poor ocean regions. The open questions are how much it fixes there, what controls it, and whether it responds to iron and phosphorus in the same way as cyanobacteria. Until that is known, models descended from [Moore et al. (2004)](https://doi.org/10.1029/2004gb002220) will represent nitrogen fixation with only some of its participants.
 
-*Summary based on: abstract and parts of the full text (not read in full)*
+*Summary based on: full text*
 
-<a id="entry-115"></a>
-
-### 115. Ribalet et al. 2025: picocyanobacteria
+### 115. Ribalet et al. 2025: picocyanobacteria {#entry-115}
 
 Ribalet F, Dutkiewicz S, Monier E, Armbrust EV (2025). Future ocean warming may cause large reductions in Prochlorococcus biomass and productivity. *Nature Microbiology* 10, 2441–2453. [doi:10.1038/s41564-025-02106-4](https://doi.org/10.1038/s41564-025-02106-4)
 
-Ribalet and colleagues measured how temperature affects *Prochlorococcus* in the sea, and not in culture. A flow cytometer that runs continuously on research ships collected data on 90 cruises from 2010 to 2023, and recorded about 800 billion small phytoplankton cells. From the daily change in cell size the authors estimated the rate of division. It increased with temperature up to about 28 °C, and then fell sharply. *Synechococcus* did not show the same decline, which argues against a shortage of nutrients as the reason. In a global model, this response reduced *Prochlorococcus* production in the tropics by 17 to 51 percent by the end of the century, depending on the warming scenario.
+Ribalet and colleagues measured how temperature affects *Prochlorococcus* in the sea, and not in culture. A flow cytometer that runs continuously on research ships collected data on 90 cruises from 2010 to 2023, and recorded about 800 billion small phytoplankton cells. From the daily change in cell size the authors estimated the rate of division. The highest rates increased with temperature up to about 28 °C, and then fell almost threefold by 31 °C. *Synechococcus* did not become scarcer in the warmest water, which argues against a shortage of nutrients as the reason. In a global model, this response reduced *Prochlorococcus* production in the tropics by 17 to 51% by the end of the century, depending on the warming scenario, and *Synechococcus* made up part of the loss. The authors note that few of their measurements, and few cultured strains, come from the warmest waters.
 
 **Built on:** The study combines the discovery by [Chisholm et al. (1988)](https://doi.org/10.1038/334340a0) with the method of reading growth from the daily cell cycle, applied to this organism by [Vaulot et al. (1995)](https://doi.org/10.1126/science.268.5216.1480). It tests the expectation, expressed for example by [Flombaum et al. (2013)](https://doi.org/10.1073/pnas.1307701110), that *Prochlorococcus* would gain from a warmer ocean.
 
-**Led to:** The paper is recent, and its place here is a forecast. If the result is confirmed, it changes a basic assumption about the future of the subtropical ocean, where the smallest cells were supposed to be the winners. The curve of [Eppley (1972)](https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/1972/704/eppley.pdf) allows growth to increase with temperature because different species replace one another. Ribalet and colleagues suggest that *Prochlorococcus* may have no suitable replacement strain. When the model was given a hypothetical strain adapted to heat, production still declined in the warmest regions. [Leles et al. (2026)](https://doi.org/10.1016/j.celrep.2026.117991) reached a similar view from a model of how cells allocate protein, and proposed that larger cells such as *Synechococcus* could fill the gap. The food web would then not be the same. [Thomas et al. (2012)](https://doi.org/10.1126/science.1224836) had already found that many phytoplankton in the tropics live near their upper limit of temperature. Laboratory evolution experiments and continued measurements in the warmest waters are the obvious tests.
+**Led to:** The paper is recent, and its place here is a forecast. If the result is confirmed, it changes a basic assumption about the future of the subtropical ocean, where the smallest cells were supposed to be the winners. The curve of [Eppley (1972)](https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/1972/704/eppley.pdf) allows growth to increase with temperature because different species replace one another. Ribalet and colleagues suggest that *Prochlorococcus* may have no suitable replacement strain. When the model was given a hypothetical strain adapted to heat, most of the loss disappeared, but production still declined in the warmest regions under strong warming. [Leles et al. (2026)](https://doi.org/10.1016/j.celrep.2026.117991) reached a similar view from a model of how cells allocate protein, and proposed that larger cells such as *Synechococcus* could fill the gap. The food web would then not be the same. [Thomas et al. (2012)](https://doi.org/10.1126/science.1224836) had already found that many phytoplankton in the tropics live near their upper limit of temperature. Laboratory evolution experiments and continued measurements in the warmest waters are the obvious tests.
 
-*Summary based on: abstract and parts of the full text (not read in full)*
+*Summary based on: full text*
 
 ## Conclusion: where the field may go next
 
@@ -1812,7 +1582,7 @@ The weak point is money. [Dove et al. (2026)](https://doi.org/10.5670/oceanog.20
 
 ### From lists of genes to working ecosystems
 
-Sequencing has moved faster than understanding. [Paoli et al. (2022)](#entry-110) assembled more than 25,000 draft genomes from seawater, joined them to about 10,000 others, and found around 40,000 mostly new clusters of genes for making natural products. Knowing that a gene exists is not the same as knowing what it does, when it is used, or how fast. The next advance is likely to come from pairing genomes with measured rates, through cultivation, single-cell methods, and the prediction of protein structure and function.
+Sequencing has moved faster than understanding. [Paoli et al. (2022)](#entry-110) assembled about 26,000 draft genomes from seawater, joined them to some 8,500 others, and found around 39,000 clusters of genes for making natural products, more than half of them in families not seen before. Knowing that a gene exists is not the same as knowing what it does, when it is used, or how fast. The next advance is likely to come from pairing genomes with measured rates, through cultivation, single-cell methods, and the prediction of protein structure and function.
 
 Interactions deserve as much attention as inventories. [Seymour et al. (2017)](https://doi.org/10.1038/nmicrobiol.2017.65) describe the phycosphere, the thin layer around each phytoplankton cell in which bacteria and algae exchange nutrients, vitamins, and signals, and argue that events there influence processes as large as primary production. The microbial loop ([Azam et al. 1983](#entry-36)) was drawn as boxes and arrows. Its successor may be a map of who feeds, protects, and attacks whom.
 
@@ -1820,7 +1590,7 @@ The categories themselves are also loosening. Many plankton both photosynthesize
 
 ### A longer list of nitrogen fixers
 
-For decades marine nitrogen fixation meant *Trichodesmium* ([Capone et al. 1997](#entry-59)). The unicellular cyanobacteria ([Zehr et al. 2001](#entry-75)) and the nitroplast ([Coale et al. 2024](#entry-113)) ended that, and the list is still growing. [Tschitschko et al. (2024)](#entry-114) found a relative of the bacteria that live in the roots of legumes, living instead inside a diatom. They concluded that such partnerships can supply as much fixed nitrogen as cyanobacteria in the tropical North Atlantic. If that holds elsewhere, fixation will need to be mapped again, including in waters where cyanobacteria are too scarce to explain the measured rates. The larger question was raised by [Redfield (1958)](#entry-7): whether gains and losses of nitrogen will remain in balance as the ocean warms and low-oxygen zones change. The organelle also gives cell biologists a chance to study an event that is usually visible only in the distant past.
+For decades marine nitrogen fixation meant *Trichodesmium* ([Capone et al. 1997](#entry-59)). The unicellular cyanobacteria ([Zehr et al. 2001](#entry-75)) and the nitroplast ([Coale et al. 2024](#entry-113)) ended that, and the list is still growing. [Tschitschko et al. (2024)](#entry-114) found a relative of the bacteria that live in the roots of legumes, living instead inside a diatom. At their stations in the tropical North Atlantic it fixed as much nitrogen as the known partnerships of diatoms with cyanobacteria. If that holds elsewhere, fixation will need to be mapped again, including in waters where cyanobacteria are too scarce to explain the measured rates. The larger question was raised by [Redfield (1958)](#entry-7): whether gains and losses of nitrogen will remain in balance as the ocean warms and low-oxygen zones change. The organelle also gives cell biologists a chance to study an event that is usually visible only in the distant past.
 
 ### Will a warmer ocean be less productive?
 
@@ -1852,7 +1622,7 @@ Some expectations can still be tested. If the float network is completed and mai
 
 The common thread is a change in the role of the discipline. For most of the past 150 years biological oceanographers discovered how the living ocean works. They will now also be asked what it will do next, and what should be done about it. The best preparation is what the papers in this list have in common: a clear question, a measurement that could prove the author wrong, and the patience to go back to sea and check.
 
-*Recent papers cited in this conclusion were read as abstracts, most of them retrieved from PubMed, or as public summaries, and not in full.*
+*Recent papers cited in this conclusion that have no entry in the list were read as abstracts, most of them retrieved from PubMed, or as public summaries, and not in full.*
 
 ## Author contributions
 

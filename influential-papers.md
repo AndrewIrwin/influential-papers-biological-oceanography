@@ -50,7 +50,7 @@ Each entry says whether the summary rests on the full text, the abstract, or sec
 
 ## The list at a glance
 
-Google Scholar counts were looked up by hand, and both sets of counts date from 30 December 2026. Google Scholar usually gives higher counts because it also covers theses, books, and reports. The Google Scholar figure for Steemann Nielsen (1952) is far below the Crossref one, probably because it belongs to a duplicate record, so the Crossref count is the better guide there. A dash means that no Google Scholar count has been looked up. Crossref undercounts older papers, and papers marked “no record” have no reliable Crossref record.
+Google Scholar counts were looked up by hand, and both sets of counts date from 30 December 2026. Google Scholar usually gives higher counts because it also covers theses, books, and reports. The Google Scholar figure for Steemann Nielsen (1952) is far below the Crossref one, probably because it belongs to a duplicate record, so the Crossref count is the better guide there. Crossref undercounts older papers, and papers marked “no record” have no reliable Crossref record.
 
 | No. | Paper | Topic | Google Scholar | Crossref |
 |-----:|:----------------------------|:------------------------------|--------------:|------------:|
@@ -113,7 +113,7 @@ Google Scholar counts were looked up by hand, and both sets of counts date from 
 | [57](#entry-57) | [Behrenfeld and Falkowski 1997](#entry-57) | Production and remote sensing | 3,890 | 2,565 |
 | [58](#entry-58) | [Capone et al. 1997](#entry-58) | Nitrogen fixation | 1,747 | 1,123 |
 | [59](#entry-59) | [Karl et al. 1997](#entry-59) | Nitrogen fixation | 1,229 | 800 |
-| [60](#entry-60) | [Smayda 1997](#entry-60) | Phytoplankton blooms | – | 1,012 |
+| [60](#entry-60) | [Smayda 1997](#entry-60) | Phytoplankton blooms | 1,757 | 1,012 |
 | [61](#entry-61) | [Field et al. 1998](#entry-61) | Production and remote sensing | 9,023 | 5,809 |
 | [62](#entry-62) | [O'Reilly et al. 1998](#entry-62) | Production and remote sensing | 3,433 | 2,058 |
 | [63](#entry-63) | [Pauly et al. 1998](#entry-63) | Fisheries and food webs | 7,240 | 3,550 |

@@ -2,10 +2,13 @@
 
 Andrew Irwin and Claude Opus 5.6
 
+Andrew Irwin: Department of Mathematics and Statistics, Dalhousie University
+
 30 December 2026
 
+## Abstract
 
-These 113 papers shaped how oceanographers understand life in the sea. They run in order of publication, and each has a summary of about 300 words covering what it showed, the work it built on, and what it led to.
+Biological oceanography has changed in little more than a lifetime from describing a food web of diatoms, copepods, and fish to tracing how microbes, nutrients, and people shape a changing ocean. This document follows that change through 113 influential papers published between 1876 and 2025. They were chosen by judgement, informed by citation counts but not ranked by them. The papers run in order of publication, each with a summary of about 300 words on what it showed, the work it built on, and what it led to. The introduction groups them into six overlapping stories: production, microbes, nutrients, sinking carbon and life at depth, human effects, and models and observing systems. Three patterns recur. New instruments tend to come before new ideas, simple ideas last even when they prove incomplete, and connecting the scale of a cell to the scale of an ocean basin remains the hardest problem. The conclusion considers where the field may go next, including continuous observation by floats and satellites, the roles of newly found genes and nitrogen fixers, whether a warmer ocean will be less productive, and whether adding iron to remove carbon dioxide is justified. Most summaries rest on abstracts or secondary sources and not on the full paper, and each entry states its basis. A table lists the papers with their topics and citation counts, and a bibliography gives all works cited.
 
 ## Introduction
 

@@ -1,6 +1,6 @@
 # Influential papers in biological oceanography, 1876–2025
 
-An annotated list of 114 papers that shaped how oceanographers understand life in the sea. Each entry summarizes a paper in about 300 words and links it to earlier and later work.
+An annotated list of 115 papers that shaped how oceanographers understand life in the sea. Each entry summarizes a paper in about 300 words and links it to earlier and later work.
 
 - `index.html`: the web version, served by GitHub Pages
 - `influential-papers.md`: the same text in Markdown

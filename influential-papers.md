@@ -42,7 +42,7 @@ The entries can be read in order, as a history, or by topic, using the table bel
 
 ## How the papers were chosen
 
-The selection is a judgement, informed by citation counts but not ranked by them. A paper qualified if it introduced a concept, method, or discovery that later work depends on. The list favours the open-ocean plankton, microbes, and the carbon and nutrient cycles, and includes a smaller number of papers on fisheries, the seafloor, and coastal ecosystems. Books are left out.
+The selection is a judgement, informed by citation counts but not ranked by them. A paper qualified if it introduced a concept, method, or discovery that later work depends on. The list favours the open-ocean plankton, microbes, and the carbon and nutrient cycles, and includes a smaller number of papers on fisheries, the seafloor, and coastal ecosystems. Books are left out. Two of the papers, Finkel and Irwin (2000) and Irwin et al. (2015), are by Andrew Irwin, one of the authors of this document.
 
 The papers date from 1876 to 2025, and all but five were published in 1957 or later. Influence takes time to show, so the papers from the 2020s are forecasts more than judgements. Manabe and Wetherald (1967) is a paper on the atmosphere, included because so much later work on the ocean depends on it.
 

@@ -50,7 +50,7 @@ Each entry says whether the summary rests on the full text, an automatic summary
 
 ## The list at a glance
 
-Google Scholar counts were looked up by hand, and both sets of counts date from 30 December 2026. Google Scholar usually gives higher counts because it also covers theses, books, and reports. The Google Scholar figure for Steemann Nielsen (1952) is far below the Crossref one, probably because it belongs to a duplicate record, so the Crossref count is the better guide there. A dash means that no Google Scholar count has been looked up. Crossref undercounts older papers, and papers marked “no record” have no reliable Crossref record.
+Google Scholar counts were looked up by hand, and both sets of counts date from 30 December 2026. Google Scholar usually gives higher counts because it also covers theses, books, and reports. The Google Scholar figure for Steemann Nielsen (1952) is far below the Crossref one, probably because it belongs to a duplicate record, so the Crossref count is the better guide there. Crossref undercounts older papers, and papers marked “no record” have no reliable Crossref record.
 
 | No. | Paper | Topic | Google Scholar | Crossref |
 |-----:|:----------------------------|:------------------------------|--------------:|------------:|
@@ -103,7 +103,7 @@ Google Scholar counts were looked up by hand, and both sets of counts date from 
 | [47](#entry-47) | [Fasham et al. 1990](#entry-47) | Ecosystem modelling | 1,789 | 1,027 |
 | [48](#entry-48) | [Giovannoni et al. 1990](#entry-48) | Microbial diversity | 2,326 | 1,252 |
 | [49](#entry-49) | [Proctor and Fuhrman 1990](#entry-49) | Marine viruses | 1,329 | 703 |
-| [50](#entry-50) | [Longhurst et al. 1990](#entry-50) | Zooplankton and grazing | – | 240 |
+| [50](#entry-50) | [Longhurst et al. 1990](#entry-50) | Zooplankton and grazing | 369 | 240 |
 | [51](#entry-51) | [DeLong 1992](#entry-51) | Microbial diversity | 3,549 | 2,298 |
 | [52](#entry-52) | [Chisholm et al. 1992](#entry-52) | Picocyanobacteria | 583 | 378 |
 | [53](#entry-53) | [Davis et al. 1992](#entry-53) | Plankton imaging | 268 | 136 |

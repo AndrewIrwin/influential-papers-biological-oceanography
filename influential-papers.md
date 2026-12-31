@@ -1419,7 +1419,7 @@ Ducklow and colleagues brought together what was known about one of the fastest-
 
 **Built on:** [Loeb et al. (1997)](https://doi.org/10.1038/43174) had linked the extent of winter ice to whether krill or salps dominate near the tip of the peninsula. [Atkinson et al. (2004)](https://doi.org/10.1038/nature02996) combined net samples from many expeditions and found a long decline in krill and an increase in salps. The Palmer programme could follow ice, plankton, krill, and predators together at one place, so changes at one level could be compared with changes at the next.
 
-**Led to:** [Montes-Hugo et al. (2009)](https://doi.org/10.1126/science.1164533) compared satellite data from 1978 to 1986 with data from 1998 to 2006. Summer chlorophyll had fallen by 12 percent over the whole shelf, with losses in the north and gains in the south as the ice retreated. [Saba et al. (2014)](https://doi.org/10.1038/ncomms5318) connected winter and spring conditions to the summer food web. [Brown et al. (2019)](https://doi.org/10.1038/s41558-019-0552-3) used 25 years of Palmer data to show that summer uptake of carbon dioxide had increased nearly fivefold, and expected further loss of ice to reverse the gain. The authors of the 2007 paper were open about the limits of the record. Trends in krill were hard to confirm, because strong year classes are rare and nets and acoustic surveys disagree. That is itself an argument for keeping such programmes going.
+**Led to:** [Montes-Hugo et al. (2009)](https://doi.org/10.1126/science.1164533) compared satellite data from 1978 to 1986 with data from 1998 to 2006. Summer chlorophyll had fallen by 12 percent over the whole shelf, with losses in the north and gains in the south as the ice retreated. [Saba et al. (2014)](https://doi.org/10.1038/ncomms5318) connected winter and spring conditions to the summer food web. [Brown et al. (2019)](https://doi.org/10.1038/s41558-019-0552-3) used 25 years of Palmer data to show that summer uptake of carbon dioxide had increased nearly fivefold, and expected further loss of ice to reverse the gain. [Schofield et al. (2026)](https://doi.org/10.1146/annurev-marine-040725-022001) took a similar view of the whole Southern Ocean. They expect phytoplankton biomass to rise at first as ice declines, and then to fall over the coming decades to a century as stronger winds deepen the mixed layer and smaller cells take over from diatoms. The authors of the 2007 paper were open about the limits of the record. Trends in krill were hard to confirm, because strong year classes are rare and nets and acoustic surveys disagree. That is itself an argument for keeping such programmes going.
 
 *Summary based on: full text*
 
@@ -1821,7 +1821,7 @@ The common thread is a change in the role of the discipline. For most of the pas
 
 ## Bibliography
 
-This list holds all 327 works cited in the document. The 113 papers in the main list are in bold type by author and year, and the arrow (↩) after each leads back to its entry.
+This list holds all 328 works cited in the document. The 113 papers in the main list are in bold type by author and year, and the arrow (↩) after each leads back to its entry.
 
 **Alldredge AL, Silver MW (1988)**. Characteristics, dynamics and significance of marine snow. *Progress in Oceanography* 20, 41–82. [doi:10.1016/0079-6611(88)90053-5](https://doi.org/10.1016/0079-6611%2888%2990053-5) [↩](#entry-43)
 
@@ -2370,6 +2370,8 @@ Sathyendranath S, Stuart V, Nair A, Oka K, Nakane T, Bouman H, Forget MH, Maass 
 Schlüter L, Lohbeck KT, Gutowska MA, Gröger JP, Riebesell U, Reusch TBH (2014). Adaptation of a globally important coccolithophore to ocean warming and acidification. *Nature Climate Change* 4, 1024–1030. [doi:10.1038/nclimate2379](https://doi.org/10.1038/nclimate2379)
 
 Schmidtko S, Stramma L, Visbeck M (2017). Decline in global oceanic oxygen content during the past five decades. *Nature* 542, 335–339. [doi:10.1038/nature21399](https://doi.org/10.1038/nature21399)
+
+Schofield O, Doney SC, Dierssen H, Diou-Cass QP, Oliver MJ, Stammerjohn SE, Turner JS, Meredith MP (2026). From White to Green to Blue? Trajectories of Phytoplankton Communities in a Warming Southern Ocean. *Annual Review of Marine Science*. [doi:10.1146/annurev-marine-040725-022001](https://doi.org/10.1146/annurev-marine-040725-022001)
 
 Schreiber U, Schliwa U, Bilger W (1986). Continuous recording of photochemical and non-photochemical chlorophyll fluorescence quenching with a new type of modulation fluorometer. *Photosynthesis Research* 10, 51–62. [doi:10.1007/bf00024185](https://doi.org/10.1007/bf00024185)
 

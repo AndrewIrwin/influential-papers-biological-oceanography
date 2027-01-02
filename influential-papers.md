@@ -2,7 +2,7 @@
 
 Andrew Irwin and Claude Opus 5.6
 
-Andrew Irwin: Department of Mathematics and Statistics, Dalhousie University
+Andrew Irwin: Department of Mathematics and Statistics, Dalhousie University, Halifax, NS, Canada
 
 30 December 2026
 
